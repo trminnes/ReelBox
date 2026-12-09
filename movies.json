@@ -1,6 +1,6 @@
 {
-  "synced": "2026-12-08T19:50:26.525951",
-  "count": 2078,
+  "synced": "2026-12-08T21:20:19.050818",
+  "count": 2158,
   "movies": [
     {
       "id": "plex_48175",
@@ -2264,6 +2264,28 @@
       "plexPoster": "http://192.168.68.200:32400/library/metadata/56260/thumb/1795364773?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
+      "id": "plex_60062",
+      "title": "Alien³",
+      "year": "1992",
+      "rating": 4.3,
+      "summary": "Ellen Ripley is the only survivor when she crash lands on Fiorina 161, a bleak wasteland inhabited by former inmates of the planet's maximum security prison. Once again, Ripley must face skepticism and the alien as it hunts down the prisoners and guards. Without weapons or modern technology of any kind, Ripley leads the men into battle against the terrifying creature.",
+      "tagline": "3 times the suspense. 3 times the danger. 3 times the terror",
+      "duration": 145,
+      "genres": [
+        "Science Fiction",
+        "Action"
+      ],
+      "cast": [
+        "Sigourney Weaver",
+        "Charles S. Dutton",
+        "Charles Dance"
+      ],
+      "director": "David Fincher",
+      "studio": "20th Century Fox",
+      "poster": "https://image.tmdb.org/t/p/w300/xh5wI0UoW7DfS1IyLy3d2CgrCEP.jpg",
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/60062/thumb/1796782471?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+    },
+    {
       "id": "plex_51673",
       "title": "Alita: Battle Angel",
       "year": "2019",
@@ -3202,6 +3224,28 @@
       "studio": "Feigco Entertainment",
       "poster": "https://image.tmdb.org/t/p/w300/zboCGZ4aIqPMd7VFI4HWnmc7KYJ.jpg",
       "plexPoster": "http://192.168.68.200:32400/library/metadata/44272/thumb/1795364719?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+    },
+    {
+      "id": "plex_60100",
+      "title": "Another Stakeout",
+      "year": "1993",
+      "rating": 1.7,
+      "summary": "Immature detectives Chris Lecce and Bill Reimers are joined by pesky assistant district attorney Gina Garrett in staking out a lakeside home where Mafia trial witness Luella Delano is believed to be heading.",
+      "tagline": "They're on the look out for thrills, action and adventure.",
+      "duration": 109,
+      "genres": [
+        "Action",
+        "Comedy"
+      ],
+      "cast": [
+        "Richard Dreyfuss",
+        "Emilio Estevez",
+        "Rosie O'Donnell"
+      ],
+      "director": "John Badham",
+      "studio": "Touchstone Pictures",
+      "poster": "https://image.tmdb.org/t/p/w300/hBItFUmCrRS1mel0TM69ymBD79k.jpg",
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/60100/thumb/1796782477?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_49795",
@@ -4498,6 +4542,28 @@
       "plexPoster": "http://192.168.68.200:32400/library/metadata/56516/thumb/1795364795?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
+      "id": "plex_60067",
+      "title": "Basic Instinct",
+      "year": "1992",
+      "rating": 5.5,
+      "summary": "A violent police detective investigates a brutal murder that might involve a manipulative and seductive novelist.",
+      "tagline": "A brutal murder. A brilliant killer. A cop who can't resist the danger.",
+      "duration": 128,
+      "genres": [
+        "Mystery",
+        "Thriller"
+      ],
+      "cast": [
+        "Michael Douglas",
+        "Sharon Stone",
+        "George Dzundza"
+      ],
+      "director": "Paul Verhoeven",
+      "studio": "Carolco Pictures",
+      "poster": "https://image.tmdb.org/t/p/w300/76Ts0yoHk8kVQj9MMnoMixhRWoh.jpg",
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/60067/thumb/1796782471?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+    },
+    {
       "id": "plex_55720",
       "title": "The Batman",
       "year": "2022",
@@ -5081,6 +5147,50 @@
       "studio": "Miller-Milkis-Boyett Productions",
       "poster": "https://image.tmdb.org/t/p/w300/yw3PNR3NVeKKfLWv8SgFQnXoHZh.jpg",
       "plexPoster": "http://192.168.68.200:32400/library/metadata/57383/thumb/1795783705?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+    },
+    {
+      "id": "plex_60105",
+      "title": "Best of the Best II",
+      "year": "1993",
+      "rating": 1.0,
+      "summary": "In an underground fight club, blackbelt Travis Brickley is killed after losing to the evil martial arts master Brakus. Travis' death is witnessed by Walter Grady, the son of his best friend Alex Grady. Alex and his partner, Tommy Lee, vow to avenge their friend's death by defeating Brakus and shutting down the fight club.",
+      "tagline": "Get ready for the ultimate challenge!",
+      "duration": 98,
+      "genres": [
+        "Action",
+        "Drama"
+      ],
+      "cast": [
+        "Eric Roberts",
+        "Phillip Rhee",
+        "Chris Penn"
+      ],
+      "director": "Robert Radler",
+      "studio": "Picture Securities",
+      "poster": "https://image.tmdb.org/t/p/w300/vCVKYnyZKmd2nSwfQhPHSeNbwFF.jpg",
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/60105/thumb/1796782479?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+    },
+    {
+      "id": "plex_60150",
+      "title": "The Beverly Hillbillies",
+      "year": "1993",
+      "rating": 2.5,
+      "summary": "Mild-mannered dirt-poor hill-dweller Jed Clampett strikes it rich when oil is discovered on his property. At his cousin Pearl's insistence, he moves his family to Beverly Hills to better enjoy his newfound wealth.",
+      "tagline": "Upscale neighborhood, down-home heart.",
+      "duration": 94,
+      "genres": [
+        "Comedy",
+        "Family"
+      ],
+      "cast": [
+        "Jim Varney",
+        "Diedrich Bader",
+        "Erika Eleniak"
+      ],
+      "director": "Penelope Spheeris",
+      "studio": "20th Century Fox",
+      "poster": "https://image.tmdb.org/t/p/w300/refYLEQvzkY63i2IHronCPQODex.jpg",
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/60150/thumb/1796782489?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_57608",
@@ -6001,6 +6111,28 @@
       "plexPoster": "http://192.168.68.200:32400/library/metadata/51355/thumb/1794705426?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
+      "id": "plex_60080",
+      "title": "Blown Away",
+      "year": "1993",
+      "rating": null,
+      "summary": "Megan, the 17-year-old daughter of a wealthy businessman falls for Rich, a college dropout who works at his ski resort. However, she blames her father for her mother's death and wants Rich to help her out of her situation.",
+      "tagline": "She'll charm you. Seduce you. She might even kill you.",
+      "duration": 93,
+      "genres": [
+        "Action",
+        "Thriller"
+      ],
+      "cast": [
+        "Corey Haim",
+        "Nicole Eggert",
+        "Corey Feldman"
+      ],
+      "director": "Brenton Spencer",
+      "studio": "Norstar Entertainment",
+      "poster": "https://image.tmdb.org/t/p/w300/k6AJBsc35xakWNKJDtg00FOHnrY.jpg",
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/60080/thumb/1796782474?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+    },
+    {
       "id": "plex_59878",
       "title": "Blown Away",
       "year": "1994",
@@ -6197,6 +6329,50 @@
       "studio": "De Line Pictures",
       "poster": "https://image.tmdb.org/t/p/w300/sLjVDPPfNQfAma9XyOqHPClQb2V.jpg",
       "plexPoster": "http://192.168.68.200:32400/library/metadata/44414/thumb/1793447981?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+    },
+    {
+      "id": "plex_60042",
+      "title": "The Bodyguard",
+      "year": "1992",
+      "rating": 4.0,
+      "summary": "A former Secret Service agent grudgingly takes an assignment to protect a pop idol who's threatened by a crazed fan. At first, the safety-obsessed bodyguard and the self-indulgent diva totally clash. But before long, all that tension sparks fireworks of another sort, and the love-averse tough guy is torn between duty and romance.",
+      "tagline": "Never let her out of your sight. Never let your guard down. Never fall in love.",
+      "duration": 129,
+      "genres": [
+        "Drama",
+        "Thriller"
+      ],
+      "cast": [
+        "Kevin Costner",
+        "Whitney Houston",
+        "Gary Kemp"
+      ],
+      "director": "Mick Jackson",
+      "studio": "Kasdan Pictures",
+      "poster": "https://image.tmdb.org/t/p/w300/ihWF0uY1xnKqw9YK7ZHNLUZOhcO.jpg",
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/60042/thumb/1796782466?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+    },
+    {
+      "id": "plex_60092",
+      "title": "Boiling Point",
+      "year": "1993",
+      "rating": 1.7,
+      "summary": "Red is an aging scam-artist who's just been released from prison together with Ronnie, a young and not-so-bright hoodlum who is easily manipulated. Their new business is to organize fake-money sales and then kill the buyer to take his money; but when Ronnie kills an undercover secret service agent, his partner Jimmy Mercer vows revenge and is given one week to catch the killers before being transferred.",
+      "tagline": "He's a cop who reached the Boiling Point.",
+      "duration": 92,
+      "genres": [
+        "Drama",
+        "Thriller"
+      ],
+      "cast": [
+        "Wesley Snipes",
+        "Dennis Hopper",
+        "Lolita Davidovich"
+      ],
+      "director": "James B. Harris",
+      "studio": "Warner Bros. Pictures",
+      "poster": "https://image.tmdb.org/t/p/w300/rmCgFzCnqoPRtm1zXTxKzV8yUJV.jpg",
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/60092/thumb/1796782475?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_50918",
@@ -6481,6 +6657,28 @@
       "studio": "Paramount Pictures",
       "poster": "https://image.tmdb.org/t/p/w300/kbJfBJh5vEf5356Jlm6P37H48hD.jpg",
       "plexPoster": "http://192.168.68.200:32400/library/metadata/58383/thumb/1796570007?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+    },
+    {
+      "id": "plex_60070",
+      "title": "Bram Stoker's Dracula",
+      "year": "1992",
+      "rating": 6.9,
+      "summary": "Count Dracula, a 15th-century prince, is condemned to live off the blood of the living for eternity. Young lawyer Jonathan Harker is sent to Dracula's castle to finalise a land deal, but when the Count sees a photo of Harker's fiancée, Mina, the spitting image of his dead wife, he imprisons him and sets off for London to track her down.",
+      "tagline": "Love never dies.",
+      "duration": 127,
+      "genres": [
+        "Horror",
+        "Romance"
+      ],
+      "cast": [
+        "Gary Oldman",
+        "Winona Ryder",
+        "Anthony Hopkins"
+      ],
+      "director": "Francis Ford Coppola",
+      "studio": "American Zoetrope",
+      "poster": "https://image.tmdb.org/t/p/w300/wpRrdm6g8zWtJnzVqME5QwSKkn7.jpg",
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/60070/thumb/1796782472?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_44456",
@@ -6855,6 +7053,28 @@
       "studio": "Universal Pictures",
       "poster": "https://image.tmdb.org/t/p/w300/up1T1QGSSCfoyuCra0Qnv2yItFt.jpg",
       "plexPoster": "http://192.168.68.200:32400/library/metadata/57174/thumb/1795783668?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+    },
+    {
+      "id": "plex_60011",
+      "title": "Buffy the Vampire Slayer",
+      "year": "1992",
+      "rating": 3.6,
+      "summary": "Flighty teenage girl Buffy Summers learns that she is her generation's destined battler of vampires.",
+      "tagline": "She knows a sucker when she sees one.",
+      "duration": 86,
+      "genres": [
+        "Comedy",
+        "Horror"
+      ],
+      "cast": [
+        "Kristy Swanson",
+        "Donald Sutherland",
+        "Paul Reubens"
+      ],
+      "director": "Fran Rubel Kuzui",
+      "studio": "Kuzui Enterprises",
+      "poster": "https://image.tmdb.org/t/p/w300/tcF3S4UdFpuoZEWovMDq5AXazNF.jpg",
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/60011/thumb/1796782461?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_44471",
@@ -7491,6 +7711,28 @@
       "studio": "Columbia Pictures",
       "poster": "https://image.tmdb.org/t/p/w300/8Td0kkocW6sD3uRpzwfMfkqMWhx.jpg",
       "plexPoster": "http://192.168.68.200:32400/library/metadata/48610/thumb/1793543344?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+    },
+    {
+      "id": "plex_59968",
+      "title": "Captain Ron",
+      "year": "1992",
+      "rating": 2.7,
+      "summary": "A family in Chicago inherits the yacht formerly owned by Clark Gable. They decide to sail it from the island of Ste. Pomme de Terre to Miami, and they sail with the assistance of Captain Ron and their lives will never be the same again.",
+      "tagline": "Martin just wanted a nice, quiet family vacation. Instead, he got... Captain Ron",
+      "duration": 100,
+      "genres": [
+        "Adventure",
+        "Action"
+      ],
+      "cast": [
+        "Kurt Russell",
+        "Martin Short",
+        "Mary Kay Place"
+      ],
+      "director": "Thom Eberhardt",
+      "studio": "Touchstone Pictures",
+      "poster": "https://image.tmdb.org/t/p/w300/otnKFXvqFH2swlrNf2sNiXpnIsR.jpg",
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/59968/thumb/1796782451?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_50591",
@@ -9861,6 +10103,50 @@
       "plexPoster": "http://192.168.68.200:32400/library/metadata/44621/thumb/1796570017?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
+      "id": "plex_59994",
+      "title": "The Cutting Edge",
+      "year": "1992",
+      "rating": 5.9,
+      "summary": "A temperamental figure skater and an arrogant former hockey player attempt to win the Olympic Gold Medal as a figure skating pairs team.",
+      "tagline": "The ultimate love/skate relationship.",
+      "duration": 102,
+      "genres": [
+        "Drama",
+        "Comedy"
+      ],
+      "cast": [
+        "D. B. Sweeney",
+        "Moira Kelly",
+        "Roy Dotrice"
+      ],
+      "director": "Paul Michael Glaser",
+      "studio": "Interscope Communications",
+      "poster": "https://image.tmdb.org/t/p/w300/sx4qf2XoW0xaLITQLpajsYc4mcj.jpg",
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/59994/thumb/1796782458?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+    },
+    {
+      "id": "plex_60090",
+      "title": "Cyborg 2: Glass Shadow",
+      "year": "1993",
+      "rating": null,
+      "summary": "2 companies battle for Cyborg domination. One's built a cyborg/Angelina Jolie so human, that they hope, she'll get into the competition's HQ and explode. But she escapes with her human martial arts instructor.",
+      "tagline": "Future Beware: The Soul Is In The Software.",
+      "duration": 99,
+      "genres": [
+        "Science Fiction",
+        "Action"
+      ],
+      "cast": [
+        "Elias Koteas",
+        "Angelina Jolie",
+        "Jack Palance"
+      ],
+      "director": "Michael Schroeder",
+      "studio": "Trimark Pictures",
+      "poster": "https://image.tmdb.org/t/p/w300/hYNJ4KNMVaVgR5JAqC5qlgbJEmJ.jpg",
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/60090/thumb/1796782475?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+    },
+    {
       "id": "plex_59852",
       "title": "D2: The Mighty Ducks",
       "year": "1994",
@@ -10276,6 +10562,28 @@
       "plexPoster": "http://192.168.68.200:32400/library/metadata/44656/thumb/1796661964?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
+      "id": "plex_60089",
+      "title": "Deadfall",
+      "year": "1993",
+      "rating": null,
+      "summary": "After he accidentally kills his father, Mike, during a sting, Joe tries to carry out Mike's dying wish by recovering valuables that Mike's twin brother Lou stole from him years earlier. But Uncle Lou is also a confidence artist, and Joe is soon drawn into his increasingly dangerous schemes.",
+      "tagline": "...The ultimate con",
+      "duration": 99,
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "cast": [
+        "Michael Biehn",
+        "Sarah Trigger",
+        "Nicolas Cage"
+      ],
+      "director": "Christopher Coppola",
+      "studio": "Trimark Pictures",
+      "poster": "https://image.tmdb.org/t/p/w300/8S1lqwp1RR9z0V05QAVWTSbvtwC.jpg",
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/60089/thumb/1796782475?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+    },
+    {
       "id": "plex_50023",
       "title": "Deadpool",
       "year": "2016",
@@ -10340,6 +10648,28 @@
       "studio": "Maximum Effort",
       "poster": "https://image.tmdb.org/t/p/w300/gyfPKfFYcVW54MoqhYlwwDDIfJR.jpg",
       "plexPoster": "http://192.168.68.200:32400/library/metadata/50025/thumb/1793583702?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+    },
+    {
+      "id": "plex_60044",
+      "title": "Death Becomes Her",
+      "year": "1992",
+      "rating": 5.8,
+      "summary": "When a novelist loses her man to a movie star and former frenemy, she winds up in a psychiatric hospital. Years later, she returns home to confront the now-married couple, looking radiant. Her ex-fiance's wife wants to know her secret, and discovers that she took the same potion which grants eternal life to the person who drinks it as she herself already has taken.",
+      "tagline": "In one small bottle... The fountain of youth. The secret of eternal life. The power of an ancient potion. Sometimes it works... sometimes it doesn't.",
+      "duration": 103,
+      "genres": [
+        "Comedy",
+        "Fantasy"
+      ],
+      "cast": [
+        "Meryl Streep",
+        "Goldie Hawn",
+        "Bruce Willis"
+      ],
+      "director": "Robert Zemeckis",
+      "studio": "Universal Pictures",
+      "poster": "https://image.tmdb.org/t/p/w300/kkWxyyyWFK5KNk9WVwQuGEC9H9H.jpg",
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/60044/thumb/1796782468?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_44658",
@@ -12822,6 +13152,28 @@
       "plexPoster": "http://192.168.68.200:32400/library/metadata/58554/thumb/1796570044?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
+      "id": "plex_59983",
+      "title": "Encino Man",
+      "year": "1992",
+      "rating": 1.8,
+      "summary": "High school misfits Stoney and Dave discover a long-frozen primeval man buried in their backyard. But the thawed-out Link—as the boys have named him—quickly becomes a wild card in the teens' already zany Southern California lives. After a shave and some new clothes, Link's presence at school makes the daily drudgery a lot more interesting.",
+      "tagline": "When the stone age meets the rock age.",
+      "duration": 88,
+      "genres": [
+        "Comedy",
+        "Family"
+      ],
+      "cast": [
+        "Sean Astin",
+        "Brendan Fraser",
+        "Pauly Shore"
+      ],
+      "director": "Les Mayfield",
+      "studio": "Hollywood Pictures",
+      "poster": "https://image.tmdb.org/t/p/w300/y8HtL6pyjfODdHOFgciFVFmt8Eq.jpg",
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/59983/thumb/1796782455?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+    },
+    {
       "id": "plex_58072",
       "title": "The End",
       "year": "1978",
@@ -14097,6 +14449,28 @@
       "plexPoster": "http://192.168.68.200:32400/library/metadata/51305/thumb/1794705423?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
+      "id": "plex_60034",
+      "title": "Far and Away",
+      "year": "1992",
+      "rating": 5.1,
+      "summary": "A young free-spirited Irish woman from an affluent Protestant family spontaneously befriends a street-smart commoner cheated by her family’s hostile land takeovers. They escape to America, ready to take advantage of the 19th century Oklahoma land rush.",
+      "tagline": "What they needed was a country big enough for their dreams.",
+      "duration": 140,
+      "genres": [
+        "Western",
+        "Adventure"
+      ],
+      "cast": [
+        "Tom Cruise",
+        "Nicole Kidman",
+        "Thomas Gibson"
+      ],
+      "director": "Ron Howard",
+      "studio": "Imagine Entertainment",
+      "poster": "https://image.tmdb.org/t/p/w300/is80o8p0sCok3UqtnHEE2oyXyad.jpg",
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/60034/thumb/1796782466?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+    },
+    {
       "id": "plex_58658",
       "title": "Fargo",
       "year": "1996",
@@ -14183,6 +14557,28 @@
       "studio": "Universal Pictures",
       "poster": "https://image.tmdb.org/t/p/w300/fiVW06jE7z9YnO4trhaMEdclSiC.jpg",
       "plexPoster": "http://192.168.68.200:32400/library/metadata/5270/thumb/1793448025?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+    },
+    {
+      "id": "plex_60094",
+      "title": "Father Hood",
+      "year": "1993",
+      "rating": 0.5,
+      "summary": "Deadbeat dad kidnaps his kids from the bus to an abusive foster home and they go on a run. The cops are after them, they bicker constantly and his idea of a way out is grim, yet this dangerous ride might just turn them into a family.",
+      "tagline": "He's America's Most Wanted...Dad!",
+      "duration": 95,
+      "genres": [
+        "Comedy",
+        "Family"
+      ],
+      "cast": [
+        "Patrick Swayze",
+        "Halle Berry",
+        "Sabrina Lloyd"
+      ],
+      "director": "Darrell James Roodt",
+      "studio": "Hollywood Pictures",
+      "poster": "https://image.tmdb.org/t/p/w300/xHndTwPS3CNjct7aE20dBa6764e.jpg",
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/60094/thumb/1796782477?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_58455",
@@ -14293,6 +14689,28 @@
       "studio": "Fine Line Features",
       "poster": "https://image.tmdb.org/t/p/w300/fCJ5eUZw6mGS53spQxGUu7rzFm1.jpg",
       "plexPoster": "http://192.168.68.200:32400/library/metadata/58525/thumb/1796570037?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+    },
+    {
+      "id": "plex_60061",
+      "title": "A Few Good Men",
+      "year": "1992",
+      "rating": 8.5,
+      "summary": "When cocky military lawyer Lt. Daniel Kaffee and his co-counsel, Lt. Cmdr. JoAnne Galloway, are assigned to a murder case, they uncover a hazing ritual that could implicate high-ranking officials such as shady Col. Nathan Jessep.",
+      "tagline": "In the heart of the nation's capital, in a courthouse of the U.S. government, one man will stop at nothing to keep his honor, and one will stop at nothing to find the truth.",
+      "duration": 138,
+      "genres": [
+        "Drama",
+        "Thriller"
+      ],
+      "cast": [
+        "Tom Cruise",
+        "Jack Nicholson",
+        "Demi Moore"
+      ],
+      "director": "Rob Reiner",
+      "studio": "David Brown Productions",
+      "poster": "https://image.tmdb.org/t/p/w300/rLOk4z9zL1tTukIYV56P94aZXKk.jpg",
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/60061/thumb/1796782470?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_58679",
@@ -14447,6 +14865,28 @@
       "studio": "The Weinstein Company",
       "poster": "https://image.tmdb.org/t/p/w300/xfsFerGhO1h6rLk8vwLgMyQ8WVJ.jpg",
       "plexPoster": "http://192.168.68.200:32400/library/metadata/47768/thumb/1793519611?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+    },
+    {
+      "id": "plex_60004",
+      "title": "Final Analysis",
+      "year": "1992",
+      "rating": 5.7,
+      "summary": "A psychiatrist becomes romantically involved with the sister of one of his patients, but the influence of her controlling gangster husband threatens to destroy them both.",
+      "tagline": "Someone was seduced. Someone was set up. and before it was all over... someone was dead.",
+      "duration": 125,
+      "genres": [
+        "Drama",
+        "Thriller"
+      ],
+      "cast": [
+        "Richard Gere",
+        "Kim Basinger",
+        "Uma Thurman"
+      ],
+      "director": "Phil Joanou",
+      "studio": "Warner Bros. Pictures",
+      "poster": "https://image.tmdb.org/t/p/w300/bQZT83mRoNINRsCaKtKOpUQQdY.jpg",
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/60004/thumb/1796782460?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_57882",
@@ -15019,6 +15459,28 @@
       "plexPoster": "http://192.168.68.200:32400/library/metadata/58288/thumb/1796520397?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
+      "id": "plex_60114",
+      "title": "For Love or Money",
+      "year": "1993",
+      "rating": 4.1,
+      "summary": "Doug, a concierge at a luxury Manhattan hotel, saves all his tips toward his plan for a hotel. A potential investor seduces the girl Doug loves with false promises of leaving his wife. Doug's dilemma: hotel project or girl?",
+      "tagline": "He thought there was nothing as seductive as money. He was wrong.",
+      "duration": 95,
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "cast": [
+        "Michael J. Fox",
+        "Gabrielle Anwar",
+        "Anthony Higgins"
+      ],
+      "director": "Barry Sonnenfeld",
+      "studio": "Imagine Entertainment",
+      "poster": "https://image.tmdb.org/t/p/w300/cXkkdmC0EJxZ1JuN1RBHwqktxiT.jpg",
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/60114/thumb/1796782481?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+    },
+    {
       "id": "plex_58672",
       "title": "For Richer or Poorer",
       "year": "1997",
@@ -15105,6 +15567,28 @@
       "studio": "Sparkle Roll Media",
       "poster": "https://image.tmdb.org/t/p/w300/rwM4hzrmc5HiWfQD9ls9DL4QgGl.jpg",
       "plexPoster": "http://192.168.68.200:32400/library/metadata/52547/thumb/1794705475?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+    },
+    {
+      "id": "plex_60006",
+      "title": "Forever Young",
+      "year": "1992",
+      "rating": 5.4,
+      "summary": "A 1939 test pilot asks his best friend to use him as a guinea pig for a cryogenics experiment. Daniel McCormick wants to be frozen for a year so that he doesn't have to watch his love lying in a coma. The next thing Daniel knows is that he's been awoken in 1992.",
+      "tagline": "Time waits for no man, but true love waits forever.",
+      "duration": 102,
+      "genres": [
+        "Drama",
+        "Science Fiction"
+      ],
+      "cast": [
+        "Mel Gibson",
+        "Jamie Lee Curtis",
+        "Elijah Wood"
+      ],
+      "director": "Steve Miner",
+      "studio": "Warner Bros. Pictures",
+      "poster": "https://image.tmdb.org/t/p/w300/eKbD77BEhhBmFD7ZE9VTi9o8r2K.jpg",
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/60006/thumb/1796782461?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_58377",
@@ -15413,6 +15897,28 @@
       "studio": "Donner/Shuler-Donner Productions",
       "poster": "https://image.tmdb.org/t/p/w300/xzca4bxgP2aEMlPTyq5vqhsunFB.jpg",
       "plexPoster": "http://192.168.68.200:32400/library/metadata/58698/thumb/1796570074?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+    },
+    {
+      "id": "plex_59980",
+      "title": "Freejack",
+      "year": "1992",
+      "rating": 3.0,
+      "summary": "Bounty hunters from the future transport a doomed race car driver to New York City in 2009, where his mind will be replaced with that of a dead billionaire.",
+      "tagline": "Alex Furlong died today. Eighteen years from now he'll be running for his life.",
+      "duration": 109,
+      "genres": [
+        "Science Fiction",
+        "Thriller"
+      ],
+      "cast": [
+        "Emilio Estevez",
+        "Mick Jagger",
+        "Rene Russo"
+      ],
+      "director": "Geoff Murphy",
+      "studio": "Morgan Creek Entertainment",
+      "poster": "https://image.tmdb.org/t/p/w300/lSN8lIX90Az0t1qvIXC4MlCvd9a.jpg",
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/59980/thumb/1796782455?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_56354",
@@ -16530,6 +17036,28 @@
       "studio": "The Weinstein Company",
       "poster": "https://image.tmdb.org/t/p/w300/dul62Av4pgi5x8LP7ELHzNyka9Z.jpg",
       "plexPoster": "http://192.168.68.200:32400/library/metadata/12612/thumb/1793448173?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+    },
+    {
+      "id": "plex_59976",
+      "title": "Gladiator",
+      "year": "1992",
+      "rating": 2.0,
+      "summary": "Tommy Riley has moved with his dad to Chicago from a 'nice place'. He keeps to himself, goes to school. However, after a street fight he is noticed and quickly falls into the world of illegal underground boxing - where punches can kill.",
+      "tagline": "Nobody owns Tommy Riley. Nobody.",
+      "duration": 102,
+      "genres": [
+        "Drama",
+        "Action"
+      ],
+      "cast": [
+        "James Marshall",
+        "Cuba Gooding Jr.",
+        "Robert Loggia"
+      ],
+      "director": "Rowdy Herrington",
+      "studio": "Columbia Pictures",
+      "poster": "https://image.tmdb.org/t/p/w300/w0YjBWVfu689txEXZG3xa4Aev3i.jpg",
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/59976/thumb/1796782454?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_56233",
@@ -18024,6 +18552,28 @@
       "plexPoster": "http://192.168.68.200:32400/library/metadata/45022/thumb/1793448038?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
+      "id": "plex_60012",
+      "title": "The Hand That Rocks the Cradle",
+      "year": "1992",
+      "rating": 6.7,
+      "summary": "After her sex offender obstetrician husband gets reported and kills himself, an embittered widow loses her pregnancy, and embarks on a mission of vengeance against one of her husband's victims and the woman's family.",
+      "tagline": "Trust is her weapon. Innocence her opportunity. Revenge her only desire.",
+      "duration": 110,
+      "genres": [
+        "Drama",
+        "Thriller"
+      ],
+      "cast": [
+        "Annabella Sciorra",
+        "Rebecca De Mornay",
+        "Matt McCoy"
+      ],
+      "director": "Curtis Hanson",
+      "studio": "Hollywood Pictures",
+      "poster": "https://image.tmdb.org/t/p/w300/1fBnyO3SbNBplck45js6O4pQaLw.jpg",
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/60012/thumb/1796782461?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+    },
+    {
       "id": "plex_57799",
       "title": "Hang 'Em High",
       "year": "1968",
@@ -18594,6 +19144,28 @@
       "plexPoster": "http://192.168.68.200:32400/library/metadata/44490/thumb/1793544085?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
+      "id": "plex_60106",
+      "title": "Heart and Souls",
+      "year": "1993",
+      "rating": 5.7,
+      "summary": "An unhappy businessman finds a new sense of purpose after he's tasked with helping a quartet of ghosts fulfill their last wishes before moving on to the afterlife.",
+      "tagline": "The story of four souls who needed a body and one guy who needed some soul.",
+      "duration": 103,
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "cast": [
+        "Robert Downey Jr.",
+        "Charles Grodin",
+        "Alfre Woodard"
+      ],
+      "director": "Ron Underwood",
+      "studio": "Alphaville Films",
+      "poster": "https://image.tmdb.org/t/p/w300/jnMBqMSUwa0Lzh9X1Fwo4f8AMl6.jpg",
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/60106/thumb/1796782480?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+    },
+    {
       "id": "plex_56333",
       "title": "Heart of Stone",
       "year": "2023",
@@ -18966,6 +19538,28 @@
       "studio": "Warner Bros. Pictures",
       "poster": "https://image.tmdb.org/t/p/w300/nOy0X8XSmSDOuwV8pqT70WoWHwT.jpg",
       "plexPoster": "http://192.168.68.200:32400/library/metadata/45055/thumb/1793448042?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+    },
+    {
+      "id": "plex_60000",
+      "title": "Hero",
+      "year": "1992",
+      "rating": 6.7,
+      "summary": "Bernie LaPlante is having a rough time. He's divorced, his ex-wife hates him, and has custody of their son. The cops are setting a trap for him, then to top it all, he loses a shoe while rescuing passengers of a plane crash. Being a thief who is down on his luck, he takes advantage of the rescue, but then someone else claims credit for it.",
+      "tagline": "We're all heroes if you catch us at the right moment. Even Bernie Laplante.",
+      "duration": 118,
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "cast": [
+        "Dustin Hoffman",
+        "Geena Davis",
+        "Andy Garcia"
+      ],
+      "director": "Stephen Frears",
+      "studio": "Columbia Pictures",
+      "poster": "https://image.tmdb.org/t/p/w300/wD7D0B9U9ooanxyhtgLKaqM7www.jpg",
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/60000/thumb/1796782459?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_47688",
@@ -19562,6 +20156,28 @@
       "plexPoster": "http://192.168.68.200:32400/library/metadata/45092/thumb/1793448044?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
+      "id": "plex_59973",
+      "title": "Honeymoon in Vegas",
+      "year": "1992",
+      "rating": 6.7,
+      "summary": "Jack loses $65,000 in poker in Las Vegas, where he's marrying Betsy. The wedding will have to wait as the poker winner wants the weekend with Betsy to cancel the debt. She accepts. Whom will she marry?",
+      "tagline": "A comedy about one bride, two grooms, and 34 flying Elvises.",
+      "duration": 96,
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "cast": [
+        "James Caan",
+        "Nicolas Cage",
+        "Sarah Jessica Parker"
+      ],
+      "director": "Andrew Bergman",
+      "studio": "New Line Cinema",
+      "poster": "https://image.tmdb.org/t/p/w300/qZPay0VF5Bq2PiUvC09WwM5blmj.jpg",
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/59973/thumb/1796782453?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+    },
+    {
       "id": "plex_57153",
       "title": "Hooper",
       "year": "1978",
@@ -19804,6 +20420,28 @@
       "plexPoster": "http://192.168.68.200:32400/library/metadata/47443/thumb/1793448264?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
+      "id": "plex_60138",
+      "title": "The House of the Spirits",
+      "year": "1993",
+      "rating": 3.4,
+      "summary": "A rancher, his clairvoyant wife, and their family face turbulent years in South America in this adaptation of Isabel Allende's best-seller.",
+      "tagline": "",
+      "duration": 146,
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "cast": [
+        "Meryl Streep",
+        "Glenn Close",
+        "Jeremy Irons"
+      ],
+      "director": "Bille August",
+      "studio": "Costa do Castelo Filmes",
+      "poster": "https://image.tmdb.org/t/p/w300/pS5xqILNBxcjRqLZROIkO4wszrU.jpg",
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/60138/thumb/1796782486?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+    },
+    {
       "id": "plex_51904",
       "title": "The House with a Clock in Its Walls",
       "year": "2018",
@@ -19846,6 +20484,28 @@
       "studio": "Lionsgate",
       "poster": "https://image.tmdb.org/t/p/w300/cWsBscZzwu5brg9YjNkGewRUvJX.jpg",
       "plexPoster": "http://192.168.68.200:32400/library/metadata/46587/thumb/1795364743?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+    },
+    {
+      "id": "plex_59970",
+      "title": "Housesitter",
+      "year": "1992",
+      "rating": 4.1,
+      "summary": "Con artist Gwen moves into Newton's empty home without his knowledge and begins setting up house, posing as his new wife.",
+      "tagline": "She's turning his house into a home...hers!",
+      "duration": 101,
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "cast": [
+        "Steve Martin",
+        "Goldie Hawn",
+        "Dana Delany"
+      ],
+      "director": "Frank Oz",
+      "studio": "Universal Pictures",
+      "poster": "https://image.tmdb.org/t/p/w300/A9Ojij6kEwe8LSnMieiPyPCXShx.jpg",
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/59970/thumb/1796782452?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_45103",
@@ -22565,6 +23225,28 @@
       "plexPoster": "http://192.168.68.200:32400/library/metadata/58481/thumb/1796570028?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
+      "id": "plex_60112",
+      "title": "Judgment Night",
+      "year": "1993",
+      "rating": 3.8,
+      "summary": "Four young friends, while taking a shortcut en route to a local boxing match, witness a brutal murder which leaves them running for their lives.",
+      "tagline": "Don't move. Don't whisper. Don't even breathe.",
+      "duration": 110,
+      "genres": [
+        "Action",
+        "Thriller"
+      ],
+      "cast": [
+        "Emilio Estevez",
+        "Cuba Gooding Jr.",
+        "Denis Leary"
+      ],
+      "director": "Stephen Hopkins",
+      "studio": "Largo Entertainment",
+      "poster": "https://image.tmdb.org/t/p/w300/3rvvpS9YPM5HB2f4HYiNiJVtdam.jpg",
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/60112/thumb/1796782480?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+    },
+    {
       "id": "plex_58427",
       "title": "Jumanji",
       "year": "1995",
@@ -24093,6 +24775,28 @@
       "plexPoster": "http://192.168.68.200:32400/library/metadata/13299/thumb/1793448177?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
+      "id": "plex_60059",
+      "title": "The Last of the Mohicans",
+      "year": "1992",
+      "rating": 8.8,
+      "summary": "The last members of a dying Native American tribe, the Mohicans -- Uncas, his father Chingachgook, and his adopted half-white brother Hawkeye -- live in peace alongside British colonists. But when the daughters of a British colonel are kidnapped by a traitorous scout, Hawkeye and Uncas must rescue them in the crossfire of a gruesome military conflict of which they wanted no part: the French and Indian War.",
+      "tagline": "An epic adventure and passionate romance unfold against the panorama of a frontier wilderness ravaged by war.",
+      "duration": 115,
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "cast": [
+        "Daniel Day-Lewis",
+        "Madeleine Stowe",
+        "Jodhi May"
+      ],
+      "director": "Michael Mann",
+      "studio": "Morgan Creek Entertainment",
+      "poster": "https://image.tmdb.org/t/p/w300/qzJMPWRtZveBkxXOv3ucWhoJuyj.jpg",
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/60059/thumb/1796782470?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+    },
+    {
       "id": "plex_46929",
       "title": "The Last Rodeo",
       "year": "2025",
@@ -24246,6 +24950,28 @@
       "plexPoster": "http://192.168.68.200:32400/library/metadata/50557/thumb/1794743054?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
+      "id": "plex_59979",
+      "title": "The Lawnmower Man",
+      "year": "1992",
+      "rating": 3.8,
+      "summary": "A scientist performs experiments involving intelligence enhancing drugs and virtual reality on a simple-minded gardener. He puts the gardener on an extensive schedule of learning, and quickly he becomes brilliant. But at this point the gardener has a few ideas of his own on how the research should continue, and the scientist begins losing control of his experiments.",
+      "tagline": "God made him simple. Science made him a god.",
+      "duration": 141,
+      "genres": [
+        "Science Fiction",
+        "Horror"
+      ],
+      "cast": [
+        "Jeff Fahey",
+        "Pierce Brosnan",
+        "Jenny Wright"
+      ],
+      "director": "Brett Leonard",
+      "studio": "Allied Vision",
+      "poster": "https://image.tmdb.org/t/p/w300/1VLqWcel87oYVmN383FgSH0mCTY.jpg",
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/59979/thumb/1796782455?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+    },
+    {
       "id": "plex_58529",
       "title": "Lawnmower Man 2: Beyond Cyberspace",
       "year": "1996",
@@ -24310,6 +25036,50 @@
       "studio": "20th Century Fox",
       "poster": "https://image.tmdb.org/t/p/w300/kdAuVFP63XXxnb983ry2pLCKd9S.jpg",
       "plexPoster": "http://192.168.68.200:32400/library/metadata/46645/thumb/1793448178?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+    },
+    {
+      "id": "plex_60029",
+      "title": "A League of Their Own",
+      "year": "1992",
+      "rating": 8.3,
+      "summary": "As America's stock of athletic young men is depleted during World War II, a professional all-female baseball league springs up in the Midwest, funded by publicity-hungry candy maker Walter Harvey. Competitive sisters Dottie Hinson and Kit Keller spar with each other, scout Ernie Capadino and grumpy has-been coach Jimmy Dugan on their way to fame.",
+      "tagline": "Once in a lifetime you get a chance to do something different.",
+      "duration": 128,
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "cast": [
+        "Tom Hanks",
+        "Geena Davis",
+        "Lori Petty"
+      ],
+      "director": "Penny Marshall",
+      "studio": "Columbia Pictures",
+      "poster": "https://image.tmdb.org/t/p/w300/f9BtX6wYOwJUyfUr4vyeT3COz6m.jpg",
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/60029/thumb/1796782464?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+    },
+    {
+      "id": "plex_59977",
+      "title": "Leap of Faith",
+      "year": "1992",
+      "rating": 6.4,
+      "summary": "Jonas Nightengale is a fraudulent Christian faith healer who makes a living travelling around America holding revival meetings and conducting 'miracles' with the help of his friend and manager, Jane, and their entourage.",
+      "tagline": "Real miracles, sensibly priced.",
+      "duration": 108,
+      "genres": [
+        "Drama",
+        "Comedy"
+      ],
+      "cast": [
+        "Steve Martin",
+        "Debra Winger",
+        "Lolita Davidovich"
+      ],
+      "director": "Richard Pearce",
+      "studio": "Paramount Pictures",
+      "poster": "https://image.tmdb.org/t/p/w300/iqIKuwQYdvoKKGFjjEPdXlUKYvk.jpg",
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/59977/thumb/1796782454?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_45424",
@@ -25103,6 +25873,28 @@
       "plexPoster": "http://192.168.68.200:32400/library/metadata/56891/thumb/1795524302?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
+      "id": "plex_60152",
+      "title": "Loaded Weapon 1",
+      "year": "1993",
+      "rating": 2.1,
+      "summary": "An LA detective is murdered because she has microfilm with the recipe to make cocaine cookies. Two cops partner to find and stop the fiends before they can dope the nation by distributing their wares via the 'Wilderness Girls' cookie drive.",
+      "tagline": "Oh my God. They have guns!",
+      "duration": 79,
+      "genres": [
+        "Comedy",
+        "Crime"
+      ],
+      "cast": [
+        "Emilio Estevez",
+        "Samuel L. Jackson",
+        "Jon Lovitz"
+      ],
+      "director": "Gene Quintano",
+      "studio": "3 Arts Entertainment",
+      "poster": "https://image.tmdb.org/t/p/w300/7aSFOMD3RqrkIwkpFaU4FfGJq9N.jpg",
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/60152/thumb/1796782489?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+    },
+    {
       "id": "plex_46646",
       "title": "The Loft",
       "year": "2014",
@@ -25299,6 +26091,28 @@
       "studio": "Paramount Pictures",
       "poster": "https://image.tmdb.org/t/p/w300/2qtpPGRpMEnwhRRoq3iqyQm238V.jpg",
       "plexPoster": "http://192.168.68.200:32400/library/metadata/57921/thumb/1795955200?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+    },
+    {
+      "id": "plex_60127",
+      "title": "Look Who's Talking Now",
+      "year": "1993",
+      "rating": null,
+      "summary": "In this film, it's the dogs who do the talking. The Ubriaccos find themselves the owners of two new dogs, Rocks, a street wise cross breed, and Daphne, a spoiled pedigree poodle. James has a new job, a private pilot to the sexy and lonely Samantha. Mollie just lost hers and is stuck at home.",
+      "tagline": "The world's favorite family is back.",
+      "duration": 95,
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "cast": [
+        "John Travolta",
+        "Kirstie Alley",
+        "Olympia Dukakis"
+      ],
+      "director": "Tom Ropelewski",
+      "studio": "TriStar Pictures",
+      "poster": "https://image.tmdb.org/t/p/w300/73JahFiizkMVsrrslXInmNK54nC.jpg",
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/60127/thumb/1796782484?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_58063",
@@ -25650,7 +26464,7 @@
       "director": "Dale Launer",
       "studio": "Penta Pictures",
       "poster": "https://image.tmdb.org/t/p/w300/n0DYahGGueR96mhajPGGgZpFL4k.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/45490/thumb/1793448082?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/45490/thumb/1796782457?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_50536",
@@ -25798,6 +26612,28 @@
       "studio": "Jio Studios",
       "poster": "https://image.tmdb.org/t/p/w300/kc5n7LJUmvBsVxzAla1ONN8kouP.jpg",
       "plexPoster": "http://192.168.68.200:32400/library/metadata/45495/thumb/1793448084?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+    },
+    {
+      "id": "plex_60102",
+      "title": "Mad Dog and Glory",
+      "year": "1993",
+      "rating": 8.0,
+      "summary": "When shy, soft-spoken Chicago detective Wayne \"Mad Dog\" Dobie inadvertently saves the life of local gangster Frank Milo, he's the reluctant recipient of an unusual one week \"thank you\" gift - a beautiful bartender named Glory.",
+      "tagline": "A cop who'd rather be an artist. A mobster who'd rather be a comic. And a woman who'd rather be anywhere but between them.",
+      "duration": 97,
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "cast": [
+        "Robert De Niro",
+        "Uma Thurman",
+        "Bill Murray"
+      ],
+      "director": "John McNaughton",
+      "studio": "Universal Pictures",
+      "poster": "https://image.tmdb.org/t/p/w300/wmgmTe9uQ5mtudN6e4IVEGvSqg1.jpg",
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/60102/thumb/1796782478?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_58379",
@@ -26173,6 +27009,28 @@
       "plexPoster": "http://192.168.68.200:32400/library/metadata/51575/thumb/1794743198?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
+      "id": "plex_60123",
+      "title": "Malice",
+      "year": "1993",
+      "rating": 5.4,
+      "summary": "A tale about a happily married couple who would like to have children. Tracy teaches art, Andy's a college dean. Things are never the same after she is taken to hospital and operated upon by Jed, a \"know all\" doctor.",
+      "tagline": "Her doctor wasn't playing God. He thought he was God.",
+      "duration": 107,
+      "genres": [
+        "Mystery",
+        "Crime"
+      ],
+      "cast": [
+        "Alec Baldwin",
+        "Nicole Kidman",
+        "Bill Pullman"
+      ],
+      "director": "Harold Becker",
+      "studio": "Nelvana",
+      "poster": "https://image.tmdb.org/t/p/w300/oQoe4eIzDjQSSqGvLgJFjXtEkNv.jpg",
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/60123/thumb/1796782483?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+    },
+    {
       "id": "plex_52128",
       "title": "Mamma Mia! Here We Go Again",
       "year": "2018",
@@ -26369,6 +27227,27 @@
       "studio": "EON Productions",
       "poster": "https://image.tmdb.org/t/p/w300/xVkbKwGnBVNQ122GN5bCTMyPbWz.jpg",
       "plexPoster": "http://192.168.68.200:32400/library/metadata/56919/thumb/1795524305?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+    },
+    {
+      "id": "plex_60104",
+      "title": "The Man Without a Face",
+      "year": "1993",
+      "rating": 6.7,
+      "summary": "Justin McLeod is a former teacher who lives as a recluse on the edge of town after his face is disfigured from an automobile accident ten years earlier, in which a boy was incinerated--and for which he was convicted of involuntary manslaughter. Also suspected of being a paedophile, he is befriended by Chuck, causing the town's suspicions and hostility to be ignited.",
+      "tagline": "A fatherless boy had almost given up all his dreams... until one man believed in him enough to make them come true.",
+      "duration": 115,
+      "genres": [
+        "Drama"
+      ],
+      "cast": [
+        "Mel Gibson",
+        "Nick Stahl",
+        "Margaret Whitton"
+      ],
+      "director": "Mel Gibson",
+      "studio": "Icon Productions",
+      "poster": "https://image.tmdb.org/t/p/w300/9dmH2jc6jwlZo90JQTFOx4XaBWt.jpg",
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/60104/thumb/1796782478?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_46933",
@@ -27096,6 +27975,28 @@
       "plexPoster": "http://192.168.68.200:32400/library/metadata/48074/thumb/1793603036?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
+      "id": "plex_59967",
+      "title": "Medicine Man",
+      "year": "1992",
+      "rating": 1.8,
+      "summary": "An eccentric scientist working for a large drug company is working on a research project in the Amazon jungle. He sends for a research assistant and a gas chromatograph because he's close to a cure for cancer. When the assistant turns out to be a \"mere woman\", he rejects her help. Meanwhile, the bulldozers get closer to the area in which they are conducting research, and they eventually learn to work together, and begin to fall in love.",
+      "tagline": "He turned his back on civilization. Only to discover he had the power to save it.",
+      "duration": 105,
+      "genres": [
+        "Adventure",
+        "Drama"
+      ],
+      "cast": [
+        "Sean Connery",
+        "Lorraine Bracco",
+        "José Wilker"
+      ],
+      "director": "John McTiernan",
+      "studio": "Cinergi Pictures",
+      "poster": "https://image.tmdb.org/t/p/w300/lkHqtViTG4Zzh7i9rrtHJGTnEUg.jpg",
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/59967/thumb/1796782451?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+    },
+    {
       "id": "plex_8244",
       "title": "Medieval",
       "year": "2022",
@@ -27181,6 +28082,28 @@
       "studio": "Newmarket Films",
       "poster": "https://image.tmdb.org/t/p/w300/nzlv62aC0octS5AklAiWpXLX9Z0.jpg",
       "plexPoster": "http://192.168.68.200:32400/library/metadata/45596/thumb/1793448090?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+    },
+    {
+      "id": "plex_59992",
+      "title": "Memoirs of an Invisible Man",
+      "year": "1992",
+      "rating": 3.1,
+      "summary": "Nick Halloway is made invisible during an accident. When Jenkins finds out about Nick, he set out to recruit him into the world of espionage, seeing the potential for an invisible CIA agent. When Alice Monroe falls in love with Nick, they are forced to flee the attentions of Jenkins. Nick also has the problem of living invisibly while trying to find a cure.",
+      "tagline": "Women want him for his wit. The C.I.A. wants him for his body. All Nick wants is his molecules back.",
+      "duration": 99,
+      "genres": [
+        "Comedy",
+        "Science Fiction"
+      ],
+      "cast": [
+        "Chevy Chase",
+        "Daryl Hannah",
+        "Sam Neill"
+      ],
+      "director": "John Carpenter",
+      "studio": "Warner Bros. Pictures",
+      "poster": "https://image.tmdb.org/t/p/w300/xaWEFy06BpceS8zH6e4nmawkRpp.jpg",
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/59992/thumb/1796782457?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_55528",
@@ -27379,6 +28302,28 @@
       "studio": "Warner Bros. Pictures",
       "poster": "https://image.tmdb.org/t/p/w300/4SYIV9cPixTWfjlDd44mGl6F05f.jpg",
       "plexPoster": "http://192.168.68.200:32400/library/metadata/58683/thumb/1796570070?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+    },
+    {
+      "id": "plex_60003",
+      "title": "The Mighty Ducks",
+      "year": "1992",
+      "rating": 2.9,
+      "summary": "After reckless young lawyer Gordon Bombay gets arrested for drunk driving, he must coach a kids hockey team for his community service. Gordon has experience on the ice, but isn't eager to return to hockey, a point hit home by his tense dealings with his own former coach, Jack Reilly. The reluctant Gordon eventually grows to appreciate his team, which includes promising young Charlie Conway, and leads them to take on Reilly's tough players.",
+      "tagline": "They can't skate. They can't win. They can't be serious.",
+      "duration": 104,
+      "genres": [
+        "Comedy",
+        "Family"
+      ],
+      "cast": [
+        "Emilio Estevez",
+        "Joss Ackland",
+        "Lane Smith"
+      ],
+      "director": "Stephen Herek",
+      "studio": "Touchwood Pacific Partners 1",
+      "poster": "https://image.tmdb.org/t/p/w300/zxaCHxKDFNi6frh1Q0dj19L216o.jpg",
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/60003/thumb/1796782460?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_45600",
@@ -28436,6 +29381,28 @@
       "plexPoster": "http://192.168.68.200:32400/library/metadata/57257/thumb/1795783680?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
+      "id": "plex_60101",
+      "title": "Mr. Jones",
+      "year": "1993",
+      "rating": 4.6,
+      "summary": "The story about the relationship between a manic depressive man, Mr Jones, and the female doctor who takes more than a professional interest in his treatment.",
+      "tagline": "Everything That Makes Him Dangerous Makes Her Love Him More",
+      "duration": 114,
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "cast": [
+        "Richard Gere",
+        "Lena Olin",
+        "Anne Bancroft"
+      ],
+      "director": "Mike Figgis",
+      "studio": "TriStar Pictures",
+      "poster": "https://image.tmdb.org/t/p/w300/rmAnfar51B0qSQ1Wkix0iKtUUnx.jpg",
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/60101/thumb/1796782478?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+    },
+    {
       "id": "plex_57450",
       "title": "Mr. Mom",
       "year": "1983",
@@ -28500,6 +29467,28 @@
       "studio": "20th Century Fox",
       "poster": "https://image.tmdb.org/t/p/w300/ualFkVe5zYDphGuJv37byW2Suim.jpg",
       "plexPoster": "http://192.168.68.200:32400/library/metadata/59774/thumb/1796772296?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+    },
+    {
+      "id": "plex_60145",
+      "title": "Much Ado About Nothing",
+      "year": "1993",
+      "rating": 9.0,
+      "summary": "In this Shakespearean farce, Hero and her groom-to-be, Claudio, team up with Claudio's commanding officer, Don Pedro, the week before their wedding to hatch a matchmaking scheme. Their targets are sharp-witted duo Benedick and Beatrice -- a tough task indeed, considering their corresponding distaste for love and each other. Meanwhile, meddling Don John plots to ruin the wedding.",
+      "tagline": "Romance. Mischief. Seduction. Revenge. Remarkable.",
+      "duration": 111,
+      "genres": [
+        "Drama",
+        "Comedy"
+      ],
+      "cast": [
+        "Emma Thompson",
+        "Kenneth Branagh",
+        "Kate Beckinsale"
+      ],
+      "director": "Kenneth Branagh",
+      "studio": "Renaissance Films",
+      "poster": "https://image.tmdb.org/t/p/w300/tvltGP6vYOkHdURag0jPSjhPUAV.jpg",
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/60145/thumb/1796782487?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_45711",
@@ -28920,6 +29909,28 @@
       "plexPoster": "http://192.168.68.200:32400/library/metadata/45758/thumb/1793448102?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
+      "id": "plex_60025",
+      "title": "My Cousin Vinny",
+      "year": "1992",
+      "rating": 8.4,
+      "summary": "Two carefree pals traveling through rural Alabama on their way back to college are mistakenly arrested and charged with murder. Fortunately, one of them has a cousin who's a lawyer - Vincent Gambini, a former auto mechanic from Brooklyn who has just passed his bar exam after his sixth try. When he arrives with his leather-clad girlfriend to try his first case, it's a real shock - for him and the Deep South!",
+      "tagline": "There have been many courtroom dramas that have glorified the Great American Legal System. This is not one of them.",
+      "duration": 119,
+      "genres": [
+        "Comedy",
+        "Crime"
+      ],
+      "cast": [
+        "Ralph Macchio",
+        "Joe Pesci",
+        "Marisa Tomei"
+      ],
+      "director": "Jonathan Lynn",
+      "studio": "Palo Vista Productions",
+      "poster": "https://image.tmdb.org/t/p/w300/iwSURa8nS2ujwrU3s1lfxxX7voH.jpg",
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/60025/thumb/1796782463?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+    },
+    {
       "id": "plex_59808",
       "title": "My Father the Hero",
       "year": "1994",
@@ -28984,6 +29995,28 @@
       "studio": "Columbia Pictures",
       "poster": "https://image.tmdb.org/t/p/w300/hEZ6L72eBORRnoUxf4pip5U76pq.jpg",
       "plexPoster": "http://192.168.68.200:32400/library/metadata/59845/thumb/1796772311?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+    },
+    {
+      "id": "plex_60095",
+      "title": "My Life",
+      "year": "1993",
+      "rating": 4.2,
+      "summary": "Life is going well for Bob Jones: great job, beautiful loving wife and a baby on the way. Then he finds out that he has kidney cancer that will leave him dead within months. He sets out to videotape his life's acquired wisdom for his child, and ends up on a voyage of self-discovery and reconciliation.",
+      "tagline": "Every moment counts.",
+      "duration": 117,
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "cast": [
+        "Michael Keaton",
+        "Nicole Kidman",
+        "Bradley Whitford"
+      ],
+      "director": "Bruce Joel Rubin",
+      "studio": "Zucker Brothers Productions",
+      "poster": "https://image.tmdb.org/t/p/w300/eF8wNMMqY3kukUTTAVXLLx94UhB.jpg",
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/60095/thumb/1796782476?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_45770",
@@ -30215,6 +31248,28 @@
       "plexPoster": "http://192.168.68.200:32400/library/metadata/45828/thumb/1795364736?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
+      "id": "plex_60147",
+      "title": "Nowhere to Run",
+      "year": "1993",
+      "rating": 3.6,
+      "summary": "Sam, an escaped convict, lands up on a farmland owned by a widow. When he learns that a ruthless contractor is trying to take over her land, he helps her to fight against the injustice.",
+      "tagline": "When the law can't protect the innocent,  the only hero left is an outlaw.",
+      "duration": 94,
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "cast": [
+        "Jean-Claude Van Damme",
+        "Rosanna Arquette",
+        "Kieran Culkin"
+      ],
+      "director": "Robert Harmon",
+      "studio": "Columbia Pictures",
+      "poster": "https://image.tmdb.org/t/p/w300/c8ADJ1emBBokgXkzmPCl5mIZBKy.jpg",
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/60147/thumb/1796782488?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+    },
+    {
       "id": "plex_57247",
       "title": "The Nude Bomb",
       "year": "1980",
@@ -30801,6 +31856,28 @@
       "studio": "American Zoetrope",
       "poster": "https://image.tmdb.org/t/p/w300/fcijRCmB7yTtloh4Pumy9b1rkwU.jpg",
       "plexPoster": "http://192.168.68.200:32400/library/metadata/51241/thumb/1794705417?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+    },
+    {
+      "id": "plex_59971",
+      "title": "Once Upon a Crime...",
+      "year": "1992",
+      "rating": null,
+      "summary": "Phoebe and a fellow American in Rome find a dog with a $5000 reward. They take a train to the owner in Monte Carlo. She turns up murdered. They run and become suspects just as 3 other Americans on the train.",
+      "tagline": "Monte Carlo can be hard on tourists. This weekend it's murder!",
+      "duration": 94,
+      "genres": [
+        "Crime",
+        "Comedy"
+      ],
+      "cast": [
+        "John Candy",
+        "Jim Belushi",
+        "Cybill Shepherd"
+      ],
+      "director": "Eugene Levy",
+      "studio": "Ascot Film",
+      "poster": "https://image.tmdb.org/t/p/w300/13zU7il6WMJ0QlXTMokJyBYSsYE.jpg",
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/59971/thumb/1796782453?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_44483",
@@ -31854,6 +32931,28 @@
       "plexPoster": "http://192.168.68.200:32400/library/metadata/58138/thumb/1796520366?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
+      "id": "plex_60018",
+      "title": "Patriot Games",
+      "year": "1992",
+      "rating": 7.2,
+      "summary": "An ex-CIA analyst protects his family from IRA-fringe terrorists on his trail.",
+      "tagline": "Not for honor. Not for country. For his wife and child.",
+      "duration": 117,
+      "genres": [
+        "Action",
+        "Thriller"
+      ],
+      "cast": [
+        "Harrison Ford",
+        "Anne Archer",
+        "Thora Birch"
+      ],
+      "director": "Phillip Noyce",
+      "studio": "Paramount Pictures",
+      "poster": "https://image.tmdb.org/t/p/w300/9IT7gnszrRthduYxCLqaIkM55Un.jpg",
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/60018/thumb/1796782463?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+    },
+    {
       "id": "plex_50484",
       "title": "Patriots Day",
       "year": "2016",
@@ -32701,6 +33800,50 @@
       "plexPoster": "http://192.168.68.200:32400/library/metadata/50545/thumb/1794146276?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
+      "id": "plex_60115",
+      "title": "Point of No Return",
+      "year": "1993",
+      "rating": 4.8,
+      "summary": "Hardened criminal Maggie Hayward's consistent violence, even in police custody, ends in the execution chamber. However, top-secret US government agent 'Bob' arranges a staged death, so Maggie can be elaborately trained as a phantom killer and subdued into obedience.",
+      "tagline": "The government gave her a choice. Death. Or life as an assassin. Now, there's no turning back.",
+      "duration": 108,
+      "genres": [
+        "Drama",
+        "Thriller"
+      ],
+      "cast": [
+        "Bridget Fonda",
+        "Gabriel Byrne",
+        "Dermot Mulroney"
+      ],
+      "director": "John Badham",
+      "studio": "Warner Bros. Pictures",
+      "poster": "https://image.tmdb.org/t/p/w300/m8hefEVK6WHiCbMUBeHU0yZbQLB.jpg",
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/60115/thumb/1796782481?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+    },
+    {
+      "id": "plex_59996",
+      "title": "Poison Ivy",
+      "year": "1992",
+      "rating": 3.4,
+      "summary": "Ivy ('Drew Barrymore'), a sexy teen who lives with her aunt, moves in with a reclusive teen (Gilbert) and slowly works her way into the lives of her adopted family. The mother (Ladd) is sickly and can't sexually satisfy her husband (Skerritt) any more, and to the daughter's horror, Ivy begins seducing her father.",
+      "tagline": "Ivy thought her best friend had the perfect house, the perfect family, the perfect life. So she took them.",
+      "duration": 94,
+      "genres": [
+        "Drama",
+        "Thriller"
+      ],
+      "cast": [
+        "Drew Barrymore",
+        "Tom Skerritt",
+        "Sara Gilbert"
+      ],
+      "director": "Katt Shea",
+      "studio": "New Line Cinema",
+      "poster": "https://image.tmdb.org/t/p/w300/aBreWBGcu4ejlDo2U7ZPqilRGoQ.jpg",
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/59996/thumb/1796782459?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+    },
+    {
       "id": "plex_57607",
       "title": "Police Academy",
       "year": "1984",
@@ -33005,6 +34148,28 @@
       "studio": "20th Century Studios",
       "poster": "https://image.tmdb.org/t/p/w300/2XDQa6EmFHSA37j1t0w88vpWqj9.jpg",
       "plexPoster": "http://192.168.68.200:32400/library/metadata/55914/thumb/1795417963?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+    },
+    {
+      "id": "plex_59969",
+      "title": "Prelude to a Kiss",
+      "year": "1992",
+      "rating": 6.5,
+      "summary": "A couple fall in love despite the girl's pessimistic outlook. As they struggle to come to terms with their relationship, something supernatural happens that tests it.",
+      "tagline": "If you can't believe your eyes, trust your heart.",
+      "duration": 105,
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "cast": [
+        "Alec Baldwin",
+        "Meg Ryan",
+        "Kathy Bates"
+      ],
+      "director": "Norman René",
+      "studio": "Gruskoff/Levy Company",
+      "poster": "https://image.tmdb.org/t/p/w300/2jircyuuGwx7OtFcSMVVXW0fNvv.jpg",
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/59969/thumb/1796782451?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_45973",
@@ -34622,6 +35787,28 @@
       "plexPoster": "http://192.168.68.200:32400/library/metadata/46706/thumb/1793448183?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
+      "id": "plex_60142",
+      "title": "Rising Sun",
+      "year": "1993",
+      "rating": 3.2,
+      "summary": "When an escort girl is found dead in the offices of a Japanese company in Los Angeles, detectives Web Smith and John Connor act as liaison between the company's executives and the investigating cop Tom Graham.",
+      "tagline": "A collision of East and West. A conspiracy of seduction and murder. A battle between tradition and power. Business is war.",
+      "duration": 129,
+      "genres": [
+        "Drama",
+        "Mystery"
+      ],
+      "cast": [
+        "Sean Connery",
+        "Wesley Snipes",
+        "Tia Carrere"
+      ],
+      "director": "Philip Kaufman",
+      "studio": "Walrus & Associates",
+      "poster": "https://image.tmdb.org/t/p/w300/eaoTusWFLCDnIJOwlUaXiWmrLyt.jpg",
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/60142/thumb/1796782487?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+    },
+    {
       "id": "plex_57486",
       "title": "Risky Business",
       "year": "1983",
@@ -34705,7 +35892,7 @@
       "director": "Robert Redford",
       "studio": "Allied Filmmakers",
       "poster": "https://image.tmdb.org/t/p/w300/aVP45oS2cBL4WtZ1kB7r8uarruB.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/44168/thumb/1793447958?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/44168/thumb/1796782465?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_56208",
@@ -35234,6 +36421,28 @@
       "plexPoster": "http://192.168.68.200:32400/library/metadata/58201/thumb/1796520380?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
+      "id": "plex_60131",
+      "title": "Rudy",
+      "year": "1993",
+      "rating": 8.1,
+      "summary": "Rudy grew up in a steel mill town where most people ended up working, but wanted to play football at Notre Dame instead. There were only a couple of problems. His grades were a little low, his athletic skills were poor, and he was only half the size of the other players. But he had the drive and the spirit of 5 people and has set his sights upon joining the team.",
+      "tagline": "It's not the size of the dog in the fight, It's the size of the fight in the dog.",
+      "duration": 114,
+      "genres": [
+        "Drama",
+        "Biography"
+      ],
+      "cast": [
+        "Sean Astin",
+        "Jon Favreau",
+        "Ned Beatty"
+      ],
+      "director": "David Anspaugh",
+      "studio": "TriStar Pictures",
+      "poster": "https://image.tmdb.org/t/p/w300/fAbfTCRpjHe2rprXBly55KL1dL9.jpg",
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/60131/thumb/1796782484?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+    },
+    {
       "id": "plex_50553",
       "title": "Run All Night",
       "year": "2015",
@@ -35738,6 +36947,27 @@
       "plexPoster": "http://192.168.68.200:32400/library/metadata/49045/thumb/1793689381?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
+      "id": "plex_60065",
+      "title": "Scent of a Woman",
+      "year": "1992",
+      "rating": 8.1,
+      "summary": "Frank is a retired Lt. Col. in the US Army. He's blind and impossible to get along with. Charlie is at school and is looking forward to going to university; to help pay for a trip home for Christmas, he agrees to look after Frank over Thanksgiving. Frank's niece says this will be easy money, but she didn't reckon on Frank spending his Thanksgiving in New York.",
+      "tagline": "Frank Slade has a plan. It includes a weekend of fast cars, the tango, high living and a loaded forty five. And Charlie is coming along for the ride.",
+      "duration": 157,
+      "genres": [
+        "Drama"
+      ],
+      "cast": [
+        "Al Pacino",
+        "Chris O'Donnell",
+        "James Rebhorn"
+      ],
+      "director": "Martin Brest",
+      "studio": "Universal Pictures",
+      "poster": "https://image.tmdb.org/t/p/w300/4adI7IaveWb7EidYXfLb3MK3CgO.jpg",
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/60065/thumb/1796782471?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+    },
+    {
       "id": "plex_59781",
       "title": "Schindler's List",
       "year": "1993",
@@ -35758,6 +36988,27 @@
       "studio": "Amblin Entertainment",
       "poster": "https://image.tmdb.org/t/p/w300/sF1U4EUQS8YHUYjNl3pMGNIQyr0.jpg",
       "plexPoster": "http://192.168.68.200:32400/library/metadata/59781/thumb/1796772297?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+    },
+    {
+      "id": "plex_59984",
+      "title": "School Ties",
+      "year": "1992",
+      "rating": 6.1,
+      "summary": "In 1955, a star quarterback from a working-class family is given an opportunity to attend an elite New England preparatory school, but he is conflicted about whether or not to tell his Protestant classmates that he is Jewish.",
+      "tagline": "Just because you’re accepted doesn’t mean you belong.",
+      "duration": 107,
+      "genres": [
+        "Drama"
+      ],
+      "cast": [
+        "Brendan Fraser",
+        "Matt Damon",
+        "Chris O'Donnell"
+      ],
+      "director": "Robert Mandel",
+      "studio": "Paramount Pictures",
+      "poster": "https://image.tmdb.org/t/p/w300/h9u6VSyEPlF5L69QSzOh1eo4F5q.jpg",
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/59984/thumb/1796782456?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_50528",
@@ -37066,6 +38317,28 @@
       "plexPoster": "http://192.168.68.200:32400/library/metadata/45144/thumb/1793545043?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
+      "id": "plex_60052",
+      "title": "Sister Act",
+      "year": "1992",
+      "rating": 7.2,
+      "summary": "When a nightclub singer is forced to take refuge from the mob in a convent, she ends up turning the convent choir into a soulful chorus complete with a Motown repertoire, until the sudden celebrity of the choir jeopardizes her identity.",
+      "tagline": "No sex. No booze. No men. No way.",
+      "duration": 100,
+      "genres": [
+        "Comedy",
+        "Family"
+      ],
+      "cast": [
+        "Whoopi Goldberg",
+        "Maggie Smith",
+        "Kathy Najimy"
+      ],
+      "director": "Emile Ardolino",
+      "studio": "Touchstone Pictures",
+      "poster": "https://image.tmdb.org/t/p/w300/xZvVSZ0RTxIjblLV87vs7ADM12m.jpg",
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/60052/thumb/1796782469?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+    },
+    {
       "id": "plex_59734",
       "title": "Sister Act 2: Back in the Habit",
       "year": "1993",
@@ -37484,6 +38757,50 @@
       "plexPoster": "http://192.168.68.200:32400/library/metadata/52378/thumb/1794743728?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
+      "id": "plex_60046",
+      "title": "Sneakers",
+      "year": "1992",
+      "rating": 8.0,
+      "summary": "Martin Bishop is the head of a group of experts who specialize in testing security systems. When he is blackmailed by government agents into stealing a top-secret black box, the team finds themselves embroiled in a game of danger and intrigue. After they recover the box, they discover that it has the capability to decode all existing encryption systems around the world, and that the agents who hired them didn't work for the government after all.",
+      "tagline": "We could tell you what it's about. But then, of course, we'd have to kill you.",
+      "duration": 125,
+      "genres": [
+        "Comedy",
+        "Mystery"
+      ],
+      "cast": [
+        "Robert Redford",
+        "Sidney Poitier",
+        "David Strathairn"
+      ],
+      "director": "Phil Alden Robinson",
+      "studio": "Universal Pictures",
+      "poster": "https://image.tmdb.org/t/p/w300/l2pIGwCvpZEpBuMb55YBl6A04Jv.jpg",
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/60046/thumb/1796782468?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+    },
+    {
+      "id": "plex_60120",
+      "title": "Sniper",
+      "year": "1993",
+      "rating": 3.8,
+      "summary": "Tough guy Thomas Beckett is a US Marine working in the Panamanian jungle. His job is to seek out rebels and remove them using his sniper skills. Beckett is notorious for losing his partners on such missions. This time he's accompanied by crack marksman Richard Miller, who's more of an office-type. Together they plan to seek out an important rebel leader, whilst avoiding a rogue marksman who frequents this part of the jungle.",
+      "tagline": "One Shot. One Kill. No Exceptions.",
+      "duration": 99,
+      "genres": [
+        "Action",
+        "War"
+      ],
+      "cast": [
+        "Tom Berenger",
+        "Billy Zane",
+        "J.T. Walsh"
+      ],
+      "director": "Luis Llosa",
+      "studio": "TriStar Pictures",
+      "poster": "https://image.tmdb.org/t/p/w300/ayYsC7Jp2BxhCLWghOBWzZlO4FI.jpg",
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/60120/thumb/1796782482?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+    },
+    {
       "id": "plex_49082",
       "title": "Snitch",
       "year": "2013",
@@ -37616,6 +38933,28 @@
       "plexPoster": "http://192.168.68.200:32400/library/metadata/46297/thumb/1793448155?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
+      "id": "plex_60118",
+      "title": "So I Married an Axe Murderer",
+      "year": "1993",
+      "rating": 5.5,
+      "summary": "Avant-garde poet Charlie hasn't had much luck with women, but then he meets Harriet, the girl of his dreams.. or is it his nightmares? Harriet is wonderful, but Charlie begins to suspect that she is Mrs. X., a woman who marries men, then kills them.",
+      "tagline": "The honeymoon was killer.",
+      "duration": 93,
+      "genres": [
+        "Comedy",
+        "Crime"
+      ],
+      "cast": [
+        "Mike Myers",
+        "Nancy Travis",
+        "Anthony LaPaglia"
+      ],
+      "director": "Thomas Schlamme",
+      "studio": "TriStar Pictures",
+      "poster": "https://image.tmdb.org/t/p/w300/zQlpQDKDADKlgqfMs1E191ofDJU.jpg",
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/60118/thumb/1796782482?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+    },
+    {
       "id": "plex_58163",
       "title": "Soldier",
       "year": "1998",
@@ -37702,6 +39041,28 @@
       "studio": "Hawn / Sylbert Movie Company",
       "poster": "https://image.tmdb.org/t/p/w300/a52KpsmvLNdTdmDzw1fUrJONpfH.jpg",
       "plexPoster": "http://192.168.68.200:32400/library/metadata/58386/thumb/1796570008?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+    },
+    {
+      "id": "plex_60135",
+      "title": "Sommersby",
+      "year": "1993",
+      "rating": 6.2,
+      "summary": "A farmer returns home from the Civil War, but his wife begins to suspect that the man is an impostor.",
+      "tagline": "She knew his face. His touch. His voice. She knew everything about him ... But the truth.",
+      "duration": 113,
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "cast": [
+        "Jodie Foster",
+        "Richard Gere",
+        "Bill Pullman"
+      ],
+      "director": "Jon Amiel",
+      "studio": "Regency Enterprises",
+      "poster": "https://image.tmdb.org/t/p/w300/tAgQKLv0GK97Tr0bvdI66oXlEVb.jpg",
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/60135/thumb/1796782486?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_46343",
@@ -39266,6 +40627,28 @@
       "plexPoster": "http://192.168.68.200:32400/library/metadata/57553/thumb/1795783735?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
+      "id": "plex_60144",
+      "title": "Striking Distance",
+      "year": "1993",
+      "rating": 2.3,
+      "summary": "Demoted Pittsburgh cop Tom Hardy works river patrol while a serial killer targets women from his past, forcing him to conduct an unauthorized investigation to prove his innocence and expose a dirty cop.",
+      "tagline": "They shouldn't have put him in the water, if they didn't want him to make waves.",
+      "duration": 102,
+      "genres": [
+        "Action",
+        "Thriller"
+      ],
+      "cast": [
+        "Bruce Willis",
+        "Sarah Jessica Parker",
+        "Dennis Farina"
+      ],
+      "director": "Rowdy Herrington",
+      "studio": "Columbia Pictures",
+      "poster": "https://image.tmdb.org/t/p/w300/1bLazrQWJQhO6u58vJZXJZ3ZFDh.jpg",
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/60144/thumb/1796782487?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+    },
+    {
       "id": "plex_57327",
       "title": "Stripes",
       "year": "1981",
@@ -39550,6 +40933,28 @@
       "studio": "Ingenious Media",
       "poster": "https://image.tmdb.org/t/p/w300/oKGGeJ8qvm0UmClz43VJ31fzPP7.jpg",
       "plexPoster": "http://192.168.68.200:32400/library/metadata/46453/thumb/1793448164?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+    },
+    {
+      "id": "plex_60129",
+      "title": "Super Mario Bros.",
+      "year": "1993",
+      "rating": 2.6,
+      "summary": "Can you make a movie out of a video game? That's the question that is answered by this film. Mario Mario and Luigi Mario, two hard working plumbers find themselves in an alternate universe where evolved dinosaurs live in medium hi-tech squalor. They find themselves the only hope to save the Earth from invasion.",
+      "tagline": "This ain't no game.",
+      "duration": 105,
+      "genres": [
+        "Comedy",
+        "Fantasy"
+      ],
+      "cast": [
+        "Bob Hoskins",
+        "John Leguizamo",
+        "Dennis Hopper"
+      ],
+      "director": "Annabel Jankel, Rocky Morton",
+      "studio": "Hollywood Pictures",
+      "poster": "https://image.tmdb.org/t/p/w300/yt5bbMfKpg1nRr4k5edxs7tPK2m.jpg",
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/60129/thumb/1796782484?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_46985",
@@ -40386,6 +41791,28 @@
       "plexPoster": "http://192.168.68.200:32400/library/metadata/58227/thumb/1796520385?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
+      "id": "plex_60098",
+      "title": "The Thing Called Love",
+      "year": "1993",
+      "rating": 6.2,
+      "summary": "Miranda Presley moves from New York to Nashville to become a songwriter. At an unsuccessful audition she meets James Wright, a promising newcomer. They fall head-over-heels and after only a few days they marry but very soon they start to regret this action.",
+      "tagline": "Stand by your dream.",
+      "duration": 115,
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "cast": [
+        "River Phoenix",
+        "Samantha Mathis",
+        "Dermot Mulroney"
+      ],
+      "director": "Peter Bogdanovich",
+      "studio": "Paramount Pictures",
+      "poster": "https://image.tmdb.org/t/p/w300/xsxkXRFDYeGGMGkdvotCIhMJFPl.jpg",
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/60098/thumb/1796782478?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+    },
+    {
       "id": "plex_47040",
       "title": "Thirteen Days",
       "year": "2000",
@@ -40780,6 +42207,28 @@
       "studio": "Malpaso Productions",
       "poster": "https://image.tmdb.org/t/p/w300/530RZ2HsxAgKVO4joNFjAgucbri.jpg",
       "plexPoster": "http://192.168.68.200:32400/library/metadata/57922/thumb/1795955201?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+    },
+    {
+      "id": "plex_59995",
+      "title": "Thunderheart",
+      "year": "1992",
+      "rating": 9.5,
+      "summary": "An FBI man with Sioux background is sent to a reservation to help with a murder investigation, where he has to come to terms with his heritage. Slowly he rejects the intimidating tactics of his fellow FBI agents, who are not so interested in solving the crime as covering up an incriminating situation with the locals, and as he becomes more tuned to his heritage, the locals begin trusting him. Based on actual Reservation occurrences of the '70s.",
+      "tagline": "Two men from different worlds. Two cops after the same killer. Together they must uncover the secrets. Together they must discover the truth.",
+      "duration": 119,
+      "genres": [
+        "Mystery",
+        "Crime"
+      ],
+      "cast": [
+        "Val Kilmer",
+        "Sam Shepard",
+        "Graham Greene"
+      ],
+      "director": "Michael Apted",
+      "studio": "TriStar Pictures",
+      "poster": "https://image.tmdb.org/t/p/w300/uGbVd9gzRHk70E8WQPZcjiv6ZLk.jpg",
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/59995/thumb/1796782458?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_45184",
@@ -41305,6 +42754,28 @@
       "studio": "Legendary Pictures",
       "poster": "https://image.tmdb.org/t/p/w300/3NIzyXkfylsjflRKSz8Fts3lXzm.jpg",
       "plexPoster": "http://192.168.68.200:32400/library/metadata/19316/thumb/1793486762?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+    },
+    {
+      "id": "plex_60008",
+      "title": "Toys",
+      "year": "1992",
+      "rating": 2.7,
+      "summary": "Eccentric toymaker Kenneth Zevo (Donald O'Connor) last wish is that his brother, Leland (Sir Michael Gambon), takes over the running of the business. Leland is out of touch with toymaking and reality too. The business should really have been given to his nephew, Leslie (Robin Williams), who was much more like Kenneth. When Leland starts making weapons instead of toys, Leslie decides to take action.",
+      "tagline": "Laughter is a state of mind.",
+      "duration": 122,
+      "genres": [
+        "Comedy",
+        "Family"
+      ],
+      "cast": [
+        "Robin Williams",
+        "Michael Gambon",
+        "Joan Cusack"
+      ],
+      "director": "Barry Levinson",
+      "studio": "20th Century Fox",
+      "poster": "https://image.tmdb.org/t/p/w300/l0YBVvOvOxoOkggTZ70tNGvGQo4.jpg",
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/60008/thumb/1796782461?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_57501",
@@ -41878,6 +43349,28 @@
       "plexPoster": "http://192.168.68.200:32400/library/metadata/14208/thumb/1788075240?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
+      "id": "plex_60043",
+      "title": "Twin Peaks: Fire Walk with Me",
+      "year": "1992",
+      "rating": 6.7,
+      "summary": "Laura Palmer's harrowing final days are chronicled one year after the murder of Teresa Banks, a resident of Twin Peaks' neighboring town.",
+      "tagline": "In a town like Twin Peaks, no one is innocent.",
+      "duration": 91,
+      "genres": [
+        "Drama",
+        "Horror"
+      ],
+      "cast": [
+        "Sheryl Lee",
+        "Ray Wise",
+        "Mädchen Amick"
+      ],
+      "director": "David Lynch",
+      "studio": "CiBy Pictures",
+      "poster": "https://image.tmdb.org/t/p/w300/mxsGXqetGnirf99qapYd5MMY1VL.jpg",
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/60043/thumb/1796782467?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+    },
+    {
       "id": "plex_58639",
       "title": "Twister",
       "year": "1996",
@@ -42186,6 +43679,28 @@
       "plexPoster": "http://192.168.68.200:32400/library/metadata/57472/thumb/1795783721?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
+      "id": "plex_60050",
+      "title": "Under Siege",
+      "year": "1992",
+      "rating": 8.3,
+      "summary": "Former Navy SEAL, Casey Ryback, is the only person capable of stopping a group of terrorists led by a rogue former CIA agent who seize the USS Missouri, a U.S. Navy battleship, in an attempt to steal its nuclear arsenal.",
+      "tagline": "In 1992 a battleship's been sabotaged by nuclear pirates out to steal its warheads. Now, surrounded by terrorists, a lone man stands with a deadly plan of attack.",
+      "duration": 103,
+      "genres": [
+        "Action",
+        "Thriller"
+      ],
+      "cast": [
+        "Steven Seagal",
+        "Tommy Lee Jones",
+        "Gary Busey"
+      ],
+      "director": "Andrew Davis",
+      "studio": "Regency Enterprises",
+      "poster": "https://image.tmdb.org/t/p/w300/yWmplt9FNu43OpuZtddn8uCdad4.jpg",
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/60050/thumb/1796782469?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+    },
+    {
       "id": "plex_58462",
       "title": "Under Siege 2: Dark Territory",
       "year": "1995",
@@ -42224,6 +43739,28 @@
       "studio": "",
       "poster": "https://image.tmdb.org/t/p/w300/55wmcXJIDYITr7JDijJTdvwSaAv.jpg",
       "plexPoster": "http://192.168.68.200:32400/library/metadata/47143/thumb/1793691721?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+    },
+    {
+      "id": "plex_60079",
+      "title": "Undercover Blues",
+      "year": "1993",
+      "rating": 3.9,
+      "summary": "A wise-cracking husband and wife team of ex-Spies arrive in New Orleans on maternity leave with their baby girl. There they are hassled by muggers, the police and their FBI boss, who wants them to do just-one-more job.",
+      "tagline": "Intelligence runs in the family.",
+      "duration": 90,
+      "genres": [
+        "Comedy",
+        "Crime"
+      ],
+      "cast": [
+        "Kathleen Turner",
+        "Dennis Quaid",
+        "Fiona Shaw"
+      ],
+      "director": "Herbert Ross",
+      "studio": "Metro-Goldwyn-Mayer",
+      "poster": "https://image.tmdb.org/t/p/w300/etF4xfCH4HlAajRVX9u73oy13PH.jpg",
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/60079/thumb/1796782473?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_47322",
@@ -42270,6 +43807,28 @@
       "plexPoster": "http://192.168.68.200:32400/library/metadata/14221/thumb/1794705397?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
+      "id": "plex_60073",
+      "title": "Unforgiven",
+      "year": "1992",
+      "rating": 9.6,
+      "summary": "William Munny is a retired, once-ruthless killer turned gentle widower and hog farmer. To help support his two motherless children, he accepts one last bounty-hunter mission to find the men who brutalized a prostitute. Joined by his former partner and a cocky greenhorn, he takes on a corrupt sheriff.",
+      "tagline": "Some legends will never be forgotten. Some wrongs can never be forgiven.",
+      "duration": 131,
+      "genres": [
+        "Western",
+        "Drama"
+      ],
+      "cast": [
+        "Clint Eastwood",
+        "Gene Hackman",
+        "Morgan Freeman"
+      ],
+      "director": "Clint Eastwood",
+      "studio": "Warner Bros. Pictures",
+      "poster": "https://image.tmdb.org/t/p/w300/54roTwbX9fltg85zjsmrooXAs12.jpg",
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/60073/thumb/1796782472?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+    },
+    {
       "id": "plex_46720",
       "title": "The Unholy Trinity",
       "year": "2025",
@@ -42314,6 +43873,28 @@
       "plexPoster": "http://192.168.68.200:32400/library/metadata/20984/thumb/1795419532?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
+      "id": "plex_60026",
+      "title": "Universal Soldier",
+      "year": "1992",
+      "rating": 3.4,
+      "summary": "An elite team of soldiers has been used against terrorists where they use astounding physical capabilities to overcome them. Victoria, a reporter, follows them and discovers a part of their secret. When one of the team kills her cameraman she tries to escape. Luc, one of the soldiers begins to have flashbacks and turns sides and helps her as the remainder of the team follows to protect their secrets.",
+      "tagline": "Almost human. Almost perfect. Almost under control.",
+      "duration": 103,
+      "genres": [
+        "Action",
+        "Science Fiction"
+      ],
+      "cast": [
+        "Jean-Claude Van Damme",
+        "Dolph Lundgren",
+        "Ally Walker"
+      ],
+      "director": "Roland Emmerich",
+      "studio": "Carolco Pictures",
+      "poster": "https://image.tmdb.org/t/p/w300/fp0mWrHl1SW9PhP8QcsgYPoVYFc.jpg",
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/60026/thumb/1796782464?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+    },
+    {
       "id": "plex_47144",
       "title": "Unknown",
       "year": "2011",
@@ -42334,6 +43915,28 @@
       "studio": "Panda Productions",
       "poster": "https://image.tmdb.org/t/p/w300/zCuenUdbo0GQzqtj64a2Y8gcbiK.jpg",
       "plexPoster": "http://192.168.68.200:32400/library/metadata/47144/thumb/1793448236?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+    },
+    {
+      "id": "plex_59998",
+      "title": "Unlawful Entry",
+      "year": "1992",
+      "rating": 7.2,
+      "summary": "When Michael and Karen Carr’s home is robbed, the couple strike up a friendship with duty officer Pete Davis. But the disturbed cop develops an intense fixation on Karen, and his idea of friendship soon turns into a dangerous obsession, making him the Carrs’ worst nightmare.",
+      "tagline": "A man obsessed will do anything for love... A cop obsessed can get away with it.",
+      "duration": 111,
+      "genres": [
+        "Thriller",
+        "Crime"
+      ],
+      "cast": [
+        "Kurt Russell",
+        "Ray Liotta",
+        "Madeleine Stowe"
+      ],
+      "director": "Jonathan Kaplan",
+      "studio": "Largo Entertainment",
+      "poster": "https://image.tmdb.org/t/p/w300/qt1pESASA3w4xOOPwZS3YRlcYhL.jpg",
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/59998/thumb/1796782459?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_47146",
@@ -42576,6 +44179,28 @@
       "studio": "Universal Pictures",
       "poster": "https://image.tmdb.org/t/p/w300/gsFun8nATm52aGHeT8ueAel98nE.jpg",
       "plexPoster": "http://192.168.68.200:32400/library/metadata/14965/thumb/1788164097?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+    },
+    {
+      "id": "plex_60109",
+      "title": "The Vanishing",
+      "year": "1993",
+      "rating": 4.7,
+      "summary": "Barney teaches chemisty, and is planning to abduct a woman. Despite methodical planning and countless trial runs he always manages to mess things up. Then Diane, who is traveling with her boyfriend Jeff, unwittingly makes herself an easy target. The story is mainly from Jeff's viewpoint, as he searches for Diane. Barney watches him.",
+      "tagline": "Obsession is the ultimate weapon.",
+      "duration": 117,
+      "genres": [
+        "Mystery",
+        "Thriller"
+      ],
+      "cast": [
+        "Jeff Bridges",
+        "Kiefer Sutherland",
+        "Nancy Travis"
+      ],
+      "director": "George Sluizer",
+      "studio": "20th Century Fox",
+      "poster": "https://image.tmdb.org/t/p/w300/cyOC0KO1aMikFHPBnZ0OG63TLzO.jpg",
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/60109/thumb/1796782480?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_58266",
@@ -43201,6 +44826,28 @@
       "plexPoster": "http://192.168.68.200:32400/library/metadata/57493/thumb/1795783726?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
+      "id": "plex_60075",
+      "title": "Warlock: The Armageddon",
+      "year": "1993",
+      "rating": null,
+      "summary": "Every six hundred years, a great evil has the opportunity to escape and unleash Armageddon. A group of five stones has the power to either free the evil, or banish it for another six hundred years. An order of Druids battles with a Warlock determined to unleash his father upon the world.",
+      "tagline": "When he comes... All hell breaks loose.",
+      "duration": 98,
+      "genres": [
+        "Horror",
+        "Science Fiction"
+      ],
+      "cast": [
+        "Julian Sands",
+        "Chris Young",
+        "Paula Marshall"
+      ],
+      "director": "Anthony Hickox",
+      "studio": "Tapestry Films",
+      "poster": "https://image.tmdb.org/t/p/w300/qpRtxbnLb0qFP93db5vwDDXvWz2.jpg",
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/60075/thumb/1796782473?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+    },
+    {
       "id": "plex_47207",
       "title": "Warlord",
       "year": "2025",
@@ -43421,6 +45068,28 @@
       "plexPoster": "http://192.168.68.200:32400/library/metadata/57887/thumb/1795955194?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
+      "id": "plex_60121",
+      "title": "Wayne's World 2",
+      "year": "1993",
+      "rating": 5.6,
+      "summary": "Wayne is back, this time trying to organize a rock festival with help from friend Garth and the spirit of Jim Morrison (Doors). Meanwhile, his girlfriend's manager is busy trying to woo her away from Wayne and move her to LA. Life gets interesting when Wayne must rush from the concert to try and stop the wedding. Aerosmith are featured at the concert.",
+      "tagline": "You'll laugh again! You'll cry again!! You'll hurl again!!!",
+      "duration": 95,
+      "genres": [
+        "Comedy",
+        "Music"
+      ],
+      "cast": [
+        "Mike Myers",
+        "Dana Carvey",
+        "Christopher Walken"
+      ],
+      "director": "Stephen Surjik",
+      "studio": "Paramount Pictures",
+      "poster": "https://image.tmdb.org/t/p/w300/72TBNPN06oo1myHqihwcCQVDl48.jpg",
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/60121/thumb/1796782483?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+    },
+    {
       "id": "plex_49256",
       "title": "We're the Millers",
       "year": "2013",
@@ -43507,6 +45176,28 @@
       "studio": "Robert Simonds Productions",
       "poster": "https://image.tmdb.org/t/p/w300/zVvyTrcZQb7kC2DPDzyo25WcxXp.jpg",
       "plexPoster": "http://192.168.68.200:32400/library/metadata/58178/thumb/1796520375?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+    },
+    {
+      "id": "plex_60087",
+      "title": "Weekend at Bernie's II",
+      "year": "1993",
+      "rating": 1.4,
+      "summary": "Everybody's favorite stiff is back! Working fools Larry Wilson and Richard Parker have uncovered a dirty, little secret: Their former boss, Bernie Lomax, embezzled $2 million and placed it in a safe deposit box in the Caribbean. Now, the boys are ready to go after the loot, but they can't do it alone -- they need poor Bernie's help. Can the buddies give their ex-boss new life?",
+      "tagline": "You don't have to stop partying just because you've stopped breathing.",
+      "duration": 89,
+      "genres": [
+        "Comedy",
+        "Adventure"
+      ],
+      "cast": [
+        "Andrew McCarthy",
+        "Jonathan Silverman",
+        "Terry Kiser"
+      ],
+      "director": "Robert Klane",
+      "studio": "Artimm",
+      "poster": "https://image.tmdb.org/t/p/w300/ylN3DZEPCnn60ecGq01y0AyWsTQ.jpg",
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/60087/thumb/1796782474?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_56691",
@@ -43682,6 +45373,28 @@
       "studio": "Paramount Pictures",
       "poster": "https://image.tmdb.org/t/p/w300/8FxWgsfDNosewo7H65oE4QkOb7g.jpg",
       "plexPoster": "http://192.168.68.200:32400/library/metadata/47215/thumb/1796772292?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+    },
+    {
+      "id": "plex_60133",
+      "title": "What's Love Got to Do with It",
+      "year": "1993",
+      "rating": 9.6,
+      "summary": "The story of singer Tina Turner's rise to stardom and how she gained the courage to break free from her abusive husband, Ike Turner.",
+      "tagline": "Who Needs A Heart When A Heart Can Be Broken?",
+      "duration": 118,
+      "genres": [
+        "Drama",
+        "Biography"
+      ],
+      "cast": [
+        "Angela Bassett",
+        "Laurence Fishburne",
+        "Vanessa Bell Calloway"
+      ],
+      "director": "Brian Gibson",
+      "studio": "Touchstone Pictures",
+      "poster": "https://image.tmdb.org/t/p/w300/btC4819GhihmkCELqO3qgepNGos.jpg",
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/60133/thumb/1796782485?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_47219",
@@ -43924,6 +45637,28 @@
       "studio": "Columbia Pictures",
       "poster": "https://image.tmdb.org/t/p/w300/6TeIVKPw7nXXWy2zKmDmlnSwzb7.jpg",
       "plexPoster": "http://192.168.68.200:32400/library/metadata/49257/thumb/1793543368?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+    },
+    {
+      "id": "plex_60014",
+      "title": "White Men Can't Jump",
+      "year": "1992",
+      "rating": 7.5,
+      "summary": "Billy and Sydney think they're the best basketball hustlers in town, so when they join forces, nothing can stop them, except each other. To add to their problems, Billy owes money and is being chased by a pair of gangster types.",
+      "tagline": "It ain't easy being this good.",
+      "duration": 117,
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "cast": [
+        "Woody Harrelson",
+        "Wesley Snipes",
+        "Rosie Perez"
+      ],
+      "director": "Ron Shelton",
+      "studio": "20th Century Fox",
+      "poster": "https://image.tmdb.org/t/p/w300/jnI05Z2Cm9ACEJo8FGen7tdHKLl.jpg",
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/60014/thumb/1796782462?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_47235",
@@ -44800,6 +46535,28 @@
       "studio": "QC Entertainment",
       "poster": "https://image.tmdb.org/t/p/w300/A2YlIrzypvhS3vTFMcDkG3xLvac.jpg",
       "plexPoster": "http://192.168.68.200:32400/library/metadata/56604/thumb/1795364797?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+    },
+    {
+      "id": "plex_60017",
+      "title": "Wuthering Heights",
+      "year": "1992",
+      "rating": 3.1,
+      "summary": "Heathcliff is Cathy Earnshaw's foster brother; more than that, he is her other half. When forces within and without tear them apart, Heathcliff wreaks vengeance on those he holds responsible, even into a second generation.",
+      "tagline": "A passion. An obsession. A love that destroyed everyone it touched.",
+      "duration": 106,
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "cast": [
+        "Juliette Binoche",
+        "Ralph Fiennes",
+        "Janet McTeer"
+      ],
+      "director": "Peter Kosminsky",
+      "studio": "Paramount Pictures",
+      "poster": "https://image.tmdb.org/t/p/w300/lV8zMPqaK8Qg39zKLzfvnYkiBiC.jpg",
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/60017/thumb/1796782462?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_47294",
