@@ -1,6 +1,6 @@
 {
-  "synced": "2026-12-15T06:22:31.673659",
-  "count": 2437,
+  "synced": "2026-12-16T06:04:02.366190",
+  "count": 2466,
   "movies": [
     {
       "id": "plex_48175",
@@ -2305,7 +2305,7 @@
       "director": "Guy Ritchie",
       "studio": "Walt Disney Pictures",
       "poster": "https://image.tmdb.org/t/p/w300/eLFfl7vS8dkeG1hKp5mwbm37V83.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/51617/thumb/1794705438?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/51617/thumb/1797412462?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_44216",
@@ -2460,6 +2460,28 @@
       "studio": "20th Century Fox",
       "poster": "https://image.tmdb.org/t/p/w300/xh5wI0UoW7DfS1IyLy3d2CgrCEP.jpg",
       "plexPoster": "http://192.168.68.200:32400/library/metadata/60062/thumb/1796782471?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+    },
+    {
+      "id": "plex_61021",
+      "title": "Aliens",
+      "year": "1986",
+      "rating": 9.3,
+      "summary": "Ripley, the sole survivor of the Nostromo's deadly encounter with the monstrous Alien, returns to Earth after drifting through space in hypersleep for 57 years. Although her story is initially met with skepticism, she agrees to accompany a team of Colonial Marines back to LV-426.",
+      "tagline": "This time it's war.",
+      "duration": 154,
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "cast": [
+        "Sigourney Weaver",
+        "Carrie Henn",
+        "Michael Biehn"
+      ],
+      "director": "James Cameron",
+      "studio": "SLM Production Group",
+      "poster": "https://image.tmdb.org/t/p/w300/r1x5JGpyqZU8PYhbs4UcrO1Xb6x.jpg",
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/61021/thumb/1797416409?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_51673",
@@ -2679,7 +2701,7 @@
       "director": "Albert Hughes",
       "studio": "Studio 8",
       "poster": "https://image.tmdb.org/t/p/w300/afdZAIcAQscziqVtsEoh2PwsYTW.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/51893/thumb/1794727101?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/51893/thumb/1797412479?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_46528",
@@ -3377,7 +3399,7 @@
       "director": "Andrew Niccol",
       "studio": "K5 Film",
       "poster": "https://image.tmdb.org/t/p/w300/xhBTO9n3fxy3HJt7WlR9h9vvVmk.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/51481/thumb/1794726271?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/51481/thumb/1797412457?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_60405",
@@ -3486,7 +3508,7 @@
       ],
       "director": "Peyton Reed",
       "studio": "Marvel Studios",
-      "poster": "https://image.tmdb.org/t/p/w300/cFQEO687n1K6umXbInzocxcnAQz.jpg",
+      "poster": "https://image.tmdb.org/t/p/w300/4YDAODnSkxtPjvDDSJjm1JLIz0i.jpg",
       "plexPoster": "http://192.168.68.200:32400/library/metadata/49796/thumb/1793583695?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
@@ -3903,7 +3925,7 @@
       "director": "Kenneth Branagh",
       "studio": "Tribeca Productions",
       "poster": "https://image.tmdb.org/t/p/w300/tI8ocADh22GtQFV28vGHaBZVb0U.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/51253/thumb/1794705418?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/51253/thumb/1797412432?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_57310",
@@ -4211,7 +4233,7 @@
       "director": "Tate Taylor",
       "studio": "Freckle Films",
       "poster": "https://image.tmdb.org/t/p/w300/qzA87Wf4jo1h8JMk9GilyIYvwsA.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/51304/thumb/1794705423?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/51304/thumb/1797412443?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_55713",
@@ -5940,6 +5962,28 @@
       "plexPoster": "http://192.168.68.200:32400/library/metadata/44356/thumb/1793447976?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
+      "id": "plex_60986",
+      "title": "Big Trouble in Little China",
+      "year": "1986",
+      "rating": 6.5,
+      "summary": "Truck driver Jack Burton gets embroiled in a supernatural battle when his best friend Wang Chi's green-eyed fiancée is kidnapped by henchmen of the sorcerer Lo Pan, who must marry a girl with green eyes in order to return to the human realm.",
+      "tagline": "Jack Burton's in for some serious trouble and you're in for some serious fun.",
+      "duration": 100,
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "cast": [
+        "Kurt Russell",
+        "Kim Cattrall",
+        "Dennis Dun"
+      ],
+      "director": "John Carpenter",
+      "studio": "Taft Entertainment Pictures",
+      "poster": "https://image.tmdb.org/t/p/w300/gI2Qs1yTTj3NcESJyttCkbmJ4k9.jpg",
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/60986/thumb/1797416405?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+    },
+    {
       "id": "plex_47615",
       "title": "The Big Year",
       "year": "2011",
@@ -6306,7 +6350,7 @@
       "director": "Ashley Avis",
       "studio": "Constantin Film",
       "poster": "https://image.tmdb.org/t/p/w300/5ZjMNJJabwBEnGVQoR2yoMEL9um.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/51254/thumb/1794705419?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/51254/thumb/1797412434?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_60697",
@@ -6833,7 +6877,7 @@
       "director": "Kay Cannon",
       "studio": "Hurwitz & Schlossberg Productions",
       "poster": "https://image.tmdb.org/t/p/w300/uvlUQXg0AlpGzKukO11K7QtW3Yu.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/51858/thumb/1794726499?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/51858/thumb/1797412474?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_51355",
@@ -6852,10 +6896,10 @@
         "Eiza González",
         "Sam Heughan"
       ],
-      "director": "David S. F. Wilson",
+      "director": "Dave Wilson",
       "studio": "Original Film",
       "poster": "https://image.tmdb.org/t/p/w300/8WUVHemHFH2ZIP6NWkwlHWsyrEL.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/51355/thumb/1794705426?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/51355/thumb/1797412449?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_60765",
@@ -7185,7 +7229,7 @@
       "director": "Philip Barantini",
       "studio": "Ascendant Films",
       "poster": "https://image.tmdb.org/t/p/w300/kdkk7OBnIL1peW2zwcAAp6O54Jo.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/50918/thumb/1794705392?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/50918/thumb/1797412397?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_44433",
@@ -7273,7 +7317,7 @@
       "director": "Bill Holderman",
       "studio": "June Pictures",
       "poster": "https://image.tmdb.org/t/p/w300/6ORGBbOA45pfKQXvntPf46NoFGO.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/51457/thumb/1794705430?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/51457/thumb/1797412455?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_47802",
@@ -7798,7 +7842,7 @@
       ],
       "director": "John Woo",
       "studio": "The Mark Gordon Company",
-      "poster": "https://image.tmdb.org/t/p/w300/iBPMwYYJFvdCBkXrwV75peo5Lz2.jpg",
+      "poster": "https://image.tmdb.org/t/p/w300/bBD1PD0RTRuwl0NrSvQEXrmcxZK.jpg",
       "plexPoster": "http://192.168.68.200:32400/library/metadata/58620/thumb/1796570060?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
@@ -8041,7 +8085,7 @@
       "director": "Travis Knight",
       "studio": "Paramount Pictures",
       "poster": "https://image.tmdb.org/t/p/w300/fw02ONlDhrYjTSZV8XO6hhU3ds3.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/52133/thumb/1794705458?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/52133/thumb/1797412493?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_46547",
@@ -8457,7 +8501,7 @@
       "director": "Chris Sanders",
       "studio": "3 Arts Entertainment",
       "poster": "https://image.tmdb.org/t/p/w300/33VdppGbeNxICrFUtW2WpGHvfYc.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/51356/thumb/1794705426?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/51356/thumb/1797412450?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_60857",
@@ -9286,7 +9330,7 @@
       "director": "Doug Liman",
       "studio": "Quadrant Pictures",
       "poster": "https://image.tmdb.org/t/p/w300/xAYGdGBGptNkisXRpmhZSry6SPF.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/50970/thumb/1794705399?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/50970/thumb/1797412405?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_44544",
@@ -9468,7 +9512,7 @@
       "id": "plex_51992",
       "title": "Christopher Robin",
       "year": "2018",
-      "rating": 7.3,
+      "rating": 7.2,
       "summary": "An adult Christopher Robin, who is now focused on his new life, work, and family, suddenly meets his old friend Winnie the Pooh, who returns to his unforgotten childhood past to help him return to the Hundred Acre Wood and help find Pooh's lost friends.",
       "tagline": "Sooner or later, your past catches up to you.",
       "duration": 104,
@@ -9484,7 +9528,7 @@
       "director": "Marc Forster",
       "studio": "Walt Disney Pictures",
       "poster": "https://image.tmdb.org/t/p/w300/i6Ytex4d3CdfIKJFxB5v5vh24vb.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/51992/thumb/1794726268?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/51992/thumb/1797412487?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_44549",
@@ -10058,6 +10102,28 @@
       "plexPoster": "http://192.168.68.200:32400/library/metadata/57268/thumb/1795783684?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
+      "id": "plex_60978",
+      "title": "Cobra",
+      "year": "1986",
+      "rating": 2.7,
+      "summary": "A tough-on-crime street cop must protect the only surviving witness to a strange murderous cult with far-reaching plans.",
+      "tagline": "Crime is a disease. Meet the cure.",
+      "duration": 87,
+      "genres": [
+        "Action",
+        "Crime"
+      ],
+      "cast": [
+        "Sylvester Stallone",
+        "Brigitte Nielsen",
+        "Reni Santoni"
+      ],
+      "director": "George P. Cosmatos",
+      "studio": "The Cannon Group",
+      "poster": "https://image.tmdb.org/t/p/w300/rCN9c1NfxjfgMkTPFATOzUkNEyg.jpg",
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/60978/thumb/1797416403?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+    },
+    {
       "id": "plex_56391",
       "title": "Cocaine Bear",
       "year": "2023",
@@ -10254,6 +10320,28 @@
       "studio": "Majestic Film",
       "poster": "https://image.tmdb.org/t/p/w300/p7oGFkMGaQR27R1olN9RoMzg4vS.jpg",
       "plexPoster": "http://192.168.68.200:32400/library/metadata/50475/thumb/1796679873?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+    },
+    {
+      "id": "plex_60934",
+      "title": "The Color of Money",
+      "year": "1986",
+      "rating": 8.6,
+      "summary": "Former pool hustler \"Fast Eddie\" Felson decides he wants to return to the game by taking a pupil. He meets talented but green Vincent Lauria and proposes a partnership. As they tour pool halls, Eddie teaches Vincent the tricks of scamming, but he eventually grows frustrated with Vincent's showboat antics, leading to an argument and a falling-out. Eddie takes up playing again and soon crosses paths with Vincent as an opponent.",
+      "tagline": "The Hustler isn't what he used to be. But he has the next best thing. A kid who is.",
+      "duration": 120,
+      "genres": [
+        "Drama",
+        "Sport"
+      ],
+      "cast": [
+        "Paul Newman",
+        "Tom Cruise",
+        "Mary Elizabeth Mastrantonio"
+      ],
+      "director": "Martin Scorsese",
+      "studio": "Touchstone Pictures",
+      "poster": "https://image.tmdb.org/t/p/w300/dVdnHmdQu3JtLAAksjTmTEF76gD.jpg",
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/60934/thumb/1797416396?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_59869",
@@ -11000,7 +11088,7 @@
       "director": "Jon M. Chu",
       "studio": "SK Global Entertainment",
       "poster": "https://image.tmdb.org/t/p/w300/1XxL4LJ5WHdrcYcihEZUCgNCpAW.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/52058/thumb/1794705456?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/52058/thumb/1797412491?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_56434",
@@ -11179,6 +11267,28 @@
       "plexPoster": "http://192.168.68.200:32400/library/metadata/58478/thumb/1796570027?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
+      "id": "plex_60963",
+      "title": "Crocodile Dundee",
+      "year": "1986",
+      "rating": 8.7,
+      "summary": "An American reporter travels to the Australian outback to meet eccentric poacher Mick \"Crocodile\" Dundee and invites him to New York City, where he comes face-to-face with the complexities of modern life.",
+      "tagline": "There's a little of him in all of us.",
+      "duration": 95,
+      "genres": [
+        "Adventure",
+        "Comedy"
+      ],
+      "cast": [
+        "Paul Hogan",
+        "Linda Kozlowski",
+        "Mark Blum"
+      ],
+      "director": "Peter Faiman",
+      "studio": "Rimfire Films",
+      "poster": "https://image.tmdb.org/t/p/w300/pduPduL1ub5kok3lPYT15ryC9L6.jpg",
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/60963/thumb/1797416401?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+    },
+    {
       "id": "plex_60745",
       "title": "Crocodile Dundee II",
       "year": "1988",
@@ -11308,7 +11418,7 @@
       "director": "Craig Gillespie",
       "studio": "Walt Disney Pictures",
       "poster": "https://image.tmdb.org/t/p/w300/hjS9mH8KvRiGHgjk6VUZH7OT0Ng.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/51096/thumb/1794705411?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/51096/thumb/1797412419?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_60427",
@@ -11593,7 +11703,7 @@
       "director": "David Hackl",
       "studio": "Minds Eye Entertainment",
       "poster": "https://image.tmdb.org/t/p/w300/8RqdjlPjyN59FnMkw5nnpaRXJde.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/50877/thumb/1794705390?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/50877/thumb/1797406136?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_44627",
@@ -13475,7 +13585,7 @@
       "director": "Stephen Gaghan",
       "studio": "Universal Pictures",
       "poster": "https://image.tmdb.org/t/p/w300/3Nt3v1uzUgfSuVARD1AnI9g9Zl9.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/51370/thumb/1794705427?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/51370/thumb/1797412452?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_48667",
@@ -14278,7 +14388,7 @@
       "director": "Denis Villeneuve",
       "studio": "Legendary Pictures",
       "poster": "https://image.tmdb.org/t/p/w300/v1tRXZ4JtD2Iv6fjkPvT4GiwslV.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/51188/thumb/1794726271?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/51188/thumb/1797412422?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_44727",
@@ -14607,7 +14717,7 @@
       "director": "Robert Townsend",
       "studio": "Eddie Murphy Productions",
       "poster": "https://image.tmdb.org/t/p/w300/irVU3PHIdg36Rh8tSKnKCdmHLEO.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/60833/thumb/1797332594?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/60833/thumb/1797404660?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_44759",
@@ -15478,7 +15588,7 @@
       "director": "Steven C. Miller",
       "studio": "Leomus Pictures",
       "poster": "https://image.tmdb.org/t/p/w300/A6tb8JNrie2qT8JC2tGqshayuck.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/51934/thumb/1794705452?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/51934/thumb/1797412484?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_44796",
@@ -15939,7 +16049,7 @@
       "director": "Sam Hargrave",
       "studio": "AGBO",
       "poster": "https://image.tmdb.org/t/p/w300/nygOUcBKPHFTbxsYRFZVePqgPK6.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/51419/thumb/1794705429?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/51419/thumb/1797412454?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_56409",
@@ -16028,6 +16138,28 @@
       "studio": "Gravitas Ventures",
       "poster": "https://image.tmdb.org/t/p/w300/8zPExowfpfZOTpS1W4J7G27lH4H.jpg",
       "plexPoster": "http://192.168.68.200:32400/library/metadata/44835/thumb/1795524319?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+    },
+    {
+      "id": "plex_60931",
+      "title": "F/X",
+      "year": "1986",
+      "rating": 9.2,
+      "summary": "A special effects wizard is hired by federal agents to fake a mobster's assassination, only to realize he has been set up as a scapegoat, forcing him to use his cinematic illusions to survive a lethal game of cat and mouse.",
+      "tagline": "Murder by illusion.",
+      "duration": 109,
+      "genres": [
+        "Thriller",
+        "Action"
+      ],
+      "cast": [
+        "Bryan Brown",
+        "Brian Dennehy",
+        "Diane Venora"
+      ],
+      "director": "Robert Mandel",
+      "studio": "Orion Pictures",
+      "poster": "https://image.tmdb.org/t/p/w300/dxqWgIQkwFVCSkB64EjD3fc1lwG.jpg",
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/60931/thumb/1797416395?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_60502",
@@ -16423,7 +16555,7 @@
       "director": "Jeff Wadlow",
       "studio": "Blumhouse Productions",
       "poster": "https://image.tmdb.org/t/p/w300/8ZMrZGGW65ePWIgRn1260nA1uUm.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/51305/thumb/1794705423?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/51305/thumb/1797412444?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_60034",
@@ -16489,7 +16621,7 @@
       "director": "David Leitch",
       "studio": "Chris Morgan Productions",
       "poster": "https://image.tmdb.org/t/p/w300/qRyy2UmjC5ur9bDi3kpNNRCc5nc.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/51695/thumb/1794705441?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/51695/thumb/1797412466?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_57390",
@@ -16732,6 +16864,27 @@
       "studio": "Gaumont",
       "poster": "https://image.tmdb.org/t/p/w300/1ulQDewUG4KKHOhpXdGKm3GdLFq.jpg",
       "plexPoster": "http://192.168.68.200:32400/library/metadata/60441/thumb/1797074646?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+    },
+    {
+      "id": "plex_60989",
+      "title": "Ferris Bueller's Day Off",
+      "year": "1986",
+      "rating": 8.5,
+      "summary": "A brash, cocky high school senior, tired of skipping school to spend a boring day at home, is determined to enjoy an epic day roaring around his favorite Chicago sites, enlisting his best friend and girlfriend to join him on the adventure.",
+      "tagline": "Leisure rules.",
+      "duration": 103,
+      "genres": [
+        "Comedy"
+      ],
+      "cast": [
+        "Matthew Broderick",
+        "Alan Ruck",
+        "Mia Sara"
+      ],
+      "director": "John Hughes",
+      "studio": "Paramount Pictures",
+      "poster": "https://image.tmdb.org/t/p/w300/9LTQNCvoLsKXP0LtaKAaYVtRaQL.jpg",
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/60989/thumb/1797416406?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_60061",
@@ -16995,7 +17148,7 @@
       "director": "Miguel Sapochnik",
       "studio": "Amblin Entertainment",
       "poster": "https://image.tmdb.org/t/p/w300/eEJtzD1F05xDipFEDY98CTH5yZn.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/51006/thumb/1794705401?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/51006/thumb/1797412410?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_44841",
@@ -17434,6 +17587,28 @@
       "studio": "Miramax",
       "poster": "https://image.tmdb.org/t/p/w300/uIcgXQYm2eqguUaYdbolQ4LWpMy.jpg",
       "plexPoster": "http://192.168.68.200:32400/library/metadata/58561/thumb/1796570046?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+    },
+    {
+      "id": "plex_61005",
+      "title": "The Fly",
+      "year": "1986",
+      "rating": 8.2,
+      "summary": "An overly ambitious scientist accidentally merges with a housefly while conducting a bizarre teleporting experiment. Now his journalist girlfriend suddenly finds herself caring for a hideous creature whose insect half gradually begins to take over.",
+      "tagline": "Be afraid. Be very afraid.",
+      "duration": 96,
+      "genres": [
+        "Horror",
+        "Science Fiction"
+      ],
+      "cast": [
+        "Jeff Goldblum",
+        "Geena Davis",
+        "John Getz"
+      ],
+      "director": "David Cronenberg",
+      "studio": "SLM Production Group",
+      "poster": "https://image.tmdb.org/t/p/w300/8gZWMhJHRvaXdXsNhERtqNHYpH3.jpg",
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/61005/thumb/1797416407?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_58533",
@@ -18071,7 +18246,7 @@
       "director": "Shawn Levy",
       "studio": "Berlanti Productions",
       "poster": "https://image.tmdb.org/t/p/w300/dxraF0qPr1OEgJk17ltQTO84kQF.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/51091/thumb/1794705409?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/51091/thumb/1797412418?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_59715",
@@ -18378,7 +18553,7 @@
       ],
       "director": "Terence Young",
       "studio": "EON Productions",
-      "poster": "https://image.tmdb.org/t/p/w300/zx4V17FP8oclNvOpTgs2iCCtiYk.jpg",
+      "poster": "https://image.tmdb.org/t/p/w300/ifOkjnZ9Ggn8ZkintmXs8tJC8Oe.jpg",
       "plexPoster": "http://192.168.68.200:32400/library/metadata/56945/thumb/1795524309?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
@@ -18401,7 +18576,7 @@
       "director": "Jennifer Lee, Chris Buck",
       "studio": "Walt Disney Animation Studios",
       "poster": "https://image.tmdb.org/t/p/w300/mINJaa34MtknCYl5AjtNJzWj8cD.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/51696/thumb/1794726183?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/51696/thumb/1797412466?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_59779",
@@ -18663,7 +18838,7 @@
       "director": "Cathy Yan",
       "studio": "Peninsula Films",
       "poster": "https://image.tmdb.org/t/p/w300/i6UlG5u8BTsbsSnjFvcoqy68gDH.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/60923/thumb/1797332609?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/60923/thumb/1797412496?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_50594",
@@ -18707,7 +18882,7 @@
       "director": "John Francis Daley, Jonathan Goldstein",
       "studio": "New Line Cinema",
       "poster": "https://image.tmdb.org/t/p/w300/85R8LMyn9f2Lev2YPBF8Nughrkv.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/52075/thumb/1794726181?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/52075/thumb/1797412492?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_47366",
@@ -19275,7 +19450,7 @@
       "director": "Jason Reitman",
       "studio": "Columbia Pictures",
       "poster": "https://image.tmdb.org/t/p/w300/sg4xJaufDiQl7caFEskBtQXfD4x.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/51092/thumb/1794705410?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/51092/thumb/1797412419?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_56123",
@@ -19407,7 +19582,7 @@
       "director": "Fede Álvarez",
       "studio": "Columbia Pictures",
       "poster": "https://image.tmdb.org/t/p/w300/w4ibr8R702DCjwYniry1D1XwQXj.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/51920/thumb/1794705452?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/51920/thumb/1797412483?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_58325",
@@ -19759,7 +19934,7 @@
       "director": "Michael Dougherty",
       "studio": "Legendary Pictures",
       "poster": "https://image.tmdb.org/t/p/w300/mzOHg7Q5q9yUmY0b9Esu8Qe6Nnm.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/51771/thumb/1794705444?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/51771/thumb/1797412470?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_52402",
@@ -19826,6 +20001,28 @@
       "studio": "Apache Films",
       "poster": "https://image.tmdb.org/t/p/w300/ukMXAdr325Tn1mLGkxdG8Lab16l.jpg",
       "plexPoster": "http://192.168.68.200:32400/library/metadata/50474/thumb/1794742468?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+    },
+    {
+      "id": "plex_60950",
+      "title": "The Golden Child",
+      "year": "1986",
+      "rating": 2.1,
+      "summary": "Eddie Murphy plays a detective with a speciality of finding lost children. He is told he is the 'Chosen one' who will find and protect the Golden Child, a Bhuddist mystic who was kidnapped by an evil sorcerer. Murphy disbelieves the mysticism but finds more and more evidence of demon worship as he investigates.",
+      "tagline": "Eddie Murphy is the chosen one.",
+      "duration": 93,
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "cast": [
+        "Eddie Murphy",
+        "Charles Dance",
+        "Charlotte Lewis"
+      ],
+      "director": "Michael Ritchie",
+      "studio": "Eddie Murphy Productions",
+      "poster": "https://image.tmdb.org/t/p/w300/9gPphtcGmna90U9CEsWlUVaSkAw.jpg",
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/60950/thumb/1797416399?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_57884",
@@ -20635,7 +20832,7 @@
       "director": "Osgood Perkins",
       "studio": "Automatik Entertainment",
       "poster": "https://image.tmdb.org/t/p/w300/mBBBXseq4k4dI63k06XIrsc02j8.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/51259/thumb/1794705420?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/51259/thumb/1797412436?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_57578",
@@ -21908,7 +22105,7 @@
       "director": "David Ayer",
       "studio": "Paramount Pictures",
       "poster": "https://image.tmdb.org/t/p/w300/6sYemVUn79UPKz1ZsSG6kPU4RVy.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/55473/thumb/1795854237?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/55473/thumb/1797412494?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_50559",
@@ -21946,6 +22143,28 @@
       "studio": "Conundrum Entertainment",
       "poster": "https://image.tmdb.org/t/p/w300/bVWM0L3DqFpNE3Yt49WjAgTQUc0.jpg",
       "plexPoster": "http://192.168.68.200:32400/library/metadata/46860/thumb/1793448202?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+    },
+    {
+      "id": "plex_60953",
+      "title": "Heartbreak Ridge",
+      "year": "1986",
+      "rating": 6.2,
+      "summary": "Hard-nosed, hard-living Marine Gunnery Sergeant Tom Highway clashes with his superiors and his ex-wife as he takes command of a spoiled recon platoon with a bad attitude.",
+      "tagline": "...the scars run deep.",
+      "duration": 130,
+      "genres": [
+        "War",
+        "Drama"
+      ],
+      "cast": [
+        "Clint Eastwood",
+        "Marsha Mason",
+        "Everett McGill"
+      ],
+      "director": "Clint Eastwood",
+      "studio": "Jay Weston Productions",
+      "poster": "https://image.tmdb.org/t/p/w300/aMr99UigkMCTSPnLTpkzJeLmpyc.jpg",
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/60953/thumb/1797416399?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_58506",
@@ -22498,6 +22717,28 @@
       "plexPoster": "http://192.168.68.200:32400/library/metadata/45068/thumb/1793448043?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
+      "id": "plex_60981",
+      "title": "Highlander",
+      "year": "1986",
+      "rating": 7.2,
+      "summary": "A 500 year old Scottish swordsman, currently residing in New York City, must confront the last of his immortal opponents, a murderously brutal barbarian who lusts for the fabled \"Prize\".",
+      "tagline": "There can be only one.",
+      "duration": 117,
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "cast": [
+        "Christopher Lambert",
+        "Roxanne Hart",
+        "Clancy Brown"
+      ],
+      "director": "Russell Mulcahy",
+      "studio": "Davis-Panzer Productions",
+      "poster": "https://image.tmdb.org/t/p/w300/8Z8dptJEypuLoOQro1WugD855YE.jpg",
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/60981/thumb/1797416404?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+    },
+    {
       "id": "plex_60565",
       "title": "Highlander II: The Quickening",
       "year": "1991",
@@ -22561,7 +22802,7 @@
       "director": "Ron Howard",
       "studio": "Imagine Entertainment",
       "poster": "https://image.tmdb.org/t/p/w300/aA0D6DKIfLtXYNy94Qq2IW5NiGR.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/51302/thumb/1794705422?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/51302/thumb/1797412441?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_57300",
@@ -22606,6 +22847,28 @@
       "studio": "Aggregate Films",
       "poster": "https://image.tmdb.org/t/p/w300/oil3EZwKFp3CWxZnfGfGglesvm9.jpg",
       "plexPoster": "http://192.168.68.200:32400/library/metadata/56102/thumb/1795364761?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+    },
+    {
+      "id": "plex_60947",
+      "title": "The Hitcher",
+      "year": "1986",
+      "rating": 6.1,
+      "summary": "A young man transporting a car to another state is stalked along the road by a cunning and relentless serial killer who eventually frames the driver for a string of murders. Chased by Police and shadowed by the killer, the driver's only help comes from a truck stop waitress.",
+      "tagline": "The terror starts the moment he stops.",
+      "duration": 97,
+      "genres": [
+        "Horror",
+        "Mystery"
+      ],
+      "cast": [
+        "Rutger Hauer",
+        "C. Thomas Howell",
+        "Jennifer Jason Leigh"
+      ],
+      "director": "Robert Harmon",
+      "studio": "Feldman/Meeker Productions",
+      "poster": "https://image.tmdb.org/t/p/w300/89giuiFssSVCUxkCP386v66cry8.jpg",
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/60947/thumb/1797416398?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_60501",
@@ -22671,7 +22934,7 @@
       "director": "Patrick Hughes",
       "studio": "Nu Boyana Film Studios",
       "poster": "https://image.tmdb.org/t/p/w300/6zwGWDpY8Zu0L6W4SYWERBR8Msw.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/51044/thumb/1794705403?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/51044/thumb/1797412412?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_48080",
@@ -22869,7 +23132,7 @@
       "director": "Etan Cohen",
       "studio": "Columbia Pictures",
       "poster": "https://image.tmdb.org/t/p/w300/orEUlKndjV1rEcWqXbbjegjfv97.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/51826/thumb/1794726888?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/51826/thumb/1797412473?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_58252",
@@ -22979,7 +23242,7 @@
       "director": "Mark Williams",
       "studio": "The Solution",
       "poster": "https://image.tmdb.org/t/p/w300/zeD4PabP6099gpE0STWJrJrCBCs.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/51289/thumb/1794726497?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/51289/thumb/1797412438?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_45092",
@@ -23090,6 +23353,28 @@
       "studio": "Warner Bros. Pictures",
       "poster": "https://image.tmdb.org/t/p/w300/3qYgqCIrcKyq7eis9cOjIlGWRDE.jpg",
       "plexPoster": "http://192.168.68.200:32400/library/metadata/57153/thumb/1795783664?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+    },
+    {
+      "id": "plex_60932",
+      "title": "Hoosiers",
+      "year": "1986",
+      "rating": 8.5,
+      "summary": "Failed college coach Norman Dale gets a chance at redemption when he is hired to coach a high school basketball team in a tiny Indiana town. After a teacher persuades star player Jimmy Chitwood to quit and focus on his long-neglected studies, Dale struggles to develop a winning team in the face of community criticism for his temper and his unconventional choice of assistant coach: Shooter, a notorious alcoholic.",
+      "tagline": "They needed a second chance to finish first.",
+      "duration": 115,
+      "genres": [
+        "Drama",
+        "Family"
+      ],
+      "cast": [
+        "Gene Hackman",
+        "Barbara Hershey",
+        "Dennis Hopper"
+      ],
+      "director": "David Anspaugh",
+      "studio": "De Haven Productions",
+      "poster": "https://image.tmdb.org/t/p/w300/dHpjZQXEdoi1xNLubM1rPmTHJYz.jpg",
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/60932/thumb/1797416395?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_47368",
@@ -23402,7 +23687,7 @@
       "id": "plex_51904",
       "title": "The House with a Clock in Its Walls",
       "year": "2018",
-      "rating": null,
+      "rating": 6.5,
       "summary": "When ten-year-old Lewis is suddenly orphaned, he is sent to live with his Uncle Jonathan in a creaky (and creepy) old mansion with a mysterious ticking noise that emanates from the walls. Upon discovering that his uncle is a warlock, Lewis begins learning magic, but when he rebelliously resurrects an evil warlock he must find the secret of the house and save the world from destruction.",
       "tagline": "This house knows what makes you tick.",
       "duration": 105,
@@ -23418,7 +23703,7 @@
       "director": "Eli Roth",
       "studio": "Reliance Entertainment",
       "poster": "https://image.tmdb.org/t/p/w300/qM66Hv4ByAxnilr0jaqCA9uOD4Y.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/51904/thumb/1794705451?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/51904/thumb/1797412481?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_46587",
@@ -23551,6 +23836,28 @@
       "studio": "DreamWorks Animation",
       "poster": "https://image.tmdb.org/t/p/w300/53dsJ3oEnBhTBVMigWJ9tkA5bzJ.jpg",
       "plexPoster": "http://192.168.68.200:32400/library/metadata/45115/thumb/1793448046?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+    },
+    {
+      "id": "plex_60958",
+      "title": "Howard the Duck",
+      "year": "1986",
+      "rating": 1.4,
+      "summary": "A sarcastic humanoid duck is pulled from his homeworld to Earth where he must stop an alien invasion with the help of a nerdy scientist and a struggling female rock singer.",
+      "tagline": "More adventure than humanly possible.",
+      "duration": 110,
+      "genres": [
+        "Comedy",
+        "Science Fiction"
+      ],
+      "cast": [
+        "Lea Thompson",
+        "Jeffrey Jones",
+        "Tim Robbins"
+      ],
+      "director": "Willard Huyck",
+      "studio": "Lucasfilm Ltd.",
+      "poster": "https://image.tmdb.org/t/p/w300/30tnH0hy6S5FjGCfCdnkBd3wqS2.jpg",
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/60958/thumb/1797416401?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_56605",
@@ -24715,7 +25022,7 @@
       "director": "Antoine Fuqua",
       "studio": "di Bonaventura Pictures",
       "poster": "https://image.tmdb.org/t/p/w300/niw2AKHz6XmwiRMLWaoyAOAti0G.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/51049/thumb/1794705404?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/51049/thumb/1797412412?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_6634",
@@ -24803,7 +25110,7 @@
       "director": "Sean Anders",
       "studio": "Closest to the Hole Productions",
       "poster": "https://image.tmdb.org/t/p/w300/xYV1mODz99w7AjKDSQ7h2mzZhVe.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/52022/thumb/1794705455?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/52022/thumb/1797412489?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_55989",
@@ -25067,7 +25374,7 @@
       "director": "Fyodor Bondarchuk",
       "studio": "Cinema Foundation of Russia",
       "poster": "https://image.tmdb.org/t/p/w300/eNkewJGOW44OznlnfXA8ewWPPmI.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/51330/thumb/1794705425?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/51330/thumb/1797412446?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_47936",
@@ -25096,7 +25403,7 @@
       "title": "The Invisible Man",
       "year": "2020",
       "rating": 9.1,
-      "summary": "When Cecilia's abusive ex takes his own life and leaves her his fortune, she suspects his death was a hoax. As a series of coincidences turn lethal, Cecilia works to prove that she is being hunted by someone nobody can see.",
+      "summary": "When Cecilia's abusive ex takes his own life and leaves her his fortune, she suspects his death was a hoax. As a series of coincidences turns lethal, Cecilia works to prove that she is being hunted by someone nobody can see.",
       "tagline": "What you can't see can hurt you.",
       "duration": 124,
       "genres": [
@@ -25111,7 +25418,7 @@
       "director": "Leigh Whannell",
       "studio": "Blumhouse Productions",
       "poster": "https://image.tmdb.org/t/p/w300/5EufsDwXdY2CVttYOk2WtYhgKpa.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/51371/thumb/1794726270?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/51371/thumb/1797412453?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_46903",
@@ -26230,7 +26537,7 @@
       "director": "Todd Phillips",
       "studio": "Warner Bros. Pictures",
       "poster": "https://image.tmdb.org/t/p/w300/udDclJoHjfjb8Ekgsd4FDteOkCU.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/51770/thumb/1794705443?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/51770/thumb/1797412469?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_56145",
@@ -26428,7 +26735,7 @@
       "director": "Jake Kasdan",
       "studio": "Columbia Pictures",
       "poster": "https://image.tmdb.org/t/p/w300/2RyMYPKmlUcT4BkVmPIOUV4X2iC.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/51681/thumb/1794705440?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/51681/thumb/1797412465?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_50464",
@@ -26560,7 +26867,7 @@
       "director": "Jaume Collet-Serra",
       "studio": "Walt Disney Pictures",
       "poster": "https://image.tmdb.org/t/p/w300/yKy9ELL8CON5sqDg4yIvBb5LTZL.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/51050/thumb/1794705405?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/51050/thumb/1797412414?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_59859",
@@ -26891,6 +27198,28 @@
       "studio": "Columbia Pictures",
       "poster": "https://image.tmdb.org/t/p/w300/1mp4ViklKvA0WXXsNvNx0RBuiit.jpg",
       "plexPoster": "http://192.168.68.200:32400/library/metadata/57610/thumb/1795783745?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+    },
+    {
+      "id": "plex_60972",
+      "title": "The Karate Kid Part II",
+      "year": "1986",
+      "rating": 4.9,
+      "summary": "Daniel accompanies his mentor, Mr. Miyagi, to Miyagi's childhood home in Okinawa. Miyagi visits his dying father and confronts his old rival, while Daniel falls in love and inadvertently makes a new rival of his own.",
+      "tagline": "One more lesson to share. The price of honor. The power of friendship. And the way you must fight when only the winner survives.",
+      "duration": 113,
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "cast": [
+        "Ralph Macchio",
+        "Pat Morita",
+        "Danny Kamekona"
+      ],
+      "director": "John G. Avildsen",
+      "studio": "Columbia Pictures",
+      "poster": "https://image.tmdb.org/t/p/w300/k0OwgRR6PNu7h3SiqpCbRdZWNaG.jpg",
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/60972/thumb/1797416403?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_60278",
@@ -27284,7 +27613,7 @@
       "director": "Reinaldo Marcus Green",
       "studio": "Star Thrower Entertainment",
       "poster": "https://image.tmdb.org/t/p/w300/2dfujXrxePtYJPiPHj1HkAFQvpu.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/50971/thumb/1794726377?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/50971/thumb/1797412406?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_55510",
@@ -27328,7 +27657,7 @@
       "director": "Matthew Vaughn",
       "studio": "Marv",
       "poster": "https://image.tmdb.org/t/p/w300/iMjSfMUuCkCE7z5fzGtjeDusPD3.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/51088/thumb/1794705409?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/51088/thumb/1797412417?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_45331",
@@ -27761,6 +28090,28 @@
       "studio": "Summit Entertainment",
       "poster": "https://image.tmdb.org/t/p/w300/uDO8zWDhfWwoFdKS4fzkUJt0Rf0.jpg",
       "plexPoster": "http://192.168.68.200:32400/library/metadata/50520/thumb/1794743020?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+    },
+    {
+      "id": "plex_60988",
+      "title": "Labyrinth",
+      "year": "1986",
+      "rating": 6.3,
+      "summary": "Frustrated with babysitting on yet another weekend night, Sarah, a teenager with an active imagination, summons the Goblins to take her baby stepbrother away. When little Toby actually disappears, Sarah must follow him into a fantastical world to rescue him from the Goblin King. Guarding his castle is the labyrinth itself, a twisted maze of deception, populated with outrageous characters and unknown dangers.",
+      "tagline": "Where everything seems possible and nothing is what it seems.",
+      "duration": 101,
+      "genres": [
+        "Family",
+        "Fantasy"
+      ],
+      "cast": [
+        "David Bowie",
+        "Jennifer Connelly",
+        "Toby Froud"
+      ],
+      "director": "Jim Henson",
+      "studio": "Henson Associates",
+      "poster": "https://image.tmdb.org/t/p/w300/pejayhTVBEL4w8YKSfrhOjjWVlH.jpg",
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/60988/thumb/1797416405?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_45416",
@@ -28703,7 +29054,7 @@
       "director": "Thomas Bezucha",
       "studio": "The Mazur Kaplan Company",
       "poster": "https://image.tmdb.org/t/p/w300/EsLZoT8oHhQlGd1QpdbnvnwTzO.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/51246/thumb/1794705418?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/51246/thumb/1797412432?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_50642",
@@ -28901,7 +29252,7 @@
       "director": "Paul Thomas Anderson",
       "studio": "Metro-Goldwyn-Mayer",
       "poster": "https://image.tmdb.org/t/p/w300/ivXtvzfliGvoJ1DhSHIGyYBToWe.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/50972/thumb/1794705400?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/50972/thumb/1797412407?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_7725",
@@ -28966,7 +29317,7 @@
       "director": "Ben Falcone",
       "studio": "On the Day",
       "poster": "https://image.tmdb.org/t/p/w300/749iUAWQWeutQuTd9excjmigecw.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/51865/thumb/1794705447?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/51865/thumb/1797412475?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_57974",
@@ -30608,7 +30959,7 @@
       "director": "Ol Parker",
       "studio": "Littlestar",
       "poster": "https://image.tmdb.org/t/p/w300/aWicerX4Y7n7tUwRAVHsVcBBpj2.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/52128/thumb/1794705458?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/52128/thumb/1797412492?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_55487",
@@ -30981,7 +31332,7 @@
       "director": "Robert Lorenz",
       "studio": "Sculptor Media",
       "poster": "https://image.tmdb.org/t/p/w300/5tFQgEmdR6rOIULk2oMs1YUGh9o.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/50954/thumb/1794705396?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/50954/thumb/1797412402?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_60724",
@@ -32368,6 +32719,28 @@
       "plexPoster": "http://192.168.68.200:32400/library/metadata/50508/thumb/1794743262?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
+      "id": "plex_60937",
+      "title": "The Mission",
+      "year": "1986",
+      "rating": 6.2,
+      "summary": "Jeremy Irons plays a Spanish Jesuit who goes into the South American wilderness to build a mission in the hope of converting the Indians of the region. Robert De Niro plays a slave hunter who is converted and joins the Jesuit in his mission. When Spain sells the colony to Portugal, they are forced to defend all they have built against the Portuguese aggressors.",
+      "tagline": "One will trust in the power of prayer. One will believe in the might of the sword.",
+      "duration": 125,
+      "genres": [
+        "Drama",
+        "Adventure"
+      ],
+      "cast": [
+        "Robert De Niro",
+        "Jeremy Irons",
+        "Ray McAnally"
+      ],
+      "director": "Roland Joffé",
+      "studio": "Goldcrest Films International",
+      "poster": "https://image.tmdb.org/t/p/w300/6K9cG6LOOtySZF4D4xBu1MApC1N.jpg",
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/60937/thumb/1797416397?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+    },
+    {
       "id": "plex_57002",
       "title": "Mission: Impossible",
       "year": "1996",
@@ -32608,6 +32981,28 @@
       "studio": "TriStar Pictures",
       "poster": "https://image.tmdb.org/t/p/w300/DlgdAkAKirD01R1mBejhFjS6nQ.jpg",
       "plexPoster": "http://192.168.68.200:32400/library/metadata/50470/thumb/1794743273?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+    },
+    {
+      "id": "plex_60952",
+      "title": "The Money Pit",
+      "year": "1986",
+      "rating": 5.2,
+      "summary": "After being evicted from their Manhattan apartment, a couple buy what looks like the home of their dreams—only to find themselves saddled with a bank-account-draining nightmare. Struggling to keep their relationship together as their rambling mansion falls to pieces around them, the two watch in hilarious horror as everything—including the kitchen sink—disappears into the Money Pit.",
+      "tagline": "For everyone who's ever been deeply in love or deeply in debt.",
+      "duration": 91,
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "cast": [
+        "Tom Hanks",
+        "Shelley Long",
+        "Alexander Godunov"
+      ],
+      "director": "Richard Benjamin",
+      "studio": "Amblin Entertainment",
+      "poster": "https://image.tmdb.org/t/p/w300/bohhidIi1WWU5NNYF9l5wLQu3Ii.jpg",
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/60952/thumb/1797416399?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_45663",
@@ -32958,7 +33353,7 @@
       "director": "Simon McQuoid",
       "studio": "Atomic Monster",
       "poster": "https://image.tmdb.org/t/p/w300/nkayOAUBUu4mMvyNf9iHSUiPjF1.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/51067/thumb/1794705407?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/51067/thumb/1797412415?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_45699",
@@ -34038,6 +34433,28 @@
       "plexPoster": "http://192.168.68.200:32400/library/metadata/60772/thumb/1797170634?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
+      "id": "plex_60995",
+      "title": "The Name of the Rose",
+      "year": "1986",
+      "rating": 7.4,
+      "summary": "14th century Franciscan monk William of Baskerville and his young novice arrive at a conference to find that several monks have been murdered under mysterious circumstances. To solve the crimes, William must rise up against the Church's authority and fight the shadowy conspiracy of monastery monks using only his intelligence which is considerable.",
+      "tagline": "Who, in the name of God, is getting away with murder?",
+      "duration": 131,
+      "genres": [
+        "Mystery",
+        "Drama"
+      ],
+      "cast": [
+        "Sean Connery",
+        "Christian Slater",
+        "F. Murray Abraham"
+      ],
+      "director": "Jean-Jacques Annaud",
+      "studio": "Cristaldifilm",
+      "poster": "https://image.tmdb.org/t/p/w300/fY8MAv403bTIfFPP4ePdHGHUKrp.jpg",
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/60995/thumb/1797416406?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+    },
+    {
       "id": "plex_45784",
       "title": "Nate Jackson: Super Funny",
       "year": "2025",
@@ -34315,7 +34732,7 @@
       ],
       "director": "Irvin Kershner",
       "studio": "TaliaFilm II Productions",
-      "poster": "https://image.tmdb.org/t/p/w300/zhoAL4o1STGgLbLxJ9r1ijfyHC9.jpg",
+      "poster": "https://image.tmdb.org/t/p/w300/d2PHP7mhZ1t4cfYqvWuBvL1IJSd.jpg",
       "plexPoster": "http://192.168.68.200:32400/library/metadata/56900/thumb/1795524303?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
@@ -35655,7 +36072,7 @@
       "director": "Gina Prince-Bythewood",
       "studio": "Skydance Media",
       "poster": "https://image.tmdb.org/t/p/w300/cjr4NWURcVN3gW5FlHeabgBHLrY.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/51401/thumb/1794705429?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/51401/thumb/1797412453?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_46673",
@@ -35831,7 +36248,7 @@
       "director": "Sofia Coppola",
       "studio": "American Zoetrope",
       "poster": "https://image.tmdb.org/t/p/w300/fcijRCmB7yTtloh4Pumy9b1rkwU.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/51241/thumb/1794705417?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/51241/thumb/1797412429?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_59971",
@@ -35904,7 +36321,7 @@
       "title": "Once Upon a Time in... Hollywood",
       "year": "2019",
       "rating": 8.6,
-      "summary": "Los Angeles, 1969. TV star Rick Dalton, a struggling actor specializing in westerns, and stuntman Cliff Booth, his best friend, try to survive in a constantly changing movie industry. Dalton is the neighbor of the young and promising actress and model Sharon Tate, who has just married the prestigious Polish director Roman Polanski…",
+      "summary": "As Hollywood's studio system shifts in 1969, a fading television actor and his loyal stuntman scramble for relevance across Los Angeles sets while unwitting neighbors drift toward a violent collision with Manson cult intruders.",
       "tagline": "In this town, it can all change… Like that.",
       "duration": 161,
       "genres": [
@@ -35919,7 +36336,7 @@
       "director": "Quentin Tarantino",
       "studio": "Heyday Films",
       "poster": "https://image.tmdb.org/t/p/w300/8j58iEBw9pOXFD2L0nt0ZXeHviB.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/51742/thumb/1794727117?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/51742/thumb/1797412468?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_45877",
@@ -36560,7 +36977,7 @@
       "year": "2018",
       "rating": 6.3,
       "summary": "After being declared \"Outlaw\" by the occupying English Empire, Robert the Bruce (Chris Pine) raises an army of Scottish fighters in rebellion. Twists and turns all across the Scottish countryside lead this film on an epic, \"true to historical events\", journey that captures heroism at its core!",
-      "tagline": "Based on the untold true story",
+      "tagline": "Based on the untold true story.",
       "duration": 121,
       "genres": [
         "Action",
@@ -36574,7 +36991,7 @@
       "director": "David Mackenzie",
       "studio": "Anonymous Content",
       "poster": "https://image.tmdb.org/t/p/w300/rT49ousKUWN3dV7UlhaC9onTNdl.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/51867/thumb/1794705448?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/51867/thumb/1797412476?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_57490",
@@ -36684,7 +37101,7 @@
       "director": "Rob Greenberg",
       "studio": "Metro-Goldwyn-Mayer",
       "poster": "https://image.tmdb.org/t/p/w300/41Rzkgo9y7n6BNGD6O8j0LVs8Yu.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/51884/thumb/1794705448?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/51884/thumb/1797412477?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_48943",
@@ -37915,6 +38332,28 @@
       "plexPoster": "http://192.168.68.200:32400/library/metadata/57802/thumb/1796022236?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
+      "id": "plex_60993",
+      "title": "Platoon",
+      "year": "1986",
+      "rating": 8.9,
+      "summary": "Chris Taylor, a naive American, volunteers for Vietnam combat. He feels insignificant among experienced soldiers. Two sergeants, harsh Barnes and cooperative Elias, clash over an illegal killing during a raid. Chris faces meltdown.",
+      "tagline": "The first casualty of war is innocence.",
+      "duration": 120,
+      "genres": [
+        "Drama",
+        "War"
+      ],
+      "cast": [
+        "Charlie Sheen",
+        "Willem Dafoe",
+        "Tom Berenger"
+      ],
+      "director": "Oliver Stone",
+      "studio": "Hemdale Film Corporation",
+      "poster": "https://image.tmdb.org/t/p/w300/m3mmFkPQKvPZq5exmh0bDuXlD9T.jpg",
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/60993/thumb/1797416406?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+    },
+    {
       "id": "plex_45957",
       "title": "Play Dirty",
       "year": "2025",
@@ -38150,6 +38589,28 @@
       "plexPoster": "http://192.168.68.200:32400/library/metadata/57607/thumb/1795783743?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
+      "id": "plex_60946",
+      "title": "Police Academy 3: Back in Training",
+      "year": "1986",
+      "rating": 4.0,
+      "summary": "After it's announced that one of the two police academies in the state will be closed down, Lassard's alumni return to the school to train new recruits and compete against the other academy.",
+      "tagline": "Run for cover!",
+      "duration": 84,
+      "genres": [
+        "Comedy",
+        "Crime"
+      ],
+      "cast": [
+        "Steve Guttenberg",
+        "Bubba Smith",
+        "David Graf"
+      ],
+      "director": "Jerry Paris",
+      "studio": "Police Academy Productions",
+      "poster": "https://image.tmdb.org/t/p/w300/pBxGgWSR0CMaCVMA2kQS5MWU1z3.jpg",
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/60946/thumb/1797416398?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+    },
+    {
       "id": "plex_60862",
       "title": "Police Academy 4: Citizens on Patrol",
       "year": "1987",
@@ -38258,6 +38719,28 @@
       "studio": "Metro-Goldwyn-Mayer",
       "poster": "https://image.tmdb.org/t/p/w300/4eMN3GANH5GG4kXdHkrTZEUuQ9M.jpg",
       "plexPoster": "http://192.168.68.200:32400/library/metadata/57415/thumb/1795783712?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+    },
+    {
+      "id": "plex_60933",
+      "title": "Poltergeist II: The Other Side",
+      "year": "1986",
+      "rating": 2.0,
+      "summary": "The Freeling family move in with Diane's mother in an effort to escape the trauma and aftermath of Carol Anne's abduction by the Beast. But the Beast is not to be put off so easily and appears in a ghostly apparition as the Reverend Kane, a religious zealot responsible for the deaths of his many followers. His goal is simple - he wants the angelic Carol Anne.",
+      "tagline": "\"They're back.\"",
+      "duration": 91,
+      "genres": [
+        "Thriller",
+        "Horror"
+      ],
+      "cast": [
+        "Craig T. Nelson",
+        "JoBeth Williams",
+        "Heather O'Rourke"
+      ],
+      "director": "Brian Gibson",
+      "studio": "Metro-Goldwyn-Mayer",
+      "poster": "https://image.tmdb.org/t/p/w300/tVQPv69XWIgzF5n1MRrTuhPyNr5.jpg",
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/60933/thumb/1797416396?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_9564",
@@ -38630,6 +39113,28 @@
       "studio": "Mirage Enterprises",
       "poster": "https://image.tmdb.org/t/p/w300/jSPWptOsqU1nxXQe6muSPB0kD3c.jpg",
       "plexPoster": "http://192.168.68.200:32400/library/metadata/60437/thumb/1797074644?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+    },
+    {
+      "id": "plex_60955",
+      "title": "Pretty in Pink",
+      "year": "1986",
+      "rating": 7.5,
+      "summary": "Teenager Andie is one of the not-so-popular girls in high school. She usually hangs out with her friends Iona or Duckie. Duckie has always had a crush on her, but now she has met a new guy at school, Blane. He's one of the rich and popular guys.",
+      "tagline": "Blane's a pretty cool guy. Andie's pretty in pink. And Duckie's pretty crazy.",
+      "duration": 97,
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "cast": [
+        "Molly Ringwald",
+        "Andrew McCarthy",
+        "Jon Cryer"
+      ],
+      "director": "Howard Deutch",
+      "studio": "Paramount Pictures",
+      "poster": "https://image.tmdb.org/t/p/w300/jeFJyzJBufJexpOuywuPp8q2tCJ.jpg",
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/60955/thumb/1797416400?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_60473",
@@ -39112,7 +39617,7 @@
       "director": "Martin Campbell",
       "studio": "Millennium Media",
       "poster": "https://image.tmdb.org/t/p/w300/iQUj7MptHUlcXpaMLrqRNZRxGA9.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/50973/thumb/1794705400?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/50973/thumb/1797412409?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_57504",
@@ -39531,6 +40036,28 @@
       "plexPoster": "http://192.168.68.200:32400/library/metadata/46967/thumb/1795364701?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
+      "id": "plex_60960",
+      "title": "Raw Deal",
+      "year": "1986",
+      "rating": 3.1,
+      "summary": "Mark Kaminsky is kicked out of the FBI for his rough treatment of a suspect. He winds up as the sheriff of a small town in North Carolina. FBI Chief Harry Shannon, whose son has been killed by a mobster named Patrovina, enlists Kaminsky in a personal vendetta with a promise of reinstatement into the FBI if Patrovina is taken down. To accomplish this, he must go undercover and join Patrovina's gang.",
+      "tagline": "The system gave him a raw deal. Nobody gives him a raw deal.",
+      "duration": 106,
+      "genres": [
+        "Action",
+        "Crime"
+      ],
+      "cast": [
+        "Arnold Schwarzenegger",
+        "Kathryn Harrold",
+        "Sam Wanamaker"
+      ],
+      "director": "John Irvin",
+      "studio": "DEG",
+      "poster": "https://image.tmdb.org/t/p/w300/1Y2GgDyNJFELoSIVlRhFQSs23Uo.jpg",
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/60960/thumb/1797416401?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+    },
+    {
       "id": "plex_46969",
       "title": "The Reader",
       "year": "2008",
@@ -39858,7 +40385,7 @@
       "director": "Rawson Marshall Thurber",
       "studio": "Flynn Picture Company",
       "poster": "https://image.tmdb.org/t/p/w300/lAXONuqg41NwUMuzMiFvicDET9Y.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/51082/thumb/1794705408?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/51082/thumb/1797412417?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_46072",
@@ -40906,7 +41433,7 @@
       "director": "Otto Bathurst",
       "studio": "Appian Way",
       "poster": "https://image.tmdb.org/t/p/w300/9NS5QGOfck24yL3bZqWeW06PgPC.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/51993/thumb/1794705454?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/51993/thumb/1797412488?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_59757",
@@ -42263,7 +42790,7 @@
       "director": "Peter Segal",
       "studio": "STXfilms",
       "poster": "https://image.tmdb.org/t/p/w300/maUMIZVGs8g1hYtq4dQ9Lg9FtVF.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/51822/thumb/1794705444?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/51822/thumb/1797412472?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_46184",
@@ -42941,7 +43468,7 @@
       "director": "David F. Sandberg",
       "studio": "New Line Cinema",
       "poster": "https://image.tmdb.org/t/p/w300/xnopI5Xtky18MPhK40cZAGAOVeV.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/51639/thumb/1794705438?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/51639/thumb/1797412463?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_56435",
@@ -43201,6 +43728,28 @@
       "plexPoster": "http://192.168.68.200:32400/library/metadata/60693/thumb/1797170615?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
+      "id": "plex_60942",
+      "title": "Short Circuit",
+      "year": "1986",
+      "rating": 6.3,
+      "summary": "Number 5, one of a group of experimental military robots, undergoes a sudden transformation after being struck by lightning. He develops self-awareness, consciousness, and a fear of the reprogramming that awaits him back at the factory. With the help of a young woman, Number 5 tries to evade capture and convince his creator that he has truly become alive.",
+      "tagline": "Something wonderful has happened... No. 5 is alive.",
+      "duration": 99,
+      "genres": [
+        "Comedy",
+        "Family"
+      ],
+      "cast": [
+        "Ally Sheedy",
+        "Steve Guttenberg",
+        "Fisher Stevens"
+      ],
+      "director": "John Badham",
+      "studio": "TriStar Pictures",
+      "poster": "https://image.tmdb.org/t/p/w300/e3eimdUK6lLe0iaSlLrYVQF3yeL.jpg",
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/60942/thumb/1797416397?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+    },
+    {
       "id": "plex_60715",
       "title": "Short Circuit 2",
       "year": "1988",
@@ -43285,7 +43834,7 @@
       "director": "Matthew Ross",
       "studio": "Buffalo Gal Pictures",
       "poster": "https://image.tmdb.org/t/p/w300/eGfIsvdrUhTlQOkxQIELU7obDYj.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/51474/thumb/1794705431?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/51474/thumb/1797412456?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_58190",
@@ -43460,7 +44009,7 @@
       "director": "Paul Feig",
       "studio": "Feigco Entertainment",
       "poster": "https://image.tmdb.org/t/p/w300/aIYsjQM0piKc0ibPBCTWv3sqshj.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/51982/thumb/1794705453?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/51982/thumb/1797412486?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_59855",
@@ -43592,7 +44141,7 @@
       "director": "Jacques Audiard",
       "studio": "Why Not Productions",
       "poster": "https://image.tmdb.org/t/p/w300/wTgomqYRTXT3BXQScnIo8uHDyWC.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/51902/thumb/1794705451?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/51902/thumb/1797412480?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_58173",
@@ -43944,7 +44493,7 @@
       "director": "Robert Schwentke",
       "studio": "Paramount Pictures",
       "poster": "https://image.tmdb.org/t/p/w300/brZWaM3lXPz3zXxNigsAybthftk.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/50956/thumb/1794705396?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/50956/thumb/1797412404?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_46268",
@@ -44706,7 +45255,7 @@
       "director": "Peter Berg",
       "studio": "Film 44",
       "poster": "https://image.tmdb.org/t/p/w300/fePczipv6ZzDO2uoww4vTAu2Sq3.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/51287/thumb/1794705420?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/51287/thumb/1797412437?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_46382",
@@ -45076,6 +45625,28 @@
       "plexPoster": "http://192.168.68.200:32400/library/metadata/60719/thumb/1797231861?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
+      "id": "plex_61011",
+      "title": "Stand by Me",
+      "year": "1986",
+      "rating": 8.9,
+      "summary": "It's the summer of 1959 in Castlerock, Oregon and four 12 year-old boys - Gordie, Chris, Teddy and Vern - are fast friends. After learning of the general location of the body of a local boy who has been missing for several days, they set off into the woods to see it. Along the way, they learn about themselves, the meaning of friendship and the need to stand up for what is right.",
+      "tagline": "\"If I could only have one food to eat for the rest of my life?\" \"That's easy. Pez. Cherry flavor Pez. No question about it.\"",
+      "duration": 89,
+      "genres": [
+        "Drama",
+        "Adventure"
+      ],
+      "cast": [
+        "Wil Wheaton",
+        "River Phoenix",
+        "Corey Feldman"
+      ],
+      "director": "Rob Reiner",
+      "studio": "Act III Productions",
+      "poster": "https://image.tmdb.org/t/p/w300/vz0w9BSehcqjDcJOjRaCk7fgJe7.jpg",
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/61011/thumb/1797416407?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+    },
+    {
       "id": "plex_58014",
       "title": "A Star Is Born",
       "year": "1976",
@@ -45206,6 +45777,28 @@
       "studio": "Bad Robot",
       "poster": "https://image.tmdb.org/t/p/w300/Aim3kVNh1MPIxPEFeJrl9e9Uf1a.jpg",
       "plexPoster": "http://192.168.68.200:32400/library/metadata/11037/thumb/1793447951?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+    },
+    {
+      "id": "plex_60975",
+      "title": "Star Trek IV: The Voyage Home",
+      "year": "1986",
+      "rating": 9.1,
+      "summary": "To save Earth from an alien probe, Admiral James T. Kirk and his fugitive crew go back in time to San Francisco in 1986 to retrieve the only beings who can communicate with it: humpback whales.",
+      "tagline": "Star date: 1986. How on Earth can they save the future?",
+      "duration": 119,
+      "genres": [
+        "Science Fiction",
+        "Adventure"
+      ],
+      "cast": [
+        "William Shatner",
+        "Leonard Nimoy",
+        "DeForest Kelley"
+      ],
+      "director": "Leonard Nimoy",
+      "studio": "Paramount Pictures",
+      "poster": "https://image.tmdb.org/t/p/w300/xY5TzGXJOB3L9rhZ1MbbPyVlW5J.jpg",
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/60975/thumb/1797416403?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_60286",
@@ -46430,7 +47023,7 @@
       "director": "Jay Chandrasekhar",
       "studio": "Broken Lizard Industries",
       "poster": "https://image.tmdb.org/t/p/w300/57SZgdugVClIy22rfnANeBJ5KsN.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/51838/thumb/1794726764?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/51838/thumb/1797412473?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_46454",
@@ -46540,7 +47133,7 @@
       "director": "Ben Falcone",
       "studio": "On the Day",
       "poster": "https://image.tmdb.org/t/p/w300/podzoGfamoxObotrMMoH2WIc8nj.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/51220/thumb/1794705416?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/51220/thumb/1797412427?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_50294",
@@ -46760,7 +47353,7 @@
       "director": "Brian Andrew Mendoza",
       "studio": "Pride of Gypsies",
       "poster": "https://image.tmdb.org/t/p/w300/cP7odDzzFBD9ycxj2laTeFWGLjD.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/50952/thumb/1794705395?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/50952/thumb/1797412400?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_14117",
@@ -47154,7 +47747,7 @@
       "director": "Vaughn Stein",
       "studio": "LuckyChap Entertainment",
       "poster": "https://image.tmdb.org/t/p/w300/xi7pA3lL6Wb78p6Y6PgWoHDMjrM.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/51817/thumb/1794705444?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/51817/thumb/1797412471?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_57624",
@@ -47615,7 +48208,29 @@
       "director": "Taylor Sheridan",
       "studio": "Bron Studios",
       "poster": "https://image.tmdb.org/t/p/w300/xCEg6KowNISWvMh8GvPSxtdf9TO.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/51059/thumb/1794705406?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/51059/thumb/1797412415?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+    },
+    {
+      "id": "plex_60970",
+      "title": "¡Three Amigos!",
+      "year": "1986",
+      "rating": 4.4,
+      "summary": "Three out-of-work silent-movie actors are accidentally drawn to a Mexican village that is being harassed by a gang of outlaws. The three--'Ned Nederlander', 'Lucky Day', and 'Dusty Bottoms'--play 'Lone Ranger' types in their movies, but must play their parts for real now.",
+      "tagline": "They're down on their luck and up to their necks in señoritas, margaritas, banditos and bullets!",
+      "duration": 103,
+      "genres": [
+        "Comedy",
+        "Western"
+      ],
+      "cast": [
+        "Chevy Chase",
+        "Steve Martin",
+        "Martin Short"
+      ],
+      "director": "John Landis",
+      "studio": "L.A. Films",
+      "poster": "https://image.tmdb.org/t/p/w300/dUNRnhl2cwjFJ6TOsaPJmZeMZ0S.jpg",
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/60970/thumb/1797416402?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_58303",
@@ -47813,7 +48428,7 @@
       "director": "Ben Falcone",
       "studio": "Marc Platt Productions",
       "poster": "https://image.tmdb.org/t/p/w300/3mKMWP5OokB7QpcOMA1yl8BXFAF.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/50879/thumb/1794705390?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/50879/thumb/1797406828?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_56940",
@@ -48361,6 +48976,28 @@
       "studio": "Mirage Enterprises",
       "poster": "https://image.tmdb.org/t/p/w300/ngyCzZwb9y5sMUCig5JQT4Y33Q.jpg",
       "plexPoster": "http://192.168.68.200:32400/library/metadata/57388/thumb/1795783706?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+    },
+    {
+      "id": "plex_61018",
+      "title": "Top Gun",
+      "year": "1986",
+      "rating": 5.8,
+      "summary": "The Top Gun Naval Fighter Weapons School is where the best of the best train to refine their elite flying skills. When hotshot fighter pilot Maverick is sent to the school, his reckless attitude and cocky demeanor put him at odds with the other pilots, especially the cool and collected Iceman.",
+      "tagline": "Up there with the best of the best.",
+      "duration": 109,
+      "genres": [
+        "Drama",
+        "Action"
+      ],
+      "cast": [
+        "Tom Cruise",
+        "Kelly McGillis",
+        "Val Kilmer"
+      ],
+      "director": "Tony Scott",
+      "studio": "Paramount Pictures",
+      "poster": "https://image.tmdb.org/t/p/w300/xUuHj3CgmZQ9P2cMaqQs4J0d4Zc.jpg",
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/61018/thumb/1797416408?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_55755",
@@ -49018,7 +49655,7 @@
       ],
       "director": "Bill Condon",
       "studio": "Summit Entertainment",
-      "poster": "https://image.tmdb.org/t/p/w300/qs8LsHKYlVRmJbFUiSUhhRAygwj.jpg",
+      "poster": "https://image.tmdb.org/t/p/w300/7IGdPaKujv0BjI0Zd0m0a4CzEjJ.jpg",
       "plexPoster": "http://192.168.68.200:32400/library/metadata/14197/thumb/1788075239?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
@@ -50107,7 +50744,7 @@
       "director": "Andy Serkis",
       "studio": "Columbia Pictures",
       "poster": "https://image.tmdb.org/t/p/w300/pzKsRuKLFmYrW5Q0q8E8G78Tcgo.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/51142/thumb/1794726763?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/51142/thumb/1797412420?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_47159",
@@ -50283,7 +50920,7 @@
       "director": "Neil Burger",
       "studio": "Nota Bene Film Group",
       "poster": "https://image.tmdb.org/t/p/w300/gn2vCmWO7jQBBto9SYuBHYZARaU.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/50881/thumb/1794726375?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/50881/thumb/1797412396?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_46741",
@@ -50628,7 +51265,7 @@
       "director": "Tim Hill",
       "studio": "Marro Films",
       "poster": "https://image.tmdb.org/t/p/w300/ltyARDw2EFXZ2H2ERnlEctXPioP.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/51298/thumb/1794705422?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/51298/thumb/1797412439?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_57493",
@@ -50876,7 +51513,7 @@
       "id": "plex_57720",
       "title": "Way of the Warrior Kid",
       "year": "2026",
-      "rating": 2.7,
+      "rating": 3.3,
       "summary": "Jake is an injured Navy SEAL who becomes a mentor for his shy, struggling nephew Marc. Using the principles of his military training, Jake teaches Marc how to be a Warrior Kid as he enters high school.",
       "tagline": "It takes a hero to train one.",
       "duration": 107,
@@ -50892,7 +51529,7 @@
       "director": "McG",
       "studio": "Skydance Media",
       "poster": "https://image.tmdb.org/t/p/w300/atI81xXKNVah7PJFBo3aXqQKtnG.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/57720/thumb/1796629237?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/57720/thumb/1797412495?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_57887",
@@ -52558,7 +53195,7 @@
       "director": "Guy Ritchie",
       "studio": "Miramax",
       "poster": "https://image.tmdb.org/t/p/w300/M7SUK85sKjaStg4TKhlAVyGlz3.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/51135/thumb/1794705412?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/51135/thumb/1797412420?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_46750",
