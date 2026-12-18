@@ -1,6 +1,6 @@
 {
-  "synced": "2026-12-17T15:47:16.326661",
-  "count": 2554,
+  "synced": "2026-12-17T19:57:39.370120",
+  "count": 2555,
   "movies": [
     {
       "id": "plex_48175",
@@ -23156,6 +23156,28 @@
       "plexPoster": "http://192.168.68.200:32400/library/metadata/60000/thumb/1796782459?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
+      "id": "plex_61367",
+      "title": "A Hero's Journey: The Making of Percy Jackson and the Olympians",
+      "year": "2024",
+      "rating": null,
+      "summary": "A behind-the-scenes look at the creation of Percy Jackson and the Olympians (2023).",
+      "tagline": "",
+      "duration": 40,
+      "genres": [
+        "Documentary",
+        "Family"
+      ],
+      "cast": [
+        "Walker Scobell",
+        "Leah Sava Jeffries",
+        "Aryan Simhadri"
+      ],
+      "director": "Joel Edwards",
+      "studio": "Evolve Studios",
+      "poster": "https://image.tmdb.org/t/p/w300/mHbiXDWetNGTeWGJRXwSRJBDVqM.jpg",
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/61367/thumb/1797555154?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+    },
+    {
       "id": "plex_47688",
       "title": "Hesher",
       "year": "2010",
@@ -45005,7 +45027,7 @@
       ],
       "director": "Andy Fickman",
       "studio": "Lakeshore Entertainment",
-      "poster": "https://image.tmdb.org/t/p/w300/8exPgs8jLGh26BGSrAyHa9MeFyO.jpg",
+      "poster": "https://image.tmdb.org/t/p/w300/gknRX09VnZxnuHrWDCZ2BwKtjLR.jpg",
       "plexPoster": "http://192.168.68.200:32400/library/metadata/46237/thumb/1793519609?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
