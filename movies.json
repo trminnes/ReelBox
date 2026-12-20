@@ -1,6 +1,6 @@
 {
-  "synced": "2026-12-17T19:57:39.370120",
-  "count": 2555,
+  "synced": "2026-12-20T10:46:42.145507",
+  "count": 2560,
   "movies": [
     {
       "id": "plex_48175",
@@ -459,7 +459,7 @@
       ],
       "director": "Cathryn Michon",
       "studio": "Fezziwig Studios",
-      "poster": "https://image.tmdb.org/t/p/w300/zvsNAohDHRWcGvbPSD7r3WojpKb.jpg",
+      "poster": "https://image.tmdb.org/t/p/w300/6oDHMvftbOvaqL6q93hdm97gxL4.jpg",
       "plexPoster": "http://192.168.68.200:32400/library/metadata/58367/thumb/1797150938?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
@@ -701,7 +701,7 @@
       ],
       "director": "Ron Howard",
       "studio": "Universal Pictures",
-      "poster": "https://image.tmdb.org/t/p/w300/8Cb5eOuidzi2l3oBA093WazikHR.jpg",
+      "poster": "https://image.tmdb.org/t/p/w300/1WZbbPApEivA421gCOluuzMMKCk.jpg",
       "plexPoster": "http://192.168.68.200:32400/library/metadata/48381/thumb/1796372276?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
@@ -1273,7 +1273,7 @@
       "director": "Brian Smrz",
       "studio": "Thunder Road",
       "poster": "https://image.tmdb.org/t/p/w300/w0MXP33x1bq48TDC7IaNqQ8nxcc.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/52397/thumb/1794705469?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/52397/thumb/1797673176?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_44115",
@@ -1342,6 +1342,28 @@
       "plexPoster": "http://192.168.68.200:32400/library/metadata/44119/thumb/1793447953?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
+      "id": "plex_61378",
+      "title": "40 Dates and 40 Nights",
+      "year": "2026",
+      "rating": 6.0,
+      "summary": "A struggling romantic accepts her grandma's wager: go on 40 dates in 40 nights to find true love. If she fails, her grandma will cover her rent and student debt. But the journey proves more challenging than expected.",
+      "tagline": "How many dates does it take to find love?",
+      "duration": 101,
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "cast": [
+        "Bailee Madison",
+        "Joel Courtney",
+        "Jack Schumacher"
+      ],
+      "director": "Andy Delaney",
+      "studio": "Lucky Number 8 Productions",
+      "poster": "https://image.tmdb.org/t/p/w300/lWEhjO801M52CY5Gx6OAwZZ6m7o.jpg",
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/61378/thumb/1797699619?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+    },
+    {
       "id": "plex_48521",
       "title": "42",
       "year": "2013",
@@ -1383,7 +1405,7 @@
       "director": "Johannes Roberts",
       "studio": "Lantica Media",
       "poster": "https://image.tmdb.org/t/p/w300/2IgdRUTdHyoI3nFORcnnYEKOGIH.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/52398/thumb/1794726761?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/52398/thumb/1797673176?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_48522",
@@ -2437,7 +2459,7 @@
       "director": "Ridley Scott",
       "studio": "20th Century Fox",
       "poster": "https://image.tmdb.org/t/p/w300/zecMELPbU5YMQpC81Z8ImaaXuf9.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/52923/thumb/1794726890?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/52923/thumb/1797673193?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_58753",
@@ -2833,7 +2855,7 @@
       "director": "Michael Cuesta",
       "studio": "TIK Films",
       "poster": "https://image.tmdb.org/t/p/w300/w6vjeHx3UEaBXIyc8VFqyZYKznD.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/52418/thumb/1794705471?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/52418/thumb/1797673180?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_58347",
@@ -2942,7 +2964,7 @@
       "director": "Doug Liman",
       "studio": "Universal Pictures",
       "poster": "https://image.tmdb.org/t/p/w300/23ILgoPSO5ShKcTZOuiTVfqFAUB.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/52681/thumb/1794705479?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/52681/thumb/1797673186?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_57000",
@@ -3399,7 +3421,7 @@
       "director": "Ben Affleck",
       "studio": "Artists Equity",
       "poster": "https://image.tmdb.org/t/p/w300/iISM36voS1E8gX9BM0DVK0kgi3E.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/44260/thumb/1796198059?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/44260/thumb/1797673129?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_2645",
@@ -3552,7 +3574,7 @@
       ],
       "director": "Peyton Reed",
       "studio": "Marvel Studios",
-      "poster": "https://image.tmdb.org/t/p/w300/4YDAODnSkxtPjvDDSJjm1JLIz0i.jpg",
+      "poster": "https://image.tmdb.org/t/p/w300/cFQEO687n1K6umXbInzocxcnAQz.jpg",
       "plexPoster": "http://192.168.68.200:32400/library/metadata/49796/thumb/1793583695?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
@@ -3713,7 +3735,7 @@
       "id": "plex_52283",
       "title": "Aquaman",
       "year": "2018",
-      "rating": 6.6,
+      "rating": 6.5,
       "summary": "Arthur Curry, the human-born heir to the underwater kingdom of Atlantis, goes on a quest to prevent a war between the worlds of ocean and land.",
       "tagline": "Home is calling.",
       "duration": 143,
@@ -3729,7 +3751,7 @@
       "director": "James Wan",
       "studio": "The Safran Company",
       "poster": "https://image.tmdb.org/t/p/w300/ufl63EFcc5XpByEV2Ecdw6WJZAI.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/52283/thumb/1794705463?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/52283/thumb/1797673171?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_56491",
@@ -4497,7 +4519,7 @@
       "director": "Edgar Wright",
       "studio": "Big Talk Studios",
       "poster": "https://image.tmdb.org/t/p/w300/tYzFuYXmT8LOYASlFCkaPiAFAl0.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/52952/thumb/1794727102?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/52952/thumb/1797673193?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_56117",
@@ -4832,7 +4854,7 @@
       "id": "plex_61045",
       "title": "Bad Day",
       "year": "2026",
-      "rating": 3.3,
+      "rating": 3.2,
       "summary": "A single mother struggles to fulfill a small promise to her daughter during the most devastating day she's ever faced.",
       "tagline": "",
       "duration": 103,
@@ -4848,7 +4870,7 @@
       "director": "Jake Szymanski",
       "studio": "Good One",
       "poster": "https://image.tmdb.org/t/p/w300/73tLeWhmuXxpLvAIkhvy94h5HQ.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/61045/thumb/1797532119?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/61045/thumb/1797751355?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_59824",
@@ -5331,7 +5353,7 @@
       "director": "Seth Gordon",
       "studio": "Uncharted",
       "poster": "https://image.tmdb.org/t/p/w300/6HE4xd8zloDqmjMZuhUCCw2UcY1.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/52890/thumb/1794726375?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/52890/thumb/1797673192?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_46777",
@@ -7691,7 +7713,7 @@
       "director": "Roger Donaldson",
       "studio": "The De Laurentiis Company",
       "poster": "https://image.tmdb.org/t/p/w300/hMFgXhUv5UWqgZckOtSmv1H0diS.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/61115/thumb/1797532168?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/61115/thumb/1797577581?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_58279",
@@ -8149,7 +8171,7 @@
       ],
       "director": "James L. Brooks",
       "studio": "Amercent Films",
-      "poster": "https://image.tmdb.org/t/p/w300/kQNR1Lc0qAF5xuBySpDn481KVjb.jpg",
+      "poster": "https://image.tmdb.org/t/p/w300/oCzs0CWCh4zI8VmiQQDn0c5GDBQ.jpg",
       "plexPoster": "http://192.168.68.200:32400/library/metadata/60829/thumb/1797332593?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
@@ -8260,7 +8282,7 @@
       "director": "Louis Leterrier",
       "studio": "Columbia Pictures",
       "poster": "https://image.tmdb.org/t/p/w300/2jQGFmShpdflApc5oidJZ97m1d1.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/50493/thumb/1794742497?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/50493/thumb/1797673135?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_57174",
@@ -9790,7 +9812,7 @@
       ],
       "director": "David L. Bushell",
       "studio": "Bushell Productions",
-      "poster": "https://image.tmdb.org/t/p/w300/nMFzUjsGbPEew3WKHwaB04VeRyW.jpg",
+      "poster": "https://image.tmdb.org/t/p/w300/1BQvj3IKjpvgsk9C8CgH1qE9XBL.jpg",
       "plexPoster": "http://192.168.68.200:32400/library/metadata/44546/thumb/1793447996?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
@@ -9813,7 +9835,7 @@
       "director": "Dax Shepard",
       "studio": "Primate Pictures",
       "poster": "https://image.tmdb.org/t/p/w300/mIHA8Xf6WmxbS83ia4vQ5ojvxV8.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/52458/thumb/1794726496?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/52458/thumb/1797673181?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_57487",
@@ -9989,7 +10011,7 @@
       "director": "James Ponsoldt",
       "studio": "Parkes+MacDonald Image Nation",
       "poster": "https://image.tmdb.org/t/p/w300/bQVqd5rWrx5GbXhJNuvKy4Viz6j.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/52503/thumb/1794705473?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/52503/thumb/1797673182?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_44575",
@@ -11966,7 +11988,7 @@
       ],
       "director": "Jean-Paul Rappeneau",
       "studio": "Hachette Première",
-      "poster": "https://image.tmdb.org/t/p/w300/80XJ5UkGuYTKDuALeG03BLk1OT1.jpg",
+      "poster": "https://image.tmdb.org/t/p/w300/vWaCjPwhY66z74VHc3v7kgxYn7W.jpg",
       "plexPoster": "http://192.168.68.200:32400/library/metadata/60373/thumb/1797074631?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
@@ -12032,7 +12054,7 @@
       "director": "Sean Anders",
       "studio": "Red Granite Pictures",
       "poster": "https://image.tmdb.org/t/p/w300/rF2IoKL0IFmumEXQFUuB8LajTYP.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/52565/thumb/1794705474?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/52565/thumb/1797673184?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_48666",
@@ -12843,7 +12865,7 @@
       ],
       "director": "Tom Kingsley",
       "studio": "Metronome Film Company",
-      "poster": "https://image.tmdb.org/t/p/w300/yYfaChljpg6eo9ZlFyTmI81PMZC.jpg",
+      "poster": "https://image.tmdb.org/t/p/w300/1vXTHTbSQJs9r2hp4Uk08XzKwPp.jpg",
       "plexPoster": "http://192.168.68.200:32400/library/metadata/44670/thumb/1793448006?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
@@ -14477,7 +14499,7 @@
       "director": "Patrik Syversen",
       "studio": "Universal 1440 Entertainment",
       "poster": "https://image.tmdb.org/t/p/w300/21awrY48uEiDOyLYALcuMgE5G7W.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/52393/thumb/1794705468?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/52393/thumb/1797673175?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_57314",
@@ -15003,7 +15025,7 @@
       "director": "Peter Webber, Lixin Fan, Richard Dale",
       "studio": "Earth Film Productions",
       "poster": "https://image.tmdb.org/t/p/w300/7uZdJrpFDrsUddy5mG17lDBNxGx.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/52355/thumb/1794727002?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/52355/thumb/1797673174?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_47738",
@@ -15764,6 +15786,28 @@
       "studio": "Miramax",
       "poster": "https://image.tmdb.org/t/p/w300/s96XNz6eBsYDK3A9nVyEuHdv7BG.jpg",
       "plexPoster": "http://192.168.68.200:32400/library/metadata/58392/thumb/1796570009?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+    },
+    {
+      "id": "plex_61376",
+      "title": "Enola Holmes",
+      "year": "2020",
+      "rating": 9.1,
+      "summary": "When Enola Holmes, Sherlock's sister, discovers her mother is missing, she endeavors to find her, becoming a super-sleuth in her own right as she outwits her famous brother and unravels a dangerous conspiracy.",
+      "tagline": "Mystery runs in the family.",
+      "duration": 124,
+      "genres": [
+        "Mystery",
+        "Crime"
+      ],
+      "cast": [
+        "Millie Bobby Brown",
+        "Henry Cavill",
+        "Sam Claflin"
+      ],
+      "director": "Harry Bradbeer",
+      "studio": "PCMA Productions",
+      "poster": "https://image.tmdb.org/t/p/w300/riYInlsq2kf1AWoGm80JQW5dLKp.jpg",
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/61376/thumb/1797699618?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_55531",
@@ -17455,7 +17499,7 @@
       "director": "James Foley",
       "studio": "Universal Pictures",
       "poster": "https://image.tmdb.org/t/p/w300/w3qa274gvca9t8pkUoG8nfQgTU3.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/52817/thumb/1794705481?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/52817/thumb/1797673190?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_52333",
@@ -17477,7 +17521,7 @@
       "director": "James Foley",
       "studio": "Universal Pictures",
       "poster": "https://image.tmdb.org/t/p/w300/jjPJ4s3DWZZvI4vw8Xfi4Vqa1Q8.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/52333/thumb/1794726496?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/52333/thumb/1797673172?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_50589",
@@ -18004,7 +18048,7 @@
       "director": "Paul Verhoeven",
       "studio": "Impala",
       "poster": "https://image.tmdb.org/t/p/w300/bjUYC4uC82oASTMPkb6iGCYOO2e.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/61188/thumb/1797532193?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/61188/thumb/1797577457?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_61169",
@@ -18136,6 +18180,28 @@
       "studio": "Miramax",
       "poster": "https://image.tmdb.org/t/p/w300/uIcgXQYm2eqguUaYdbolQ4LWpMy.jpg",
       "plexPoster": "http://192.168.68.200:32400/library/metadata/58561/thumb/1796570046?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+    },
+    {
+      "id": "plex_61379",
+      "title": "The Florist",
+      "year": "2026",
+      "rating": null,
+      "summary": "A quiet horticulturalist harboring a secret life as a lethal assassin finds his true identity jeopardized when he forms an unlikely friendship with a witness to police corruption.",
+      "tagline": "Killer arrangements.",
+      "duration": 98,
+      "genres": [
+        "Action",
+        "Thriller"
+      ],
+      "cast": [
+        "Dennis Quaid",
+        "Jean Reno",
+        "Sky Katz"
+      ],
+      "director": "Babak Najafi",
+      "studio": "CaliWood Pictures",
+      "poster": "https://image.tmdb.org/t/p/w300/4tnRvIiWMzVA2Tw9c7INLo4sfo0.jpg",
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/61379/thumb/1797750291?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_61005",
@@ -18487,7 +18553,7 @@
       "director": "Martin Campbell",
       "studio": "Sparkle Roll Media",
       "poster": "https://image.tmdb.org/t/p/w300/rwM4hzrmc5HiWfQD9ls9DL4QgGl.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/52547/thumb/1794705475?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/52547/thumb/1797673183?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_60006",
@@ -19670,7 +19736,7 @@
       "director": "Stephen Kay",
       "studio": "The Canton Company",
       "poster": "https://image.tmdb.org/t/p/w300/xGANaRWD6638ch1qQmqgRp395R6.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/50637/thumb/1794742387?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/50637/thumb/1797673161?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_50531",
@@ -19692,7 +19758,7 @@
       "director": "Etan Cohen",
       "studio": "Gary Sanchez Productions",
       "poster": "https://image.tmdb.org/t/p/w300/rJPbS2cYOYhDCjT5NmW1Fm6gFl3.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/50531/thumb/1794742397?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/50531/thumb/1797673145?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_44937",
@@ -19735,7 +19801,7 @@
       ],
       "director": "Derrick Borte",
       "studio": "Nickel City Pictures",
-      "poster": "https://image.tmdb.org/t/p/w300/zlkeH0s7dDxcnuPcHBqAyXFUxqN.jpg",
+      "poster": "https://image.tmdb.org/t/p/w300/5y3ku1fN3CvuogIUnMszjr9zDRM.jpg",
       "plexPoster": "http://192.168.68.200:32400/library/metadata/46581/thumb/1793448172?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
@@ -19867,7 +19933,7 @@
       "director": "Rupert Sanders",
       "studio": "Weying Galaxy Entertainment",
       "poster": "https://image.tmdb.org/t/p/w300/zCtL3UBgCoZzd7XTVGhvl6XY75E.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/52748/thumb/1794727101?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/52748/thumb/1797673188?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_50455",
@@ -20087,7 +20153,7 @@
       "director": "Joel Edgerton",
       "studio": "Blumhouse Productions",
       "poster": "https://image.tmdb.org/t/p/w300/kH3qLP8pn68Xq5XwvmPkCyaAU7W.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/50537/thumb/1794742424?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/50537/thumb/1797673146?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_52728",
@@ -20109,7 +20175,7 @@
       "director": "Marc Webb",
       "studio": "Grade A Entertainment",
       "poster": "https://image.tmdb.org/t/p/w300/9Ts7Vc4wLlpI9oox9mkVUE1tBHy.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/52728/thumb/1794705479?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/52728/thumb/1797673188?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_51920",
@@ -20505,7 +20571,7 @@
       "director": "Zach Braff",
       "studio": "Village Roadshow Pictures",
       "poster": "https://image.tmdb.org/t/p/w300/4nfWsdsJfO5srRZgxiWC9xHub0W.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/52402/thumb/1794705470?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/52402/thumb/1797673178?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_47858",
@@ -20549,7 +20615,7 @@
       "director": "Agustín Díaz Yanes",
       "studio": "Apache Films",
       "poster": "https://image.tmdb.org/t/p/w300/ukMXAdr325Tn1mLGkxdG8Lab16l.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/50474/thumb/1794742468?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/50474/thumb/1797673132?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_60950",
@@ -21864,7 +21930,7 @@
       "director": "Mel Gibson",
       "studio": "Summit Entertainment",
       "poster": "https://image.tmdb.org/t/p/w300/fnOMP6mjmOmZwmlC1n0K7ivrzt1.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/50519/thumb/1794742517?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/50519/thumb/1797673141?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_45021",
@@ -22339,14 +22405,14 @@
         "Adventure"
       ],
       "cast": [
-        "Andrey Dementyev",
+        "Andrei Dementiev",
         "Sharlto Copley",
         "Danila Kozlovsky"
       ],
       "director": "Ilya Naishuller",
       "studio": "Bazelevs",
       "poster": "https://image.tmdb.org/t/p/w300/ik1uZyiMSxF9HqrgRKUNfMCfr3z.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/50530/thumb/1794742531?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/50530/thumb/1797673144?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_60578",
@@ -22434,7 +22500,7 @@
       "director": "Chris Columbus",
       "studio": "Warner Bros. Pictures",
       "poster": "https://image.tmdb.org/t/p/w300/sdEOH0992YZ0QSxgXNIGLq1ToUi.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/50635/thumb/1794742542?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/50635/thumb/1797673160?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_53084",
@@ -22478,7 +22544,7 @@
       "director": "David Yates",
       "studio": "Warner Bros. Pictures",
       "poster": "https://image.tmdb.org/t/p/w300/5aOyriWkPec0zUDxmHFP9qMmBaj.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/50632/thumb/1794742651?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/50632/thumb/1797673158?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_50634",
@@ -22500,7 +22566,7 @@
       "director": "Alfonso Cuarón",
       "studio": "Warner Bros. Pictures",
       "poster": "https://image.tmdb.org/t/p/w300/aWxwnYoe8p2d2fcxOqtvAtJ72Rw.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/50634/thumb/1794742661?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/50634/thumb/1797673159?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_46855",
@@ -23109,7 +23175,7 @@
       "director": "Brett Ratner",
       "studio": "Radical Studios",
       "poster": "https://image.tmdb.org/t/p/w300/dK9rNoC97tgX3xXg5zdxFisdfcp.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/50618/thumb/1794742681?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/50618/thumb/1797673157?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_45055",
@@ -23156,28 +23222,6 @@
       "plexPoster": "http://192.168.68.200:32400/library/metadata/60000/thumb/1796782459?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
-      "id": "plex_61367",
-      "title": "A Hero's Journey: The Making of Percy Jackson and the Olympians",
-      "year": "2024",
-      "rating": null,
-      "summary": "A behind-the-scenes look at the creation of Percy Jackson and the Olympians (2023).",
-      "tagline": "",
-      "duration": 40,
-      "genres": [
-        "Documentary",
-        "Family"
-      ],
-      "cast": [
-        "Walker Scobell",
-        "Leah Sava Jeffries",
-        "Aryan Simhadri"
-      ],
-      "director": "Joel Edwards",
-      "studio": "Evolve Studios",
-      "poster": "https://image.tmdb.org/t/p/w300/mHbiXDWetNGTeWGJRXwSRJBDVqM.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/61367/thumb/1797555154?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
-    },
-    {
       "id": "plex_47688",
       "title": "Hesher",
       "year": "2010",
@@ -23219,7 +23263,7 @@
       "director": "Theodore Melfi",
       "studio": "Fox 2000 Pictures",
       "poster": "https://image.tmdb.org/t/p/w300/9lfz2W2uGjyow3am00rsPJ8iOyq.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/50514/thumb/1794742691?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/50514/thumb/1797673140?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_58062",
@@ -23527,7 +23571,7 @@
       "director": "Patrick Hughes",
       "studio": "Campbell Grobman Films",
       "poster": "https://image.tmdb.org/t/p/w300/5CGjlz2vyBhW5xHW4eNOZIdgzYq.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/52682/thumb/1794705479?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/52682/thumb/1797673187?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_51044",
@@ -24032,7 +24076,7 @@
       ],
       "director": "Daniel Chong",
       "studio": "Pixar",
-      "poster": "https://image.tmdb.org/t/p/w300/xjtWQ2CL1mpmMNwuU5HeS4Iuwuu.jpg",
+      "poster": "https://image.tmdb.org/t/p/w300/oxOjJQJ2t1ceB7ZWPf9dGf7HSNi.jpg",
       "plexPoster": "http://192.168.68.200:32400/library/metadata/45100/thumb/1793448044?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
@@ -24077,7 +24121,7 @@
       "director": "Sean Anders",
       "studio": "New Line Cinema",
       "poster": "https://image.tmdb.org/t/p/w300/boBOkwIqgrs8noxBUSDkkicKa4K.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/50604/thumb/1794742706?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/50604/thumb/1797673155?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_58177",
@@ -24164,7 +24208,7 @@
       "director": "Anne Fletcher",
       "studio": "New Line Cinema",
       "poster": "https://image.tmdb.org/t/p/w300/lobNOBHuJQCP9ZYAf86MBMwRrmZ.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/50543/thumb/1794742716?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/50543/thumb/1797673146?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_60624",
@@ -24428,7 +24472,7 @@
       "director": "Christian Ditter",
       "studio": "New Line Cinema",
       "poster": "https://image.tmdb.org/t/p/w300/a4Ce3qHqIyHM3QfGsiVTAu3YADJ.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/50492/thumb/1794742735?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/50492/thumb/1797673135?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_45101",
@@ -24449,7 +24493,7 @@
       ],
       "director": "John Patton Ford",
       "studio": "StudioCanal",
-      "poster": "https://image.tmdb.org/t/p/w300/vxMeKC7o5Gi8IHMi6lUgsdprTqv.jpg",
+      "poster": "https://image.tmdb.org/t/p/w300/yQ7OP2HYxl9YmkWNMkuUA2YaF5.jpg",
       "plexPoster": "http://192.168.68.200:32400/library/metadata/45101/thumb/1795524332?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
@@ -24648,7 +24692,7 @@
       "director": "Jean-François Richet",
       "studio": "Radar Films",
       "poster": "https://image.tmdb.org/t/p/w300/taDA2WSoxxs3M4TicTX7XRZSzGP.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/57716/thumb/1796804764?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/57716/thumb/1797673197?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_47369",
@@ -24868,7 +24912,7 @@
       "director": "Indar Dzhendubaev",
       "studio": "Splendid Film",
       "poster": "https://image.tmdb.org/t/p/w300/9R9mwkXs0W78WMzh4M1yFP7v7RP.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/50525/thumb/1794742757?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/50525/thumb/1797673142?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_45154",
@@ -25065,7 +25109,7 @@
       "director": "Stuart Beattie",
       "studio": "Lionsgate",
       "poster": "https://image.tmdb.org/t/p/w300/a53tIl4k20zCZCNyq73kiXkwWkl.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/50595/thumb/1794742768?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/50595/thumb/1797673152?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_59806",
@@ -25549,7 +25593,7 @@
       "director": "Roland Emmerich",
       "studio": "20th Century Fox",
       "poster": "https://image.tmdb.org/t/p/w300/9S50foUIYGwiNPWOxi1WJF6IPwI.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/50499/thumb/1794742786?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/50499/thumb/1797673136?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_58400",
@@ -25637,7 +25681,7 @@
       "director": "Steven Spielberg",
       "studio": "Paramount Pictures",
       "poster": "https://image.tmdb.org/t/p/w300/gpdVNUaa4LhRMLfJOPj1AZdhAZ3.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/57620/thumb/1797532182?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/57620/thumb/1797577701?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_51049",
@@ -25789,9 +25833,9 @@
         "Rene Russo"
       ],
       "director": "Nancy Meyers",
-      "studio": "RatPac Entertainment",
+      "studio": "Waverly Films",
       "poster": "https://image.tmdb.org/t/p/w300/rdWkIocdGPEPn9no4wKwQ9LmlY.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/50563/thumb/1794742801?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/50563/thumb/1797673149?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_60398",
@@ -25967,7 +26011,7 @@
       "director": "Rob Marshall",
       "studio": "Walt Disney Pictures",
       "poster": "https://image.tmdb.org/t/p/w300/pf0TdnITu380Zp8DMQx0jcwDsAS.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/50601/thumb/1794742811?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/50601/thumb/1797673154?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_45233",
@@ -26524,7 +26568,7 @@
       "title": "Jack Reacher: Never Go Back",
       "year": "2016",
       "rating": 3.7,
-      "summary": "Years after resigning command of an elite military police unit, the nomadic, righter-of-wrongs Reacher is drawn back into the life he left behind when his friend and successor, Major Susan Turner is framed for espionage. Reacher will stop at nothing to prove her innocence and to expose the real perpetrators behind the killings of his former soldiers.",
+      "summary": "Years after resigning command of an elite military police unit, the nomadic righter-of-wrongs Jack Reacher is drawn back into the life he left behind when his friend and successor, Major Susan Turner, is framed for espionage. Reacher will stop at nothing to prove her innocence and to expose the real perpetrators behind the killings of his former soldiers.",
       "tagline": "Never give in. Never give up. Never go back.",
       "duration": 118,
       "genres": [
@@ -26539,7 +26583,7 @@
       "director": "Edward Zwick",
       "studio": "Skydance Media",
       "poster": "https://image.tmdb.org/t/p/w300/cOg3UT2NYWHZxp41vpxAnVCOC4M.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/50511/thumb/1794742831?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/50511/thumb/1797673139?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_50605",
@@ -26561,7 +26605,7 @@
       "director": "Kenneth Branagh",
       "studio": "di Bonaventura Pictures",
       "poster": "https://image.tmdb.org/t/p/w300/m7HcLUodrD4lM4s0Hui1tzO2pjO.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/50605/thumb/1794742843?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/50605/thumb/1797673155?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_48896",
@@ -26737,7 +26781,7 @@
       "director": "Pablo Larraín",
       "studio": "LD Entertainment",
       "poster": "https://image.tmdb.org/t/p/w300/nF9N33PfhizMEzbfxHoxXBo2vx9.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/50490/thumb/1794742853?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/50490/thumb/1797673134?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_45282",
@@ -27020,7 +27064,7 @@
       "director": "Andrew Stanton",
       "studio": "Walt Disney Pictures",
       "poster": "https://image.tmdb.org/t/p/w300/lCxz1Yus07QCQQCb6I0Dr3Lmqpx.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/50638/thumb/1794742863?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/50638/thumb/1797673161?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_50702",
@@ -27306,7 +27350,7 @@
       "director": "David O. Russell",
       "studio": "Fox 2000 Pictures",
       "poster": "https://image.tmdb.org/t/p/w300/nZAs0HbW82TI1i4Xid83M941Pki.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/50547/thumb/1794742873?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/50547/thumb/1797673147?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_50613",
@@ -27328,7 +27372,7 @@
       "director": "David Dobkin",
       "studio": "Village Roadshow Pictures",
       "poster": "https://image.tmdb.org/t/p/w300/3K93GWotLXe4FqpErri0xkpLaD5.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/50613/thumb/1794742878?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/50613/thumb/1797673156?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_58481",
@@ -27548,7 +27592,7 @@
       "director": "Jon Favreau",
       "studio": "Walt Disney Pictures",
       "poster": "https://image.tmdb.org/t/p/w300/2Epx7F9X7DrFptn4seqn4mzBVks.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/50507/thumb/1794742903?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/50507/thumb/1797673138?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_51050",
@@ -27636,7 +27680,7 @@
       "director": "Steven Spielberg",
       "studio": "Universal Pictures",
       "poster": "https://image.tmdb.org/t/p/w300/oU7Oq2kFAAlGqbU4VoAE36g4hoI.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/51573/thumb/1794726267?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/51573/thumb/1797673165?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_51525",
@@ -27702,7 +27746,7 @@
       "director": "J. A. Bayona",
       "studio": "Amblin Entertainment",
       "poster": "https://image.tmdb.org/t/p/w300/x2Us3jR6ToMJjbcPbLimYoxf6xr.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/51527/thumb/1794726377?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/51527/thumb/1797673164?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_51522",
@@ -28624,7 +28668,7 @@
       "director": "Eli Roth",
       "studio": "Sobras International Pictures",
       "poster": "https://image.tmdb.org/t/p/w300/cUC4rUb1Cs2KMaZ6RD4uYUEEwls.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/50561/thumb/1794742943?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/50561/thumb/1797673148?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_48141",
@@ -28836,7 +28880,7 @@
       "director": "Damien Chazelle",
       "studio": "Summit Entertainment",
       "poster": "https://image.tmdb.org/t/p/w300/uDO8zWDhfWwoFdKS4fzkUJt0Rf0.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/50520/thumb/1794743020?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/50520/thumb/1797673142?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_60988",
@@ -29142,7 +29186,7 @@
       "director": "Ridley Scott",
       "studio": "20th Century Studios",
       "poster": "https://image.tmdb.org/t/p/w300/zjrJE0fpzPvX8saJXj8VNfcjBoU.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/51018/thumb/1794743035?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/51018/thumb/1797673162?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_56330",
@@ -29186,7 +29230,7 @@
       "director": "Kazuaki Kiriya",
       "studio": "Luka Productions",
       "poster": "https://image.tmdb.org/t/p/w300/kDDwAQHkqPy8RYQc38lFTuRw8Ro.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/50529/thumb/1794743043?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/50529/thumb/1797673143?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_13299",
@@ -29383,7 +29427,7 @@
       "director": "Breck Eisner",
       "studio": "NeoReel",
       "poster": "https://image.tmdb.org/t/p/w300/dS9YdnJkxtKE2PKCSsxTaO7Jpf5.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/50557/thumb/1794743054?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/50557/thumb/1797673148?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_59979",
@@ -29449,7 +29493,7 @@
       "director": "William H. Macy",
       "studio": "Creative Wealth Media Finance",
       "poster": "https://image.tmdb.org/t/p/w300/kb9osnqanXRpkpm1bnSqAhKoq5T.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/52396/thumb/1794705469?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/52396/thumb/1797673175?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_46645",
@@ -29602,7 +29646,7 @@
       ],
       "director": "Lee Cronin",
       "studio": "Atomic Monster",
-      "poster": "https://image.tmdb.org/t/p/w300/lTQoEczVEnkuxHFEGgWYfJB98tL.jpg",
+      "poster": "https://image.tmdb.org/t/p/w300/oIiP1EaBwjK2XNoSDHwpKMUe5Wm.jpg",
       "plexPoster": "http://192.168.68.200:32400/library/metadata/45432/thumb/1795524338?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
@@ -29625,7 +29669,7 @@
       "director": "Vic Armstrong",
       "studio": "Stoney Lake Entertainment",
       "poster": "https://image.tmdb.org/t/p/w300/b9Q2WR62yB5Aq0hd6kyRFS9cc3Y.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/50599/thumb/1794743083?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/50599/thumb/1797673153?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_61308",
@@ -29691,7 +29735,7 @@
       "director": "Brian Helgeland",
       "studio": "Working Title",
       "poster": "https://image.tmdb.org/t/p/w300/4shf5Alq4KWCKqrAAQe0JGJHYp5.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/50566/thumb/1794743091?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/50566/thumb/1797673149?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_44160",
@@ -29735,7 +29779,7 @@
       "director": "Renny Harlin",
       "studio": "Millennium Media",
       "poster": "https://image.tmdb.org/t/p/w300/aAnRHLq50AbGWEibXHjmLbp2Tze.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/50597/thumb/1794743101?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/50597/thumb/1797673153?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_55846",
@@ -29779,7 +29823,7 @@
       "director": "David Yates",
       "studio": "Village Roadshow Pictures",
       "poster": "https://image.tmdb.org/t/p/w300/eJrfz178xBGlxjDGxnBXTzWWa4w.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/50506/thumb/1794743110?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/50506/thumb/1797673137?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_59917",
@@ -30512,7 +30556,7 @@
       "year": "2017",
       "rating": 9.3,
       "summary": "In the near future, a weary Logan cares for an ailing Professor X in a hideout on the Mexican border. But Logan's attempts to hide from the world and his legacy are upended when a young mutant arrives, pursued by dark forces.",
-      "tagline": "Someone has come along.",
+      "tagline": "His time has come.",
       "duration": 137,
       "genres": [
         "Drama",
@@ -30526,7 +30570,7 @@
       "director": "James Mangold",
       "studio": "Hutch Parker Entertainment",
       "poster": "https://image.tmdb.org/t/p/w300/fnbjcRDYn6YviCcePDnGdyAkYsB.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/50465/thumb/1794743132?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/50465/thumb/1797673131?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_58030",
@@ -30614,7 +30658,7 @@
       "director": "Babak Najafi",
       "studio": "Millennium Media",
       "poster": "https://image.tmdb.org/t/p/w300/iEbLkYzyiUdOKNK4WNBFyGH7r2Y.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/50501/thumb/1794743141?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/50501/thumb/1797673136?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_49212",
@@ -30789,7 +30833,7 @@
       ],
       "director": "Harry Hook",
       "studio": "Castle Rock Entertainment",
-      "poster": "https://image.tmdb.org/t/p/w300/xhxWsFgBYyDfRWfOhM1OrV88QDJ.jpg",
+      "poster": "https://image.tmdb.org/t/p/w300/CAFEE0TyOgy2ztHNZhq2QM8Rxr.jpg",
       "plexPoster": "http://192.168.68.200:32400/library/metadata/60416/thumb/1797074641?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
@@ -31267,7 +31311,7 @@
       "director": "Luc Besson",
       "studio": "EuropaCorp",
       "poster": "https://image.tmdb.org/t/p/w300/kRbpUTRNm6QbLQFPFWUcNC4czEm.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/50619/thumb/1794743165?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/50619/thumb/1797673157?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_45494",
@@ -31421,7 +31465,7 @@
       "director": "George Miller",
       "studio": "Warner Bros. Pictures",
       "poster": "https://image.tmdb.org/t/p/w300/ulcAi4dKpAjHwYGS08vNyx9H6I9.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/50588/thumb/1794743174?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/50588/thumb/1797673152?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_56114",
@@ -31531,7 +31575,7 @@
       "director": "Gregory Jacobs",
       "studio": "Warner Bros. Pictures",
       "poster": "https://image.tmdb.org/t/p/w300/jkuCNd3wOmf4sDlZ89HEt8jmsqr.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/50535/thumb/1794743180?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/50535/thumb/1797673145?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_56324",
@@ -31728,7 +31772,7 @@
       "director": "Robert Stromberg",
       "studio": "Walt Disney Pictures",
       "poster": "https://image.tmdb.org/t/p/w300/ik8PugpL41s137RAWEGTAWu0dPo.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/50620/thumb/1794743192?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/50620/thumb/1797673158?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_51575",
@@ -31750,7 +31794,7 @@
       "director": "Joachim Rønning",
       "studio": "Walt Disney Pictures",
       "poster": "https://image.tmdb.org/t/p/w300/vloNTScJ3w7jwNwtNGoG8DbTThv.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/51575/thumb/1794743198?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/51575/thumb/1797673166?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_60123",
@@ -31860,7 +31904,7 @@
       "director": "Guy Ritchie",
       "studio": "Wigram Productions",
       "poster": "https://image.tmdb.org/t/p/w300/y5yZaForGSJbPD66Cvq9AT5WMAD.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/50567/thumb/1794743207?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/50567/thumb/1797673150?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_58054",
@@ -32342,7 +32386,7 @@
       ],
       "director": "Lawrence Kasdan",
       "studio": "Imagine Documentaries",
-      "poster": "https://image.tmdb.org/t/p/w300/5u8r3iMUVeVejv8G2PrRvlTbogC.jpg",
+      "poster": "https://image.tmdb.org/t/p/w300/z4QdUukg4FnbcwM6qeP6ZCoQZhf.jpg",
       "plexPoster": "http://192.168.68.200:32400/library/metadata/45535/thumb/1793448086?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
@@ -32541,7 +32585,7 @@
       "director": "Jared Hess",
       "studio": "Broadway Video",
       "poster": "https://image.tmdb.org/t/p/w300/4CXgye1p8Vr7taDG389QhhHDUZ4.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/50483/thumb/1794743217?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/50483/thumb/1797673133?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_45543",
@@ -32607,7 +32651,7 @@
       "director": "Sam Hargrave",
       "studio": "Mattel Studios",
       "poster": "https://image.tmdb.org/t/p/w300/aHhHRz6nOpwkqJs5ASeRGAdK2dt.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/57131/thumb/1797059457?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/57131/thumb/1797673195?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_55891",
@@ -32827,7 +32871,7 @@
       "director": "Wes Ball",
       "studio": "Ingenious Media",
       "poster": "https://image.tmdb.org/t/p/w300/ode14q7WtDugFDp78fo9lCsmay9.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/50625/thumb/1794743227?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/50625/thumb/1797751351?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_52221",
@@ -32871,7 +32915,7 @@
       "director": "Wes Ball",
       "studio": "Temple Hill Entertainment",
       "poster": "https://image.tmdb.org/t/p/w300/mYw7ZyejqSCPFlrT2jHZOESZDU3.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/50571/thumb/1794743234?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/50571/thumb/1797751338?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_45576",
@@ -33550,7 +33594,7 @@
       ],
       "director": "Max Gershberg, Jacob Rogal",
       "studio": "IOC - International Olympic Commitee",
-      "poster": "https://image.tmdb.org/t/p/w300/zmMlJPZremA7iSqzg3SgZTXR28Z.jpg",
+      "poster": "https://image.tmdb.org/t/p/w300/cFq4Uf7m9AThqn7ZvmWmX8eKCra.jpg",
       "plexPoster": "http://192.168.68.200:32400/library/metadata/45622/thumb/1793448093?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
@@ -33683,7 +33727,7 @@
       "director": "Tim Burton",
       "studio": "Chernin Entertainment",
       "poster": "https://image.tmdb.org/t/p/w300/CIlbMFOfYDj0MP23hsIYhFGrL6.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/50508/thumb/1794743262?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/50508/thumb/1797751328?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_60937",
@@ -33749,7 +33793,7 @@
       "director": "Christopher McQuarrie",
       "studio": "Paramount Pictures",
       "poster": "https://image.tmdb.org/t/p/w300/NNxYkU70HPurnNCSiCjYAmacwm.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/52953/thumb/1794726180?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/52953/thumb/1797673194?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_45624",
@@ -33925,7 +33969,7 @@
       "director": "Aaron Sorkin",
       "studio": "The Mark Gordon Company",
       "poster": "https://image.tmdb.org/t/p/w300/zrGQwKNmAz5awZI2V1k5M4eTTTN.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/52528/thumb/1794705474?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/52528/thumb/1797673183?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_50470",
@@ -33947,7 +33991,7 @@
       "director": "Jodie Foster",
       "studio": "TriStar Pictures",
       "poster": "https://image.tmdb.org/t/p/w300/DlgdAkAKirD01R1mBejhFjS6nQ.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/50470/thumb/1794743273?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/50470/thumb/1797751315?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_60952",
@@ -33998,7 +34042,7 @@
       "title": "The Mongoose",
       "year": "2026",
       "rating": 3.5,
-      "summary": "A falsely accused war hero with nothing to lose leads police on an epic televised cross-country car chase, helped by members of his former Special Forces Army battalion and closely monitored by a fascinated public rooting for his safe getaway.",
+      "summary": "Ryan \"Fang\" Flanagan (Liam Neeson), a war hero accused of a crime he didn't commit, leads the police on a televised car chase across Texas. Former members of his Special Forces battalion help him along the way, and the public cheers him on. Marisa Tomei plays Tara, Ving Rhames plays Tanker and Michael Chiklis plays Pope of the Texas Highway Patrol. Directed by Mark Vanselow from a script by Thompson Evans.",
       "tagline": "",
       "duration": 100,
       "genres": [
@@ -34013,7 +34057,7 @@
       "director": "Mark Vanselow",
       "studio": "Code Entertainment",
       "poster": "https://image.tmdb.org/t/p/w300/eSS5mvSG84UUuvtbHel5Yu3Wik4.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/57150/thumb/1797059459?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/57150/thumb/1797673196?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_56608",
@@ -34100,7 +34144,7 @@
       "director": "Terry Jones",
       "studio": "Celandine Films",
       "poster": "https://image.tmdb.org/t/p/w300/9yavZ9WgEZIpWi2EbVW8At9RPdo.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/61061/thumb/1797532142?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/61061/thumb/1797577455?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_50593",
@@ -34122,7 +34166,7 @@
       "director": "George Clooney",
       "studio": "Columbia Pictures",
       "poster": "https://image.tmdb.org/t/p/w300/wiWAg4mKV2S4vImPxsPRIdj2R2B.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/50593/thumb/1794743283?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/50593/thumb/1797751347?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_45680",
@@ -34436,7 +34480,7 @@
       "id": "plex_58108",
       "title": "The Mosquito Bowl",
       "year": "2026",
-      "rating": 4.3,
+      "rating": 4.4,
       "summary": "After Pearl Harbor, four star college footballers join the Marines. Before facing Okinawa's invasion, they participate in a historic game with legendary players - for many, their final match.",
       "tagline": "Trained for glory, called to war.",
       "duration": 129,
@@ -34452,7 +34496,7 @@
       "director": "Peter Berg",
       "studio": "Imagine Entertainment",
       "poster": "https://image.tmdb.org/t/p/w300/wf5oOf7Em9bBoXniXiXvnGtZ6qs.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/58108/thumb/1797059460?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/58108/thumb/1797673198?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_61347",
@@ -34518,7 +34562,7 @@
       "director": "Garry Marshall",
       "studio": "Rice Films",
       "poster": "https://image.tmdb.org/t/p/w300/1TGkhTsbkm2v1nMGJW0eTOFBjAd.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/50469/thumb/1794743293?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/50469/thumb/1797751314?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_57257",
@@ -34671,7 +34715,7 @@
       ],
       "director": "Barry Jenkins",
       "studio": "Walt Disney Pictures",
-      "poster": "https://image.tmdb.org/t/p/w300/jbOSUAWMGzGL1L4EaUF8K6zYFo7.jpg",
+      "poster": "https://image.tmdb.org/t/p/w300/9bXHaLlsFYpJUutg4E6WXAjaxDi.jpg",
       "plexPoster": "http://192.168.68.200:32400/library/metadata/45711/thumb/1793448100?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
@@ -35024,7 +35068,7 @@
       "director": "P.J. Hogan",
       "studio": "Zucker Brothers Productions",
       "poster": "https://image.tmdb.org/t/p/w300/b5g4bp8gS5ovMyR5439AII6zQ3n.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/50627/thumb/1794743314?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/50627/thumb/1797751352?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_50468",
@@ -35046,7 +35090,7 @@
       "director": "Kirk Jones",
       "studio": "Universal Pictures",
       "poster": "https://image.tmdb.org/t/p/w300/lfPqApnLVPsYfdbpSHNnHIxTdmd.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/50468/thumb/1794743320?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/50468/thumb/1797751313?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_57260",
@@ -35111,7 +35155,7 @@
       ],
       "director": "Jonathan Lynn",
       "studio": "Palo Vista Productions",
-      "poster": "https://image.tmdb.org/t/p/w300/iwSURa8nS2ujwrU3s1lfxxX7voH.jpg",
+      "poster": "https://image.tmdb.org/t/p/w300/ex3ibPCinmOieoFz5VWGKuYhHuu.jpg",
       "plexPoster": "http://192.168.68.200:32400/library/metadata/60025/thumb/1796782463?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
@@ -35679,7 +35723,7 @@
       "director": "Nicholas Stoller",
       "studio": "Good Universe",
       "poster": "https://image.tmdb.org/t/p/w300/sN1RU08CMi8xkRIibremh3AOdgw.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/50598/thumb/1794743364?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/50598/thumb/1797751348?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_50482",
@@ -35700,7 +35744,7 @@
       "director": "Nicholas Stoller",
       "studio": "Perfect World Pictures",
       "poster": "https://image.tmdb.org/t/p/w300/eyjcLLwxuRXACbglIbwWwaXK9DN.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/50482/thumb/1794743370?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/50482/thumb/1797751321?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_50491",
@@ -36400,7 +36444,7 @@
       "director": "Darren Aronofsky",
       "studio": "Paramount Pictures",
       "poster": "https://image.tmdb.org/t/p/w300/vVLkHabnF5lVpCpqyhZBI5iCYMA.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/50612/thumb/1794743397?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/50612/thumb/1797751349?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_45807",
@@ -36466,7 +36510,7 @@
       "director": "Tom Ford",
       "studio": "Fade To Black",
       "poster": "https://image.tmdb.org/t/p/w300/mdLDgQBD0va09npSQX5Zgo2evXM.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/50502/thumb/1794743410?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/50502/thumb/1797751326?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_50600",
@@ -36656,7 +36700,7 @@
       "director": "Roger Donaldson",
       "studio": "SPD Films",
       "poster": "https://image.tmdb.org/t/p/w300/4ejNFbCgLMDAuy7jFQmc7cr6UAW.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/50614/thumb/1794743434?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/50614/thumb/1797751350?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_45701",
@@ -38376,7 +38420,7 @@
       "director": "Steven S. DeKnight",
       "studio": "Legendary Pictures",
       "poster": "https://image.tmdb.org/t/p/w300/nFWhttU8PM50t25NPdy7PE7rv3G.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/52220/thumb/1794705461?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/52220/thumb/1797673169?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_60202",
@@ -38464,7 +38508,7 @@
       "director": "Joe Wright",
       "studio": "Moving Picture Company",
       "poster": "https://image.tmdb.org/t/p/w300/w8i0mZR7MEL7c3bXSsuYg7VJsew.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/50546/thumb/1794743493?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/50546/thumb/1797751334?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_56679",
@@ -38772,7 +38816,7 @@
       "director": "Peter Berg",
       "studio": "TIK Films",
       "poster": "https://image.tmdb.org/t/p/w300/mIDxsJTrOC7NhgOo3GziiHyKfsQ.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/50484/thumb/1794743499?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/50484/thumb/1797751322?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_45921",
@@ -39231,7 +39275,7 @@
       "director": "David Lowery",
       "studio": "Whitaker Entertainment",
       "poster": "https://image.tmdb.org/t/p/w300/A9x4Ogk8KUXTfU649NS6lS9TCmu.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/50480/thumb/1794743516?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/50480/thumb/1797751320?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_9326",
@@ -39448,10 +39492,10 @@
         "Javier Bardem",
         "Geoffrey Rush"
       ],
-      "director": "Joachim Rønning, Espen Sandberg",
+      "director": "Espen Sandberg, Joachim Rønning",
       "studio": "Walt Disney Pictures",
       "poster": "https://image.tmdb.org/t/p/w300/6lAPOAFYFWIO3SQRemEY2wInQMC.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/50461/thumb/1794743521?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/50461/thumb/1797751311?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_57666",
@@ -39517,7 +39561,7 @@
       "director": "Elizabeth Banks",
       "studio": "Brownstone Productions",
       "poster": "https://image.tmdb.org/t/p/w300/fQaEGzFmvTYu3G641WV0Tg9auAt.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/52417/thumb/1794727003?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/52417/thumb/1797673179?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_46705",
@@ -40518,7 +40562,7 @@
       "director": "Burr Steers",
       "studio": "Handsomecharlie Films",
       "poster": "https://image.tmdb.org/t/p/w300/jsJlOhVHiz1xXr36616EI8tJ4b2.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/50496/thumb/1794743547?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/50496/thumb/1797751325?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_45977",
@@ -40935,7 +40979,7 @@
       "director": "Anne Fletcher",
       "studio": "Touchstone Pictures",
       "poster": "https://image.tmdb.org/t/p/w300/6stnAm1wSek8ZrislwK4xGTyCnt.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/50801/thumb/1794743578?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/50801/thumb/1797751352?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_50973",
@@ -41351,7 +41395,7 @@
       "director": "Brad Peyton",
       "studio": "Wrigley Pictures",
       "poster": "https://image.tmdb.org/t/p/w300/MGADip4thVSErP34FAAfzFBTZ5.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/52260/thumb/1794705463?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/52260/thumb/1797673171?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_58608",
@@ -41901,7 +41945,7 @@
       "director": "Francis Lawrence",
       "studio": "Chernin Entertainment",
       "poster": "https://image.tmdb.org/t/p/w300/oy6EYWzTwcIMjQYTS6uXS7JXGOx.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/52232/thumb/1794705462?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/52232/thumb/1797673170?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_60572",
@@ -42319,7 +42363,7 @@
       "director": "Alejandro G. Iñárritu",
       "studio": "Monarchy Enterprises S.a.r.l.",
       "poster": "https://image.tmdb.org/t/p/w300/ji3ecJphATlVgWNY0B0RVXZizdf.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/50587/thumb/1794743602?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/50587/thumb/1797751345?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_60413",
@@ -42578,7 +42622,7 @@
       "director": "Frank Coraci",
       "studio": "Happy Madison Productions",
       "poster": "https://image.tmdb.org/t/p/w300/kPc80jywR5Nm2KIQjkY5i4VXSx4.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/50532/thumb/1794743608?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/50532/thumb/1797751331?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_46706",
@@ -42798,6 +42842,28 @@
       "plexPoster": "http://192.168.68.200:32400/library/metadata/46712/thumb/1793448184?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
+      "id": "plex_61377",
+      "title": "Rob Lowe: The Outsider",
+      "year": "2026",
+      "rating": null,
+      "summary": "Rob Lowe unpacks decades of fame, setbacks and second acts in this revealing documentary about how he became one of Hollywood's most enduring stars.",
+      "tagline": "",
+      "duration": 93,
+      "genres": [
+        "Documentary",
+        "Biography"
+      ],
+      "cast": [
+        "Rob Lowe",
+        "Demi Moore",
+        "Mike Myers"
+      ],
+      "director": "Chris Smith",
+      "studio": "Library Films",
+      "poster": "https://image.tmdb.org/t/p/w300/dydflxYhZ0UCS5gaz8iCKFcEAvE.jpg",
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/61377/thumb/1797699619?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+    },
+    {
       "id": "plex_58412",
       "title": "Rob Roy",
       "year": "1995",
@@ -42971,7 +43037,7 @@
       "director": "José Padilha",
       "studio": "Metro-Goldwyn-Mayer",
       "poster": "https://image.tmdb.org/t/p/w300/gM5ql3BKYmHG3WtZ0buKXN7xY8O.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/50610/thumb/1794743621?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/50610/thumb/1797751349?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_60450",
@@ -43169,7 +43235,7 @@
       "director": "Gareth Edwards",
       "studio": "Lucasfilm Ltd.",
       "poster": "https://image.tmdb.org/t/p/w300/1zoZ0e2q34FUnT7xuEnGazBFrbL.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/50577/thumb/1794743631?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/50577/thumb/1797751341?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_57952",
@@ -43344,7 +43410,7 @@
       "director": "Lucia Aniello",
       "studio": "Columbia Pictures",
       "poster": "https://image.tmdb.org/t/p/w300/ttC00xcQ5UIO04kU8y0h5OAIYYJ.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/52438/thumb/1794705472?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/52438/thumb/1797673180?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_58201",
@@ -43430,9 +43496,9 @@
         "Ed Harris"
       ],
       "director": "Jaume Collet-Serra",
-      "studio": "RatPac Entertainment",
+      "studio": "Vertigo Entertainment",
       "poster": "https://image.tmdb.org/t/p/w300/owTdkLW0uoVTUPtM5h4gw88prdC.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/50553/thumb/1794743639?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/50553/thumb/1797751335?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_57519",
@@ -43740,7 +43806,7 @@
       "director": "Brad Peyton",
       "studio": "New Line Cinema",
       "poster": "https://image.tmdb.org/t/p/w300/2Gfjn962aaFSD6eST6QU3oLDZTo.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/50565/thumb/1794743652?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/50565/thumb/1797751338?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_59726",
@@ -44349,7 +44415,7 @@
       ],
       "director": "John Sayles",
       "studio": "Jones Entertainment Group",
-      "poster": "https://image.tmdb.org/t/p/w300/2FFcEEMMrnXh3CFz3aON92sLkXP.jpg",
+      "poster": "https://image.tmdb.org/t/p/w300/knrhzhfMKgTqrDrCy3nBWL5sypa.jpg",
       "plexPoster": "http://192.168.68.200:32400/library/metadata/59799/thumb/1796772300?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
@@ -44416,7 +44482,7 @@
       "director": "Tarsem Singh",
       "studio": "Ram Bergman Productions",
       "poster": "https://image.tmdb.org/t/p/w300/hCqXcAMeBiPVnLUU8PNsKUYi6Gn.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/50552/thumb/1794743672?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/50552/thumb/1797751335?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_58035",
@@ -44636,7 +44702,7 @@
       "director": "Jake Kasdan",
       "studio": "Escape Artists",
       "poster": "https://image.tmdb.org/t/p/w300/u2h7UnSHrbAA5WBoKhdH1rlDZfz.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/50615/thumb/1794743710?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/50615/thumb/1797751350?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_60263",
@@ -44745,7 +44811,7 @@
       "director": "Jaume Collet-Serra",
       "studio": "Columbia Pictures",
       "poster": "https://image.tmdb.org/t/p/w300/bnBV7hZmLuA0Si5Aop481sPF2RY.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/50498/thumb/1794743715?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/50498/thumb/1797751325?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_57950",
@@ -44811,7 +44877,7 @@
       "director": "Guillermo del Toro",
       "studio": "Double Dare You",
       "poster": "https://image.tmdb.org/t/p/w300/9zfwPffUXpBrEP26yp0q1ckXDcj.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/52793/thumb/1794705481?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/52793/thumb/1797673189?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_46234",
@@ -45479,7 +45545,7 @@
       ],
       "director": "Arthur Hiller",
       "studio": "Frank Yablans Presentations",
-      "poster": "https://image.tmdb.org/t/p/w300/gY1a4k9dalGx83D7TJ2C76xBprS.jpg",
+      "poster": "https://image.tmdb.org/t/p/w300/fNOh3ljmTonQ9kuICJhp02bXGDg.jpg",
       "plexPoster": "http://192.168.68.200:32400/library/metadata/58009/thumb/1795955213?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
@@ -46074,7 +46140,7 @@
       "director": "Jonathan Levine",
       "studio": "Chernin Entertainment",
       "poster": "https://image.tmdb.org/t/p/w300/gsleO1KultziWltEAngAEZkxQhf.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/52378/thumb/1794743728?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/52378/thumb/1797751355?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_60046",
@@ -46338,7 +46404,7 @@
       "director": "Ron Howard",
       "studio": "Lucasfilm Ltd.",
       "poster": "https://image.tmdb.org/t/p/w300/4oD6VEccFkorEBTEDXtpLAaz0Rl.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/50578/thumb/1794743749?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/50578/thumb/1797751342?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_60663",
@@ -46580,7 +46646,7 @@
       "director": "Antoine Fuqua",
       "studio": "Fuqua Films",
       "poster": "https://image.tmdb.org/t/p/w300/kSQ49Fi3NVTqGGXILmxV2T2pdkG.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/50564/thumb/1794743761?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/50564/thumb/1797751337?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_46363",
@@ -47313,7 +47379,7 @@
       "director": "Bradley Cooper",
       "studio": "Warner Bros. Pictures",
       "poster": "https://image.tmdb.org/t/p/w300/wrFpXMNBRj2PBiN4Z5kix51XaIZ.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/52141/thumb/1794705459?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/52141/thumb/1797673167?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_50505",
@@ -47335,7 +47401,7 @@
       "director": "Justin Lin",
       "studio": "Skydance Media",
       "poster": "https://image.tmdb.org/t/p/w300/wI5VghYNYLktDRPUa5rrVcVA1h7.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/50505/thumb/1794743788?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/50505/thumb/1797751327?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_57414",
@@ -47577,7 +47643,7 @@
       "director": "George Lucas",
       "studio": "Lucasfilm Ltd.",
       "poster": "https://image.tmdb.org/t/p/w300/oZNPzxqM2s5DyVWab09NTQScDQt.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/50574/thumb/1794743802?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/50574/thumb/1797751339?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_50575",
@@ -47599,7 +47665,7 @@
       "director": "George Lucas",
       "studio": "Lucasfilm Ltd.",
       "poster": "https://image.tmdb.org/t/p/w300/xfSAoBEm9MNBjmlNcDYLvLSMlnq.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/50575/thumb/1794743810?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/50575/thumb/1797751340?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_50582",
@@ -47621,7 +47687,7 @@
       "director": "George Lucas",
       "studio": "Lucasfilm Ltd.",
       "poster": "https://image.tmdb.org/t/p/w300/fai0rspsNeJCS69wHNjOdWxcI7P.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/50582/thumb/1794743796?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/50582/thumb/1797751344?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_50581",
@@ -47643,7 +47709,7 @@
       "director": "Rian Johnson",
       "studio": "Lucasfilm Ltd.",
       "poster": "https://image.tmdb.org/t/p/w300/kOVEVeg59E0wsnXmF9nrh6OmWII.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/50581/thumb/1794743820?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/50581/thumb/1797751344?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_50580",
@@ -47702,7 +47768,7 @@
       "director": "J.J. Abrams",
       "studio": "Lucasfilm Ltd.",
       "poster": "https://image.tmdb.org/t/p/w300/db32LaOibwEliAmSL2jjDF6oDdj.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/50579/thumb/1794743828?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/50579/thumb/1797751342?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_46397",
@@ -47878,7 +47944,7 @@
       "director": "Shinji Aramaki, Masaru Matsumoto",
       "studio": "Sola Digital Arts",
       "poster": "https://image.tmdb.org/t/p/w300/dzqEq8Jbvb5SYGoYPqLyIRrt6Cm.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/52341/thumb/1794726890?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/52341/thumb/1797673174?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_58102",
@@ -47988,7 +48054,7 @@
       "director": "Danny Boyle",
       "studio": "Scott Rudin Productions",
       "poster": "https://image.tmdb.org/t/p/w300/ljiRO29Y9khEERRqMluptUYunJ9.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/50524/thumb/1794743840?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/50524/thumb/1797751330?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_61152",
@@ -48252,7 +48318,7 @@
       "director": "Kitao Sakurai",
       "studio": "Capcom",
       "poster": "https://image.tmdb.org/t/p/w300/dJPT2Uf12X6aFg8i5N67NTpIZ9t.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/58109/thumb/1797059460?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/58109/thumb/1797673199?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_57553",
@@ -48472,7 +48538,7 @@
       "director": "David Ayer",
       "studio": "Warner Bros. Pictures",
       "poster": "https://image.tmdb.org/t/p/w300/sk3FZgh3sRrmr8vyhaitNobMcfh.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/50516/thumb/1794743850?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/50516/thumb/1797751328?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_51172",
@@ -48538,7 +48604,7 @@
       "director": "Clint Eastwood",
       "studio": "Warner Bros. Pictures",
       "poster": "https://image.tmdb.org/t/p/w300/4vs83YcJ8TsabADDtaeCJ6ZTjYY.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/50504/thumb/1794743863?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/50504/thumb/1797751326?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_46452",
@@ -49262,13 +49328,13 @@
       "director": "Matteo Garrone",
       "studio": "Archimede",
       "poster": "https://image.tmdb.org/t/p/w300/ryZsoaYmcEJsye6P5uo5thEjpqB.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/50534/thumb/1794743906?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/50534/thumb/1797751332?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_57133",
       "title": "A Talent for Murder",
       "year": "2026",
-      "rating": 7.8,
+      "rating": 7.9,
       "summary": "A young man travels from New York to Switzerland to try to persuade acclaimed thriller writer Patricia Highsmith to write one final installment of her Tom Ripley series, with his efforts gradually turning more sinister.",
       "tagline": "The end is where the plotting begins.",
       "duration": 106,
@@ -49284,7 +49350,7 @@
       "director": "Anton Corbijn",
       "studio": "Lunar Pictures",
       "poster": "https://image.tmdb.org/t/p/w300/oKsS2mUf87ClNjrruq8s0aXrDSb.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/57133/thumb/1797059458?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/57133/thumb/1797673196?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_58340",
@@ -49569,7 +49635,7 @@
       "director": "Tim Miller",
       "studio": "20th Century Fox",
       "poster": "https://image.tmdb.org/t/p/w300/vqzNJRH4YyquRiWxCCOH0aXggHI.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/51640/thumb/1794705439?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/51640/thumb/1797751354?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_57481",
@@ -50950,7 +51016,7 @@
       "director": "Michael Bay",
       "studio": "Paramount Pictures",
       "poster": "https://image.tmdb.org/t/p/w300/s5HQf2Gb3lIO2cRcFwNL9sn1o1o.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/52818/thumb/1794705482?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/52818/thumb/1797673190?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_47088",
@@ -51324,7 +51390,7 @@
       "director": "Jason Reitman",
       "studio": "Bron Studios",
       "poster": "https://image.tmdb.org/t/p/w300/wDI4YXBXolMYi15Qx2kClvdSERM.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/51480/thumb/1794705431?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/51480/thumb/1797673162?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_57058",
@@ -51455,7 +51521,7 @@
       ],
       "director": "Bill Condon",
       "studio": "Summit Entertainment",
-      "poster": "https://image.tmdb.org/t/p/w300/7IGdPaKujv0BjI0Zd0m0a4CzEjJ.jpg",
+      "poster": "https://image.tmdb.org/t/p/w300/qs8LsHKYlVRmJbFUiSUhhRAygwj.jpg",
       "plexPoster": "http://192.168.68.200:32400/library/metadata/14197/thumb/1788075239?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
@@ -52309,7 +52375,7 @@
       "director": "Mario Van Peebles",
       "studio": "Union Patriot Capital Management",
       "poster": "https://image.tmdb.org/t/p/w300/aREeJV7avhlLnCicVG3fBjXiaW1.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/50472/thumb/1794744028?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/50472/thumb/1797751316?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_47148",
@@ -52375,7 +52441,7 @@
       "director": "Luc Besson",
       "studio": "Belga Films",
       "poster": "https://image.tmdb.org/t/p/w300/vlc95gl3PtrjxSEuM8RhTtSm2xU.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/52869/thumb/1794705483?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/52869/thumb/1797673191?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_47149",
@@ -52528,7 +52594,7 @@
       "director": "Ruben Fleischer",
       "studio": "Matt Tolmach Productions",
       "poster": "https://image.tmdb.org/t/p/w300/2uNW4WbgBXL25BAbXGLnLqX71Sw.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/52328/thumb/1794705465?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/52328/thumb/1797673172?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_56242",
@@ -52580,14 +52646,14 @@
         "Thriller"
       ],
       "cast": [
-        "Dakota Johnson",
         "Anne Hathaway",
+        "Dakota Johnson",
         "Josh Hartnett"
       ],
       "director": "Michael Showalter",
       "studio": "Eat the Cat",
       "poster": "https://image.tmdb.org/t/p/w300/rmaNMA1seHqpjtnYKzyynFAr1g8.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/47159/thumb/1797059453?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/47159/thumb/1797673131?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_58147",
@@ -53020,7 +53086,7 @@
       "director": "Matt Reeves",
       "studio": "20th Century Fox",
       "poster": "https://image.tmdb.org/t/p/w300/3vYhLLxrTtZLysXtIWktmd57Snv.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/50460/thumb/1794744068?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/50460/thumb/1797751310?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_47178",
@@ -53482,7 +53548,7 @@
       "director": "Jeremy Garelick",
       "studio": "Screen Gems",
       "poster": "https://image.tmdb.org/t/p/w300/ciR2suRkfJen9lQvfz22lgCj7g7.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/50540/thumb/1794744075?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/50540/thumb/1797751333?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_58178",
@@ -53551,6 +53617,28 @@
       "plexPoster": "http://192.168.68.200:32400/library/metadata/60087/thumb/1796782474?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
+      "id": "plex_61380",
+      "title": "The Weight",
+      "year": "2026",
+      "rating": 9.3,
+      "summary": "Desperate to save what is left of his family, during the height of the Great Depression, a battle-scarred veteran is hired to help smuggle a fortune in gold across 100 miles of impenetrable wilderness.",
+      "tagline": "A tale of good and evil.",
+      "duration": 113,
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "cast": [
+        "Ethan Hawke",
+        "Russell Crowe",
+        "Julia Jones"
+      ],
+      "director": "Padraic McKinley",
+      "studio": "Fields Entertainment",
+      "poster": "https://image.tmdb.org/t/p/w300/8i5iZV50CoEtmDCFM7RSxCkpE8h.jpg",
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/61380/thumb/1797699620?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+    },
+    {
       "id": "plex_56691",
       "title": "Weird Science",
       "year": "1985",
@@ -53571,6 +53659,28 @@
       "studio": "Universal Pictures",
       "poster": "https://image.tmdb.org/t/p/w300/jaEauZd2joSAKn42D83gm3S0y3F.jpg",
       "plexPoster": "http://192.168.68.200:32400/library/metadata/56691/thumb/1795524296?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+    },
+    {
+      "id": "plex_61382",
+      "title": "Werwulf",
+      "year": "2026",
+      "rating": null,
+      "summary": "In medieval England, a mute peasant leads a quiet life raising a family on their farm, but he's cursed to transform into a murderous werewolf with each full moon. When a hunting party, charged by the king to cull the land of wolves, arrives and forces the man to join them, he struggles to conceal his transformations, all the while fighting to save his soul and his family's fate from the evil that lurks within.",
+      "tagline": "Every nightmare has a beginning.",
+      "duration": 33,
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "cast": [
+        "Aaron Taylor-Johnson",
+        "Lily-Rose Depp",
+        "Willem Dafoe"
+      ],
+      "director": "Robert Eggers",
+      "studio": "Working Title",
+      "poster": "https://image.tmdb.org/t/p/w300/imnkSt4PSQpxIuyiRpJCiLk3SZz.jpg",
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/61382/thumb/1797751356?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_57727",
@@ -53657,7 +53767,7 @@
       "director": "Brian Duffield",
       "studio": "Imagine Entertainment",
       "poster": "https://image.tmdb.org/t/p/w300/vjTYUTgh9nO88i6HZ4YPRhiFL05.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/58107/thumb/1797059459?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/58107/thumb/1797673198?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_60553",
@@ -54204,7 +54314,7 @@
       "director": "John Hamburg",
       "studio": "21 Laps Entertainment",
       "poster": "https://image.tmdb.org/t/p/w300/eezFoKz7bXgdbjeieeCYJFXPKSu.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/50478/thumb/1794744092?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/50478/thumb/1797751318?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_47243",
@@ -54313,7 +54423,7 @@
       "director": "Jean-Marc Vallée",
       "studio": "Fox Searchlight Pictures",
       "poster": "https://image.tmdb.org/t/p/w300/vmeCDuWJ6B2cqi9f3QFyIwRKqFV.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/50592/thumb/1794744098?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/50592/thumb/1797751346?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_58665",
@@ -54379,7 +54489,7 @@
       "director": "Simon West",
       "studio": "SJ Pictures",
       "poster": "https://image.tmdb.org/t/p/w300/zN80Tlly8oMpKbVJv2TfRIj8dHG.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/50555/thumb/1794744104?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/50555/thumb/1797751336?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_58217",
@@ -55911,7 +56021,7 @@
       "director": "Ben Stiller",
       "studio": "Paramount Pictures",
       "poster": "https://image.tmdb.org/t/p/w300/n8AJzALlTPBwe9Tkv3tdxbiAr9i.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/50473/thumb/1794744217?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/50473/thumb/1797751317?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_57949",
