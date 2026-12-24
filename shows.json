@@ -1,5 +1,5 @@
 {
-  "synced": "2026-12-20T10:46:54.645142",
+  "synced": "2026-12-24T08:53:52.224587",
   "count": 92,
   "shows": [
     {
@@ -75,12 +75,12 @@
       "cast": [
         "Peter Claffey",
         "Dexter Sol Ansell",
-        "Daniel Ings"
+        "Lucy Boynton"
       ],
       "studio": "Friendly Wolf Pictures",
       "seasons": 1,
       "poster": "https://image.tmdb.org/t/p/w300/k8yARbD9iYn2nRX2HvsopfKDN2r.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/42571/thumb/1795250431?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/42571/thumb/1797925539?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_33946",
@@ -258,7 +258,7 @@
       "studio": "Paramount Television Studios",
       "seasons": 1,
       "poster": "https://image.tmdb.org/t/p/w300/xsiecCxd8lkcAluw0wWwbW5CwSv.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/42550/thumb/1795246899?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/42550/thumb/1797843566?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_33567",
@@ -657,7 +657,7 @@
       "studio": "ABC Studios",
       "seasons": 6,
       "poster": "https://image.tmdb.org/t/p/w300/og6S0aTZU6YUJAbqxeKjCa3kY1E.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/40434/thumb/1795246217?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/40434/thumb/1797843446?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_42561",
@@ -677,7 +677,7 @@
       "studio": "A24",
       "seasons": 1,
       "poster": "https://image.tmdb.org/t/p/w300/fRR0Ho2c1nFJQiXWg4LNIgRPbg0.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/42561/thumb/1795247400?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/42561/thumb/1797843814?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_42535",
@@ -697,7 +697,7 @@
       "studio": "101 Studios",
       "seasons": 1,
       "poster": "https://image.tmdb.org/t/p/w300/zV1MRb6eqx6Uj3NSXquZFfz75pa.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/42535/thumb/1795246731?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/42535/thumb/1797843480?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_42072",
