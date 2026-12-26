@@ -1,6 +1,6 @@
 {
-  "synced": "2026-12-25T18:26:11.943869",
-  "count": 2619,
+  "synced": "2026-12-26T08:21:08.429729",
+  "count": 2639,
   "movies": [
     {
       "id": "plex_48175",
@@ -1582,6 +1582,28 @@
       "studio": "Metro-Goldwyn-Mayer",
       "poster": "https://image.tmdb.org/t/p/w300/mEWKXuCMv7mFMxXVSTI3v8UOQuq.jpg",
       "plexPoster": "http://192.168.68.200:32400/library/metadata/57587/thumb/1797532171?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+    },
+    {
+      "id": "plex_84728",
+      "title": "2012",
+      "year": "2009",
+      "rating": 3.9,
+      "summary": "A frustrated writer struggles to keep his family alive when a series of global catastrophes threatens to annihilate mankind.",
+      "tagline": "We were warned.",
+      "duration": 158,
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "cast": [
+        "John Cusack",
+        "Amanda Peet",
+        "Chiwetel Ejiofor"
+      ],
+      "director": "Roland Emmerich",
+      "studio": "Columbia Pictures",
+      "poster": "https://image.tmdb.org/t/p/w300/c2PkTPT5D9zB8SIm5wNlDAANEqM.jpg",
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/84728/thumb/1798287574?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_47704",
@@ -6854,7 +6876,7 @@
       ],
       "director": "Darren Aronofsky",
       "studio": "Fox Searchlight Pictures",
-      "poster": "https://image.tmdb.org/t/p/w300/2Ghzl7DJqpds76MpjCpUbMfFT8H.jpg",
+      "poster": "https://image.tmdb.org/t/p/w300/6WWLh04qBKbHE1e0MVYuJbnDy7q.jpg",
       "plexPoster": "http://192.168.68.200:32400/library/metadata/48022/thumb/1793520920?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
@@ -8677,7 +8699,7 @@
       ],
       "director": "Steve Antin",
       "studio": "Screen Gems",
-      "poster": "https://image.tmdb.org/t/p/w300/rIxdUMqfGXgNajebrBmLckgoVQB.jpg",
+      "poster": "https://image.tmdb.org/t/p/w300/wpEBYFTNTKIwB1CetBxLAbQ8Jby.jpg",
       "plexPoster": "http://192.168.68.200:32400/library/metadata/84160/thumb/1798120082?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
@@ -10260,7 +10282,7 @@
       "director": "M. David Melvin",
       "studio": "Universal Pictures",
       "poster": "https://image.tmdb.org/t/p/w300/daB2WDVkOXzaWohtuxvOArpRF4X.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/84464/thumb/1798239462?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/84464/thumb/1798268852?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_46803",
@@ -12417,6 +12439,28 @@
       "plexPoster": "http://192.168.68.200:32400/library/metadata/84231/thumb/1798205621?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
+      "id": "plex_84710",
+      "title": "The Da Vinci Code",
+      "year": "2006",
+      "rating": 2.5,
+      "summary": "A murder in Paris’ Louvre Museum and cryptic clues in some of Leonardo da Vinci’s most famous paintings lead to the discovery of a religious mystery. For 2,000 years a secret society closely guards information that — should it come to light — could rock the very foundations of Christianity.",
+      "tagline": "Seek the truth.",
+      "duration": 149,
+      "genres": [
+        "Thriller",
+        "Mystery"
+      ],
+      "cast": [
+        "Tom Hanks",
+        "Audrey Tautou",
+        "Ian McKellen"
+      ],
+      "director": "Ron Howard",
+      "studio": "Imagine Entertainment",
+      "poster": "https://image.tmdb.org/t/p/w300/9ejKfNk0LBhSI9AahH4f9NJNZNM.jpg",
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/84710/thumb/1798287573?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+    },
+    {
       "id": "plex_50550",
       "title": "Daddy's Home",
       "year": "2015",
@@ -12830,6 +12874,28 @@
       "studio": "Sunrise Productions",
       "poster": "https://image.tmdb.org/t/p/w300/7lFG1WrCwAxBfyGK8ahlBVzXno7.jpg",
       "plexPoster": "http://192.168.68.200:32400/library/metadata/44652/thumb/1798192661?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+    },
+    {
+      "id": "plex_84656",
+      "title": "The Day After Tomorrow",
+      "year": "2004",
+      "rating": 4.4,
+      "summary": "After paleoclimatologist Jack Hall is largely ignored by UN officials when presenting his environmental concerns about the beginning of a new Ice Age, his research proves true when a superstorm develops, setting off catastrophic natural disasters throughout the world. Trying to get to his son, Sam, who is trapped in New York City with his friend Laura and others, Jack and his crew must travel to get to Sam before it's too late.",
+      "tagline": "Where will you be?",
+      "duration": 124,
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "cast": [
+        "Dennis Quaid",
+        "Jake Gyllenhaal",
+        "Ian Holm"
+      ],
+      "director": "Roland Emmerich",
+      "studio": "20th Century Fox",
+      "poster": "https://image.tmdb.org/t/p/w300/Wr4HeYQRvwVCxzOV5TmGE7UkXq.jpg",
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/84656/thumb/1798287568?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_44654",
@@ -13467,7 +13533,7 @@
       "director": "Seiji Tanaka",
       "studio": "Netflix",
       "poster": "https://image.tmdb.org/t/p/w300/fQ9hzto0cUuxjfzqNAiAnNJo8O7.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/44672/thumb/1793448007?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/44672/thumb/1798275149?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_59723",
@@ -13555,7 +13621,7 @@
       "director": "Kimmy Gatewood",
       "studio": "Suzanne Todd Productions",
       "poster": "https://image.tmdb.org/t/p/w300/xdhLAADGSse8KCrsDLBuM5b68Cg.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/44675/thumb/1793448007?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/44675/thumb/1798275227?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_58464",
@@ -13709,7 +13775,7 @@
       "director": "Ernesto Díaz Espinoza",
       "studio": "Green Dog Films",
       "poster": "https://image.tmdb.org/t/p/w300/uFQduVyYIinJy3eLjozgfl6Xtcn.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/44676/thumb/1795364698?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/44676/thumb/1798275322?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_56926",
@@ -14076,7 +14142,7 @@
       "director": "Leslie Iwerks",
       "studio": "Iwerks & Co.",
       "poster": "https://image.tmdb.org/t/p/w300/81szv19zvs5fGqXtWau6tXzfC4T.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/44680/thumb/1793448009?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/44680/thumb/1798275557?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_44682",
@@ -14098,7 +14164,7 @@
       "director": "Neill Blomkamp",
       "studio": "TriStar Pictures",
       "poster": "https://image.tmdb.org/t/p/w300/tuGlQkqLxnodDSk6mp5c2wvxUEd.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/44682/thumb/1793448009?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/44682/thumb/1798275671?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_50617",
@@ -14434,7 +14500,7 @@
       "title": "Dogville",
       "year": "2003",
       "rating": 7.0,
-      "summary": "A woman on the run from the mob is reluctantly accepted in a small Colorado community in exchange for labor but, when a search visits the town, she finds out that their support has a price.",
+      "summary": "A woman on the run from the mob is reluctantly accepted in a small Colorado community in exchange for labor but, when a searcher visits the town, she finds out that their support has a price.",
       "tagline": "A quiet little town not far from here.",
       "duration": 178,
       "genres": [
@@ -14449,7 +14515,7 @@
       "director": "Lars von Trier",
       "studio": "Zentropa Entertainments",
       "poster": "https://image.tmdb.org/t/p/w300/lraVawavIXh5geMlVjpzCw9TGwR.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/44685/thumb/1793448010?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/44685/thumb/1798275795?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_51370",
@@ -14559,7 +14625,7 @@
       "director": "Julia Hart",
       "studio": "Original Headquarters",
       "poster": "https://image.tmdb.org/t/p/w300/dgTKahWonzVLeN8Lm22WR2S7D0A.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/44697/thumb/1794125856?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/44697/thumb/1798275895?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_60537",
@@ -14603,7 +14669,7 @@
       "director": "Olivia Wilde",
       "studio": "Vertigo Entertainment",
       "poster": "https://image.tmdb.org/t/p/w300/wjAJWfuE5OQm5zerlOAbTxdHFMV.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/44706/thumb/1793448011?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/44706/thumb/1798275961?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_44709",
@@ -14625,7 +14691,7 @@
       "director": "Tony Giglio",
       "studio": "Universal 1440 Entertainment",
       "poster": "https://image.tmdb.org/t/p/w300/b7pEmwnayMZCVlnSq33izWcOlPI.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/44709/thumb/1793448012?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/44709/thumb/1798276057?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_60584",
@@ -14734,7 +14800,7 @@
       "director": "Robert Altman",
       "studio": "Artisan Entertainment",
       "poster": "https://image.tmdb.org/t/p/w300/3O898HkbDfbqAoSz7HVR0fVbBXm.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/44710/thumb/1793448012?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/44710/thumb/1798276175?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_44721",
@@ -14756,7 +14822,7 @@
       "director": "Luc Besson",
       "studio": "EuropaCorp",
       "poster": "https://image.tmdb.org/t/p/w300/ykyRfv7JDofLxXLAwtLXaSuaFfM.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/44721/thumb/1795364739?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/44721/thumb/1798276273?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_57718",
@@ -14880,7 +14946,7 @@
       "director": "Simon Wells",
       "studio": "Grass Temple Films",
       "poster": "https://image.tmdb.org/t/p/w300/4kWGZYrTqBRsPIsnZmV3DzJtTi9.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/44722/thumb/1793448013?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/44722/thumb/1798276369?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_58582",
@@ -15100,7 +15166,7 @@
       "director": "Christopher Landon",
       "studio": "Blumhouse Productions",
       "poster": "https://image.tmdb.org/t/p/w300/hSQPSW8aLjsMBfwqGjgJ6HozTkp.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/44724/thumb/1793448013?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/44724/thumb/1798276582?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_58293",
@@ -15318,7 +15384,7 @@
       "director": "Courtney Solomon",
       "studio": "New Line Cinema",
       "poster": "https://image.tmdb.org/t/p/w300/tLCsyHLHhTbzKzsL3IcBNyDKlZm.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/44731/thumb/1793448014?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/44731/thumb/1798276675?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_56448",
@@ -15362,7 +15428,7 @@
       "director": "Gerry Lively",
       "studio": "Zinc Entertainment Inc.",
       "poster": "https://image.tmdb.org/t/p/w300/n5PV0sV4Nd0eCZMcRfipeNhTpmz.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/44742/thumb/1793448015?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/44742/thumb/1798276773?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_44743",
@@ -15384,7 +15450,7 @@
       "director": "Bryan Fuller",
       "studio": "Entertainment One",
       "poster": "https://image.tmdb.org/t/p/w300/qa5aZpO8tQqhlDaE0flalS1TuIS.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/44743/thumb/1795419530?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/44743/thumb/1798276872?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_60520",
@@ -15559,7 +15625,7 @@
       "director": "Michael Pearce",
       "studio": "Black Bicycle Entertainment",
       "poster": "https://image.tmdb.org/t/p/w300/AsqALJWqGRgnKEo3gt1TCOF4nCM.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/44758/thumb/1793448016?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/44758/thumb/1798277131?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_59883",
@@ -15625,7 +15691,7 @@
       "director": "Ari Aster",
       "studio": "A24",
       "poster": "https://image.tmdb.org/t/p/w300/4GIqZUgPZ146BhibsPHMHef2nXX.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/44759/thumb/1793448017?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/44759/thumb/1798277253?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_55874",
@@ -15823,7 +15889,7 @@
       "director": "Frank Marshall",
       "studio": "Walt Disney Pictures",
       "poster": "https://image.tmdb.org/t/p/w300/39hR806Me4wI42LCFcK2LBiCRGW.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/44773/thumb/1793691875?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/44773/thumb/1798277362?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_58292",
@@ -15915,13 +15981,13 @@
       "id": "plex_44779",
       "title": "Elevation",
       "year": "2024",
-      "rating": 5.4,
+      "rating": 5.3,
       "summary": "Post-apocalyptic survivors find refuge in the Rocky Mountains to hide from giant, insect-like creatures that can't live above 8,000 feet. However, when one of them needs life-saving supplies, they risk it all to venture into the danger zone.",
       "tagline": "Don't go down without a fight.",
       "duration": 92,
       "genres": [
         "Action",
-        "Horror"
+        "Mystery"
       ],
       "cast": [
         "Anthony Mackie",
@@ -15931,7 +15997,7 @@
       "director": "George Nolfi",
       "studio": "Lyrical Media",
       "poster": "https://image.tmdb.org/t/p/w300/3ABhnV3kAl8TILHJpSwAq6kdIbg.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/44779/thumb/1793448018?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/44779/thumb/1798277478?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_44780",
@@ -15953,7 +16019,7 @@
       "director": "James L. Brooks",
       "studio": "20th Century Studios",
       "poster": "https://image.tmdb.org/t/p/w300/iQCtK477yqp6xnHHrQG2P0lXoow.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/44780/thumb/1793448019?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/44780/thumb/1798277584?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_55554",
@@ -16613,7 +16679,7 @@
       "director": "Michel Gondry",
       "studio": "Focus Features",
       "poster": "https://image.tmdb.org/t/p/w300/5MwkWH9tYHv3mV9OdYTMR5qreIz.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/44814/thumb/1793448021?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/44814/thumb/1798277692?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_50088",
@@ -16657,7 +16723,7 @@
       "director": "David Freyne",
       "studio": "A24",
       "poster": "https://image.tmdb.org/t/p/w300/yiwGcjfDKXD5PqQnyKUU9kspWQQ.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/44815/thumb/1793448021?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/44815/thumb/1798277816?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_58777",
@@ -17008,7 +17074,7 @@
       "director": "Christian Zübert",
       "studio": "Constantin Television",
       "poster": "https://image.tmdb.org/t/p/w300/micQGmD3K7Ni0wzyaSgBKGxrFWn.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/44827/thumb/1795364695?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/44827/thumb/1798277960?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_44833",
@@ -17030,7 +17096,7 @@
       "director": "Mike Judge",
       "studio": "Miramax",
       "poster": "https://image.tmdb.org/t/p/w300/cjen0vxjybwItQPH3NNCJuME2MY.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/44833/thumb/1793448022?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/44833/thumb/1798278170?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_51419",
@@ -17206,7 +17272,7 @@
       "director": "Joseph Kosinski",
       "studio": "Plan B Entertainment",
       "poster": "https://image.tmdb.org/t/p/w300/9PXZIUsSDh4alB80jheWX4fhZmy.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/44836/thumb/1795364742?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/44836/thumb/1798278351?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_60178",
@@ -17272,7 +17338,7 @@
       "director": "Tom Dey",
       "studio": "Failure to Launch Productions",
       "poster": "https://image.tmdb.org/t/p/w300/omReuKQ8ItWYD5pOLmsKh3MF24w.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/44837/thumb/1793448024?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/44837/thumb/1798278521?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_58388",
@@ -18195,7 +18261,7 @@
       "director": "Eliot Rausch",
       "studio": "14 Florence Road Films",
       "poster": "https://image.tmdb.org/t/p/w300/aq8jKIfASiOR6wz9FCeeCH90xZq.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/44841/thumb/1793448025?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/44841/thumb/1798278636?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_44851",
@@ -18217,7 +18283,7 @@
       "director": "Marc Forster",
       "studio": "Miramax",
       "poster": "https://image.tmdb.org/t/p/w300/A9jgLICNCEb3lvWdNaIKAG9pRdp.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/44851/thumb/1793448025?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/44851/thumb/1798278762?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_12432",
@@ -18379,7 +18445,7 @@
       "year": "2018",
       "rating": 8.7,
       "summary": "A Biopic on the life of the legendary American Astronaut Neil Armstrong from 1961-1969, on his journey to becoming the first human to walk the moon. Exploring the sacrifices and costs on the Nation and Neil himself, during one of the most dangerous missions in the history of space travel.",
-      "tagline": "One giant leap into the unknown.",
+      "tagline": "One small step for man. One giant leap for mankind.",
       "duration": 141,
       "genres": [
         "Biography",
@@ -18393,7 +18459,7 @@
       "director": "Damien Chazelle",
       "studio": "Universal Pictures",
       "poster": "https://image.tmdb.org/t/p/w300/i91mfvFcPPlaegcbOyjGgiWfZzh.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/44852/thumb/1793448026?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/44852/thumb/1798278949?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_58595",
@@ -18856,6 +18922,28 @@
       "plexPoster": "http://192.168.68.200:32400/library/metadata/47545/thumb/1793448269?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
+      "id": "plex_84849",
+      "title": "Focker In-Law",
+      "year": "2026",
+      "rating": 3.6,
+      "summary": "When Henry Focker plans to marry his strong-willed life coach girlfriend Olivia, his father Greg grows suspicious despite the family's warm welcome. His attempts to unmask her spark a rivalry that throws a family weekend into chaos.",
+      "tagline": "Every family has its traditions.",
+      "duration": 106,
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "cast": [
+        "Ben Stiller",
+        "Ariana Grande",
+        "Robert De Niro"
+      ],
+      "director": "John Hamburg",
+      "studio": "Universal Pictures",
+      "poster": "https://image.tmdb.org/t/p/w300/bZhYdECsSuCrmbfYhKAc2bgsNz.jpg",
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/84849/thumb/1798290965?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+    },
+    {
       "id": "plex_50551",
       "title": "Focus",
       "year": "2015",
@@ -19090,12 +19178,12 @@
       "cast": [
         "Jason Flemyng",
         "Aleksey Chadov",
-        "Agniya Ditkovskite"
+        "Agnia Ditkovskyte"
       ],
       "director": "Oleg Stepchenko",
       "studio": "Russian Film Group",
       "poster": "https://image.tmdb.org/t/p/w300/q0o9JQDp6PHY4zK0Aw1NHpyQyeo.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/44880/thumb/1793448027?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/44880/thumb/1798279088?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_52547",
@@ -19249,7 +19337,7 @@
       "director": "Guy Ritchie",
       "studio": "Skydance Media",
       "poster": "https://image.tmdb.org/t/p/w300/4iWjGghUj2uyHo2Hyw8NFBvsNGm.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/44881/thumb/1793448028?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/44881/thumb/1798279202?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_57916",
@@ -19293,7 +19381,7 @@
       "director": "Guillermo del Toro",
       "studio": "Double Dare You",
       "poster": "https://image.tmdb.org/t/p/w300/g4JtvGlQO7DByTI6frUobqvSL3R.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/44882/thumb/1795364738?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/44882/thumb/1798279342?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_60568",
@@ -22628,6 +22716,28 @@
       "plexPoster": "http://192.168.68.200:32400/library/metadata/45022/thumb/1793448038?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
+      "id": "plex_84707",
+      "title": "Hancock",
+      "year": "2008",
+      "rating": 4.2,
+      "summary": "Hancock is a down-and-out superhero who's forced to employ a PR expert to help repair his image when the public grows weary of all the damage he's inflicted during his lifesaving heroics. The agent's idea of imprisoning the antihero to make the world miss him proves successful, but will Hancock stick to his new sense of purpose or slip back into old habits?",
+      "tagline": "There are heroes. There are superheroes. And then there's Hancock.",
+      "duration": 102,
+      "genres": [
+        "Action",
+        "Comedy"
+      ],
+      "cast": [
+        "Will Smith",
+        "Charlize Theron",
+        "Jason Bateman"
+      ],
+      "director": "Peter Berg",
+      "studio": "Columbia Pictures",
+      "poster": "https://image.tmdb.org/t/p/w300/7DyuV2G0hLEqHeueDfOqhZ2DVut.jpg",
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/84707/thumb/1798287571?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+    },
+    {
       "id": "plex_60012",
       "title": "The Hand That Rocks the Cradle",
       "year": "1992",
@@ -22887,7 +22997,7 @@
       "director": "M. Night Shyamalan",
       "studio": "20th Century Fox",
       "poster": "https://image.tmdb.org/t/p/w300/fP4nBrtmc0teSDDHzYmDE7TLQBT.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/44751/thumb/1793448015?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/44751/thumb/1798277046?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_45025",
@@ -26626,6 +26736,28 @@
       "studio": "Paramount Pictures",
       "poster": "https://image.tmdb.org/t/p/w300/xRMbpD2WRxpVcU6Vvws32GkMxin.jpg",
       "plexPoster": "http://192.168.68.200:32400/library/metadata/59815/thumb/1796772305?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+    },
+    {
+      "id": "plex_84709",
+      "title": "Interstellar",
+      "year": "2014",
+      "rating": 7.3,
+      "summary": "In a dystopian future where Earth has become near-uninhabitable, a team of astronauts embark on a mission to find a new home for humanity.",
+      "tagline": "Mankind was born on Earth. It was never meant to die here.",
+      "duration": 169,
+      "genres": [
+        "Science Fiction",
+        "Adventure"
+      ],
+      "cast": [
+        "Matthew McConaughey",
+        "Anne Hathaway",
+        "Michael Caine"
+      ],
+      "director": "Christopher Nolan",
+      "studio": "Legendary Pictures",
+      "poster": "https://image.tmdb.org/t/p/w300/yQvGrMoipbRoddT0ZR8tPoR7NfX.jpg",
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/84709/thumb/1798287572?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_59931",
@@ -31165,6 +31297,28 @@
       "plexPoster": "http://192.168.68.200:32400/library/metadata/58355/thumb/1796520410?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
+      "id": "plex_84851",
+      "title": "Little Fockers",
+      "year": "2010",
+      "rating": 1.0,
+      "summary": "It has taken 10 years, two little Fockers with wife Pam and countless hurdles for Greg to finally get in with his tightly wound father-in-law, Jack. After the cash-strapped dad takes a job moonlighting for a drug company, Jack's suspicions about his favorite male nurse come roaring back. When Greg and Pam's entire clan descends for the twins' birthday party, Greg must prove to the skeptical Jack that he's fully capable as the man of the house.",
+      "tagline": "Kids bring everyone closer, right?",
+      "duration": 98,
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "cast": [
+        "Ben Stiller",
+        "Robert De Niro",
+        "Teri Polo"
+      ],
+      "director": "Paul Weitz",
+      "studio": "Universal Pictures",
+      "poster": "https://image.tmdb.org/t/p/w300/90mwPRNMmX9RUGVgKMJMJNQnYX8.jpg",
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/84851/thumb/1798290966?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+    },
+    {
       "id": "plex_59910",
       "title": "The Little Rascals",
       "year": "1994",
@@ -33202,6 +33356,28 @@
       "plexPoster": "http://192.168.68.200:32400/library/metadata/45512/thumb/1793448086?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
+      "id": "plex_84708",
+      "title": "The Martian",
+      "year": "2015",
+      "rating": 9.1,
+      "summary": "During a manned mission to Mars, Astronaut Mark Watney is presumed dead after a fierce storm and left behind by his crew. But Watney has survived and finds himself stranded and alone on the hostile planet. With only meager supplies, he must draw upon his ingenuity, wit and spirit to subsist and find a way to signal to Earth that he is alive.",
+      "tagline": "Bring him home.",
+      "duration": 142,
+      "genres": [
+        "Science Fiction",
+        "Drama"
+      ],
+      "cast": [
+        "Matt Damon",
+        "Jessica Chastain",
+        "Kristen Wiig"
+      ],
+      "director": "Ridley Scott",
+      "studio": "Genre Films",
+      "poster": "https://image.tmdb.org/t/p/w300/5BHuvQ6p9kfc091Z8RiFNhCwL4b.jpg",
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/84708/thumb/1798287571?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+    },
+    {
       "id": "plex_45539",
       "title": "Marty Supreme",
       "year": "2025",
@@ -33927,6 +34103,50 @@
       "plexPoster": "http://192.168.68.200:32400/library/metadata/58234/thumb/1796520386?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
+      "id": "plex_84852",
+      "title": "Meet the Fockers",
+      "year": "2004",
+      "rating": 3.9,
+      "summary": "Hard-to-crack ex-CIA man Jack Byrnes and his wife Dina head for the warmer climes of Florida to meet the parents of their son-in-law-to-be, Greg Focker. Unlike their happily matched offspring, the future in-laws find themselves in a situation of opposites that definitely do not attract.",
+      "tagline": "Misery loves family.",
+      "duration": 115,
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "cast": [
+        "Ben Stiller",
+        "Robert De Niro",
+        "Dustin Hoffman"
+      ],
+      "director": "Jay Roach",
+      "studio": "Universal Pictures",
+      "poster": "https://image.tmdb.org/t/p/w300/59fXm6N2x7QSbvt6BaBxTNBXGL8.jpg",
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/84852/thumb/1798290966?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+    },
+    {
+      "id": "plex_84850",
+      "title": "Meet the Parents",
+      "year": "2000",
+      "rating": 8.5,
+      "summary": "Greg Focker is ready to marry his girlfriend, Pam, but before he pops the question, he must win over her formidable father, humorless former CIA agent Jack Byrnes, at the wedding of Pam's sister. As Greg bends over backward to make a good impression, his visit to the Byrnes home turns into a hilarious series of disasters, and everything that can go wrong does, all under Jack's critical, hawklike gaze.",
+      "tagline": "First comes love. Then comes the interrogation.",
+      "duration": 108,
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "cast": [
+        "Ben Stiller",
+        "Robert De Niro",
+        "Teri Polo"
+      ],
+      "director": "Jay Roach",
+      "studio": "Universal Pictures",
+      "poster": "https://image.tmdb.org/t/p/w300/5tXJ9ctuyEOMUFLaeqRisbXowWs.jpg",
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/84850/thumb/1798290965?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+    },
+    {
       "id": "plex_45581",
       "title": "Melania",
       "year": "2026",
@@ -34055,7 +34275,73 @@
       "director": "Barry Sonnenfeld",
       "studio": "Columbia Pictures",
       "poster": "https://image.tmdb.org/t/p/w300/uLOmOF5IzWoyrgIF5MfUnh5pa1X.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/58793/thumb/1796570096?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/58793/thumb/1798287570?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+    },
+    {
+      "id": "plex_84660",
+      "title": "Men in Black 3",
+      "year": "2012",
+      "rating": 6.7,
+      "summary": "Agent J travels in time to M.I.B.'s early days in 1969 to stop an alien from assassinating his friend Agent K and changing history.",
+      "tagline": "Back in time.",
+      "duration": 106,
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "cast": [
+        "Will Smith",
+        "Tommy Lee Jones",
+        "Josh Brolin"
+      ],
+      "director": "Barry Sonnenfeld",
+      "studio": "Columbia Pictures",
+      "poster": "https://image.tmdb.org/t/p/w300/90DdoEStzeObs96fsYf4GG544iN.jpg",
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/84660/thumb/1798287569?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+    },
+    {
+      "id": "plex_84659",
+      "title": "Men in Black II",
+      "year": "2002",
+      "rating": 3.8,
+      "summary": "Agent J is sent to find Agent K and restore his memory after the re-appearance of a case from K's past.",
+      "tagline": "Same planet. New scum.",
+      "duration": 88,
+      "genres": [
+        "Comedy",
+        "Science Fiction"
+      ],
+      "cast": [
+        "Tommy Lee Jones",
+        "Will Smith",
+        "Rip Torn"
+      ],
+      "director": "Barry Sonnenfeld",
+      "studio": "Columbia Pictures",
+      "poster": "https://image.tmdb.org/t/p/w300/enA22EPyzc2WQ1VVyY7zxresQQr.jpg",
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/84659/thumb/1798287569?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+    },
+    {
+      "id": "plex_84658",
+      "title": "Men in Black: International",
+      "year": "2019",
+      "rating": 2.3,
+      "summary": "The MIB tackle a mole in their organization.",
+      "tagline": "The world's not going to save itself.",
+      "duration": 115,
+      "genres": [
+        "Comedy",
+        "Action"
+      ],
+      "cast": [
+        "Chris Hemsworth",
+        "Tessa Thompson",
+        "Kumail Nanjiani"
+      ],
+      "director": "F. Gary Gray",
+      "studio": "Amblin Entertainment",
+      "poster": "https://image.tmdb.org/t/p/w300/dPrUPFcgLfNbmDL8V69vcrTyEfb.jpg",
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/84658/thumb/1798287569?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_58167",
@@ -34208,7 +34494,7 @@
       ],
       "director": "Clint Eastwood",
       "studio": "Warner Bros. Pictures",
-      "poster": "https://image.tmdb.org/t/p/w300/4SYIV9cPixTWfjlDd44mGl6F05f.jpg",
+      "poster": "https://image.tmdb.org/t/p/w300/hswhWBCnGEwe6VmNgkusea6wNYk.jpg",
       "plexPoster": "http://192.168.68.200:32400/library/metadata/58683/thumb/1796570070?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
@@ -36887,6 +37173,28 @@
       "studio": "Shanghai Animation Film Studio",
       "poster": "https://image.tmdb.org/t/p/w300/jMThfUmAEsA0K1rZIjW3dqRXv2q.jpg",
       "plexPoster": "http://192.168.68.200:32400/library/metadata/57210/thumb/1795783673?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+    },
+    {
+      "id": "plex_84657",
+      "title": "Night at the Museum",
+      "year": "2006",
+      "rating": 4.3,
+      "summary": "Larry Daley just can't keep hold of a steady job, but he begins to think there may be hope at last as he is hired as a night security guard at the Museum of Natural History. Everything goes well on the first night for him. That is until the exhibits start to come to life after the sun sets. He now has a choice to make. He can either continue on finding another job or manage the exhibits.",
+      "tagline": "Where history comes to life.",
+      "duration": 109,
+      "genres": [
+        "Comedy",
+        "Family"
+      ],
+      "cast": [
+        "Ben Stiller",
+        "Carla Gugino",
+        "Dick Van Dyke"
+      ],
+      "director": "Shawn Levy",
+      "studio": "1492 Pictures",
+      "poster": "https://image.tmdb.org/t/p/w300/pDsAAYf6Zn0yiAGJ6lYGs6hoZ4E.jpg",
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/84657/thumb/1798287568?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_57638",
@@ -39651,6 +39959,27 @@
       "studio": "Incentive Filmed Entertainment",
       "poster": "https://image.tmdb.org/t/p/w300/ocTaizFzASVPClHsx6VRBi5yP9Z.jpg",
       "plexPoster": "http://192.168.68.200:32400/library/metadata/48946/thumb/1793543356?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+    },
+    {
+      "id": "plex_84706",
+      "title": "The Passion of the Christ",
+      "year": "2004",
+      "rating": 5.0,
+      "summary": "The final twelve hours in the life of Jesus of Nazareth, on the day of his crucifixion in Jerusalem.",
+      "tagline": "By his wounds, we were healed.",
+      "duration": 127,
+      "genres": [
+        "Drama"
+      ],
+      "cast": [
+        "Jim Caviezel",
+        "Maia Morgenstern",
+        "Christo Jivkov"
+      ],
+      "director": "Mel Gibson",
+      "studio": "Icon Productions",
+      "poster": "https://image.tmdb.org/t/p/w300/v9f9MMrq2nGQrN7cHnQRmEq9lSE.jpg",
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/84706/thumb/1798287571?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_58196",
@@ -49931,6 +50260,28 @@
       "plexPoster": "http://192.168.68.200:32400/library/metadata/60129/thumb/1796799841?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
+      "id": "plex_84822",
+      "title": "The Super Mario Bros. Movie",
+      "year": "2023",
+      "rating": 5.8,
+      "summary": "A Brooklyn plumber named Mario travels through the Mushroom Kingdom with a princess named Peach and an anthropomorphic mushroom named Toad to find Mario's brother, Luigi, and to save the world from a ruthless fire-breathing Koopa named Bowser.",
+      "tagline": "Not all heroes wear capes. Some wear overalls.",
+      "duration": 92,
+      "genres": [
+        "Comedy",
+        "Animation"
+      ],
+      "cast": [
+        "Chris Pratt",
+        "Anya Taylor-Joy",
+        "Charlie Day"
+      ],
+      "director": "Aaron Horvath, Michael Jelenic",
+      "studio": "Universal Pictures",
+      "poster": "https://image.tmdb.org/t/p/w300/qNBAXBIQlnOThrVvA6mA2B5ggV6.jpg",
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/84822/thumb/1798290964?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+    },
+    {
       "id": "plex_46985",
       "title": "The Super Mario Galaxy Movie",
       "year": "2026",
@@ -49950,7 +50301,7 @@
       "director": "Aaron Horvath, Michael Jelenic",
       "studio": "Illumination",
       "poster": "https://image.tmdb.org/t/p/w300/eJGWx219ZcEMVQJhAgMiqo8tYY.jpg",
-      "plexPoster": "http://192.168.68.200:32400/library/metadata/46985/thumb/1793448217?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/46985/thumb/1798290963?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_84421",
@@ -52300,6 +52651,28 @@
       "plexPoster": "http://192.168.68.200:32400/library/metadata/47087/thumb/1793448231?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
+      "id": "plex_84777",
+      "title": "Transformers",
+      "year": "2007",
+      "rating": 5.8,
+      "summary": "Young teenager Sam Witwicky becomes involved in the ancient struggle between two extraterrestrial factions of transforming robots – the heroic Autobots and the evil Decepticons. Sam holds the clue to unimaginable power and the Decepticons will stop at nothing to retrieve it.",
+      "tagline": "Their war. Our world.",
+      "duration": 143,
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "cast": [
+        "Shia LaBeouf",
+        "Megan Fox",
+        "Mark Ryan"
+      ],
+      "director": "Michael Bay",
+      "studio": "DreamWorks Pictures",
+      "poster": "https://image.tmdb.org/t/p/w300/lkZ9gqCEjzX85lKR6Jjd1uGAXNp.jpg",
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/84777/thumb/1798287577?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+    },
+    {
       "id": "plex_50622",
       "title": "Transformers: Age of Extinction",
       "year": "2014",
@@ -52320,6 +52693,72 @@
       "studio": "di Bonaventura Pictures",
       "poster": "https://image.tmdb.org/t/p/w300/jyzrfx2WaeY60kYZpPYepSjGz4S.jpg",
       "plexPoster": "http://192.168.68.200:32400/library/metadata/50622/thumb/1796681551?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+    },
+    {
+      "id": "plex_84752",
+      "title": "Transformers: Dark of the Moon",
+      "year": "2011",
+      "rating": 3.5,
+      "summary": "The Autobots continue to work for NEST, now no longer in secret. But after discovering a strange artifact during a mission in Chernobyl, it becomes apparent to Optimus Prime that the United States government has been less than forthright with them.",
+      "tagline": "Be afraid of the dark.",
+      "duration": 154,
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "cast": [
+        "Shia LaBeouf",
+        "Rosie Huntington-Whiteley",
+        "Peter Cullen"
+      ],
+      "director": "Michael Bay",
+      "studio": "Paramount Pictures",
+      "poster": "https://image.tmdb.org/t/p/w300/28YlCLrFhONteYSs9hKjD1Km0Cj.jpg",
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/84752/thumb/1798287574?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+    },
+    {
+      "id": "plex_84770",
+      "title": "Transformers: Revenge of the Fallen",
+      "year": "2009",
+      "rating": 1.8,
+      "summary": "Sam Witwicky leaves the Autobots behind for a normal life. But when his mind is filled with cryptic symbols, the Decepticons target him and he is dragged back into the Transformers' war.",
+      "tagline": "Revenge is coming.",
+      "duration": 150,
+      "genres": [
+        "Science Fiction",
+        "Action"
+      ],
+      "cast": [
+        "Shia LaBeouf",
+        "Megan Fox",
+        "Peter Cullen"
+      ],
+      "director": "Michael Bay",
+      "studio": "DreamWorks Pictures",
+      "poster": "https://image.tmdb.org/t/p/w300/pLBb0whOzVDtJvyD4DPeQyQNOqp.jpg",
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/84770/thumb/1798287574?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
+    },
+    {
+      "id": "plex_84776",
+      "title": "Transformers: Rise of the Beasts",
+      "year": "2023",
+      "rating": 5.1,
+      "summary": "Returning to the action and spectacle that have captured moviegoers around the world, Transformers: Rise of the Beasts will take audiences on a '90s globetrotting adventure with the Autobots and introduce a whole new faction of Transformers - the Maximals - to join them as allies in the existing battle for earth. Directed by Steven Caple Jr. and starring Anthony Ramos and Dominique Fishback.",
+      "tagline": "Unite or fall.",
+      "duration": 127,
+      "genres": [
+        "Science Fiction",
+        "Action"
+      ],
+      "cast": [
+        "Anthony Ramos",
+        "Dominique Fishback",
+        "Peter Cullen"
+      ],
+      "director": "Steven Caple Jr.",
+      "studio": "Skydance Media",
+      "poster": "https://image.tmdb.org/t/p/w300/gPbM0MK8CP8A174rmUwGsADNYKD.jpg",
+      "plexPoster": "http://192.168.68.200:32400/library/metadata/84776/thumb/1798287577?X-Plex-Token=sKyjyX5ypMxksrShhuTv"
     },
     {
       "id": "plex_52818",
